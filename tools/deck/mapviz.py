@@ -104,7 +104,7 @@ def render_overlay(name, lit="all", upto=None, current=None, frame_part=None, di
     # thread
     if upto is not None and upto >= 1:
         pts = [g.point(k) for k in g.THREAD[: upto + 1]]
-        curve = catmull([(x * S2, y * S2) for x, y in pts], n=40)
+        curve = [(x * S2, y * S2) for x, y in pts]          # taut thread between pins
         d.line(curve, fill=RED + (255,), width=int(9 * S2 / OS * 0.5), joint="curve")
     # rivet dots on visited anchors
     if upto is not None:
