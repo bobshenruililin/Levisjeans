@@ -137,7 +137,7 @@ def main():
 
     # P0: placeholder plate (line drawing, museum-plate feel)
     im, d = new(scale=1.0)
-    draw_pair(d, 1.0, fill=(74, 101, 140), line=(28, 36, 52), stitch=THREAD_GOLD, lw=5)
+    draw_pair(d, 1.0, fill=(150, 176, 206), line=(52, 66, 92), stitch=THREAD_GOLD, lw=5)
     im = im.filter(ImageFilter.GaussianBlur(0.6))
     save_aa(im, os.path.join(OUT, "P0-placeholder.png"), 2000)
 

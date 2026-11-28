@@ -1,0 +1,5 @@
+build/preview/
+build/overlays/
+build/placeholders/
+__pycache__/
+*.pyc

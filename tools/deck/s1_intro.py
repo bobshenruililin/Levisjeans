@@ -2,16 +2,17 @@
 from kit import *
 from stypes import *
 import mapviz as mv
+import facts as F
 
 SPK = "Bob"
 
 
 def build(prs):
     # 1 · Cold open -------------------------------------------------------------
-    s = closeup(prs, "knee", "", "", note="")
-    text(s, MX, 4.35, 8.0, 1.6, "Teach Me Destructed", size=DISPLAY, font=HEAD, color=WHITE, spacing=0.92)
-    text(s, MX, 5.6, 7.6, 0.6, "The global life of one pair of Levi's 501s", size=28, color=WHITE)
-    mono(s, MX, 6.35, 9, 0.3, "PC9 005013599  ·  GHAD2001 GLOBALISATION AND HEALTH  ·  GROUP 4", size=12, color=WHITE,
+    s = closeup(prs, "knee", "", "", note="", ground=INDIGO)
+    text(s, MX, 1.9, 4.25, 2.0, ["Teach Me", "Destructed"], size=56, font=HEAD, color=WHITE, spacing=0.92)
+    text(s, MX, 3.75, 3.9, 1.2, "The global life of one pair of Levi's 501s", size=BODYPT, color=FADED, spacing=1.1)
+    mono(s, MX, 6.35, 4.2, 0.6, "PC9 005013599  ·  GHAD2001  ·  GROUP 4", size=12, color=FADED,
          track=1.0)
     notes(s, """BOB · 0:00–0:25 · slide 1 · about 60 words
 [Hold up the demonstration pair: torn knees facing the room.]
@@ -43,43 +44,43 @@ Most of us found a size, a fibre and a country. Keep that answer. We will come b
 
     # 3 · The receipt ----------------------------------------------------------
     s = blank(prs, PAPER)
-    frame(s, "intro", SPK, "pair", part="wallet", sources="Illustrative receipt. Price: Levi's Hong Kong listing (see claim ledger).")
-    headline(s, "The receipt has a line for the price. It has no line for the water, the lungs or the drains.", w=6.9,
-             h=2.4, size=H1)
-    text(s, MX, 3.6, 6.4, 1.6, [[("Costs moved onto people outside the sale are ", {}), ("externalities", {"color": RED}),
+    frame(s, "intro", SPK, "pair", part="wallet", sources="Illustrative receipt. Prices: levi.com.hk listing for PC9 005013599, read 28 Nov 2026.")
+    headline(s, "A receipt prices the jeans, not the water, the lungs or the drains.", w=6.9, h=1.6, size=H1)
+    text(s, MX, 2.6, 6.4, 1.6, [[("Costs moved onto people outside the sale are ", {}), ("externalities", {"color": RED}),
                                  (". This talk is about who pays them.", {})]], size=BODYPT, color=INK2, spacing=1.15)
     rx, ry, rw = 8.4, 1.2, 4.1
     rect(s, rx, ry, rw, 5.45, fill=WHITE, line=HAIR, lw=0.6)
     lines = [("ILLUSTRATIVE RECEIPT", INK2, 11), ("GHAD2001 · GROUP 4", INK2, 11), ("", INK, 11),
              ("501 ORIGINAL", INK, 16), ("TEACH ME DESTRUCTED", INK, 16), ("PC9 005013599", INK2, 13),
-             ("", INK, 11), ("TOTAL        HK$ 699", INK, 18)]
+             ("", INK, 11), (f"LIST PRICE   HK${F.PRICE_LIST:,}", INK2, 14), (f"SALE −83%    HK${F.PRICE_SALE}", INK, 18),
+             ("SOLD OUT", RED, 12)]
     y = ry + 0.3
     for t, c, sz in lines:
         mono(s, rx + 0.3, y, rw - 0.6, 0.32, t, size=sz, color=c, bold=(sz >= 16), track=0.6)
         y += 0.36 if t else 0.18
     line(s, rx + 0.3, y + 0.12, rx + rw - 0.3, y + 0.12, color=HAIR, dash=True)
     y += 0.32
-    for t in ("WATER", "WORKER HEALTH", "AFTER THE LAST WEAR"):
+    for t in ("WATER", "WORKERS' LUNGS", "AFTER LAST WEAR"):
         mono(s, rx + 0.3, y, rw - 0.6, 0.32, t, size=14, color=INK2, track=0.6)
         mono(s, rx + 0.3, y, rw - 0.6, 0.32, "NOT PRICED", size=14, color=RED, align="r", bold=True, track=0.6)
         y += 0.42
     notes(s, """BOB · 0:40–1:05 · slide 3 · about 60 words
 [Bring out the oversized receipt.]
 
-Picture the receipt in the pocket. It has room for the shop, the date and the price. It has no line for the water the cotton drank, the dust a finisher breathed, or the drain a city has to clear. Economists call costs moved onto people outside the sale externalities. Keep this receipt. We will turn it over at the end.
+Picture the receipt in the pocket. Our pair listed at eleven hundred and ninety-nine Hong Kong dollars and sold out at one hundred and ninety-nine, eighty-three per cent off. The receipt has room for that price. It has no line for the water the cotton drank, the dust a finisher breathed, or the drain a city has to clear. Economists call costs moved onto people outside the sale externalities. Keep this receipt. We will turn it over at the end.
 
 [Pass the receipt to the side of the room; it comes back to Hanson.]
 
-Evidence: the receipt is an illustration. The price is the Hong Kong list price for a comparable 501; see the claim ledger for the date it was checked. It is not a transaction for our sold-out pair.""")
+Evidence: the receipt is an illustration, not a transaction. Prices are from the levi.com.hk page for PC9 005013599, read 28 Nov 2026: list HK$1,199, sale HK$199 ("83% OFF"), every size sold out. Screenshot: assets/authentic/levi-hk-005013599-listing.png.""")
 
     # 4 · The record -----------------------------------------------------------
     s = blank(prs, PAPER)
     frame(s, "intro", SPK, ["pair", "brand"], part="tag",
           sources="productinfo.levi.com, read 28 Nov 2026 · Levi's HK and US listings · France, AGEC law art. 13 (decree 2022-748)")
-    headline(s, "A full record exists where a law demands one. Ours says almost nothing.", w=7.0, h=1.5)
+    headline(s, "A stage-by-stage record exists only where a law demands one.", w=8.8, h=1.3)
     stages = ["Fabric", "Weaving", "Dyeing", "Printing", "Cut & sew", "Processing", "Wash / laundry"]
-    x0, y0 = MX, 2.55
-    cw = [2.0, 2.2, 2.4]
+    x0, y0 = MX, 2.3
+    cw = [2.2, 2.75, 3.6]
     mono(s, x0 + cw[0], y0, cw[1], 0.3, "OUR PAIR · HONG KONG", size=12, color=INK, bold=True)
     mono(s, x0 + cw[0], y0 + 0.24, cw[1], 0.3, "PC9 00501-3599", size=12, color=INK2)
     mono(s, x0 + cw[0] + cw[1], y0, cw[2], 0.3, "SISTER CODE · SOLD IN FRANCE", size=12, color=INK, bold=True)

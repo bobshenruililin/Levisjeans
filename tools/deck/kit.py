@@ -38,7 +38,7 @@ BODY = "Inter"
 MONO = "IBM Plex Mono"
 
 # type scale (pt). Content never below 24; nav/meta are the only exceptions.
-DISPLAY, H1, H2, BODYPT, LABEL, META = 80, 40, 30, 24, 18, 12
+DISPLAY, H1, H2, BODYPT, LABEL, META = 80, 36, 30, 24, 18, 12
 
 SW, SH = 13.333, 7.5
 MX = 0.6                     # side margin
@@ -107,7 +107,7 @@ def text(slide, x, y, w, h, runs, size=BODYPT, font=BODY, color=INK, align="l",
     return tb
 
 
-def headline(slide, s, x=MX, y=0.78, w=9.6, h=1.4, size=H1, color=INK):
+def headline(slide, s, x=MX, y=0.78, w=11.6, h=1.3, size=H1, color=INK):
     return text(slide, x, y, w, h, s, size=size, font=HEAD, color=color, spacing=0.98)
 
 
@@ -248,7 +248,7 @@ def frame(slide, section, speaker, scale, part=None, sources="", generated=False
     if scale:
         scale_tag(slide, scale, generated)
     if sources:
-        mono(slide, MX, 6.98, 8.0, 0.35, sources, size=10, color=(FADED if dark else INK2), track=0.2)
+        mono(slide, MX, 6.86, 6.95, 0.5, sources, size=10, color=(FADED if dark else INK2), track=0.2)
     nav(slide, section, part, dark)
 
 
@@ -263,5 +263,69 @@ def evidence_frame(slide, path, x, y, w, h, caption=None, fit="cover"):
         sc = min(w / iw, h / ih)
         ww, hh = iw * sc, ih * sc
         image(slide, path, x + (w - ww) / 2, y + (h - hh) / 2, w=ww, h=hh)
+    if caption:
+        mono(slide, x - 0.06, y + h + 0.12, w + 0.12, 0.3, caption, size=10, color=INK2, track=0.2)
+
+
+# ---------------------------------------------------------------- data components
+def arrow(slide, x1, y1, x2, y2, color=INK2, lw=1.0):
+    c = line(slide, x1, y1, x2, y2, color=color, lw=lw)
+    ln = c.line._get_or_add_ln()
+    tail = ln.makeelement(qn("a:tailEnd"), {"type": "triangle", "w": "med", "len": "med"})
+    ln.append(tail)
+    return c
+
+
+def dotgrid(slide, x, y, cols, n, k, d=0.22, gap=0.08, on=RED, off=None, line_off=HAIR):
+    """n dots in rows of `cols`; the first k filled `on`."""
+    for i in range(n):
+        cx = x + (i % cols) * (d + gap) + d / 2
+        cy = y + (i // cols) * (d + gap) + d / 2
+        if i < k:
+            dot(slide, cx, cy, d, fill=on)
+        else:
+            dot(slide, cx, cy, d, fill=off, line=line_off, lw=0.75)
+
+
+def squares(slide, x, y, cols, n, k, s=0.26, gap=0.06, on=DENIM, off=None, line_off=HAIR):
+    for i in range(n):
+        sx = x + (i % cols) * (s + gap)
+        sy = y + (i // cols) * (s + gap)
+        if i < k:
+            rect(slide, sx, sy, s, s, fill=on)
+        else:
+            rect(slide, sx, sy, s, s, fill=off, line=line_off, lw=0.75)
+
+
+def flow(slide, items, x, y, w, h, gap=0.45, label_size=12, text_size=20, colors=None):
+    """Horizontal chain of white boxes: items = [(LABEL, text), ...]."""
+    n = len(items)
+    bw = (w - gap * (n - 1)) / n
+    for i, (lab, t) in enumerate(items):
+        bx = x + i * (bw + gap)
+        col = (colors[i] if colors else INK)
+        rect(slide, bx, y, bw, h, fill=WHITE, line=HAIR, lw=0.6)
+        mono(slide, bx + 0.18, y + 0.16, bw - 0.36, 0.3, lab, size=label_size, color=(RED if col == RED else INK2),
+             bold=True, track=0.8)
+        text(slide, bx + 0.18, y + 0.52, bw - 0.36, h - 0.6, t, size=text_size, color=col, spacing=1.08)
+        if i < n - 1:
+            arrow(slide, bx + bw + 0.06, y + h / 2, bx + bw + gap - 0.06, y + h / 2)
+    return bw
+
+
+def bignum(slide, x, y, w, num, unit="", size=120, color=INK, unit_size=30):
+    text(slide, x, y, w, size / 72 * 1.15, [[(num, {}), (unit, {"size": unit_size, "font": BODY, "color": INK2})]],
+         size=size, font=HEAD, color=color, spacing=0.9)
+
+
+def ev(slide, key, x, y, w, h, caption=None, fit="cover", desc=""):
+    """Evidence image if captured; otherwise a clearly marked capture slot."""
+    for ext in (".png", ".jpg", ".jpeg", ".webp"):
+        p = A("assets", "authentic", key + ext)
+        if os.path.exists(p):
+            return evidence_frame(slide, p, x, y, w, h, caption=caption, fit=fit)
+    rect(slide, x, y, w, h, fill=(222, 223, 221), line=HAIR, lw=0.6)
+    mono(slide, x + 0.2, y + h / 2 - 0.3, w - 0.4, 0.6, "EVIDENCE TO CAPTURE · " + (desc or key), size=11, color=MUTE,
+         align="c", anchor="m")
     if caption:
         mono(slide, x - 0.06, y + h + 0.12, w + 0.12, 0.3, caption, size=10, color=INK2, track=0.2)

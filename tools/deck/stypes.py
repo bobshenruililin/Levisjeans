@@ -40,9 +40,9 @@ def closeup_path(part):
 def opener(prs, section, number, name, questions, speakers, note):
     s = blank(prs, INDIGO)
     mono(s, MX, 0.5, 6, 0.3, f"{number} / 05", size=LABEL, color=FADED, track=1.0)
-    text(s, MX, 1.55, 8.2, 2.0, name, size=72, font=HEAD, color=WHITE, spacing=0.95)
+    text(s, MX, 1.15, 8.2, 2.2, name, size=64, font=HEAD, color=WHITE, spacing=0.95)
     paras = [[(q, {})] for q in questions]
-    text(s, MX, 3.75, 7.4, 2.6, paras, size=BODYPT, color=FADED, spacing=1.12, para_space=6)
+    text(s, MX, 3.75, 7.4, 2.6, paras, size=BODYPT, color=FADED, spacing=1.12, para_space=8)
     mono(s, MX, 6.75, 6, 0.3, speakers, size=LABEL, color=COPPER, track=1.0, bold=True)
     mm = A("assets", "anatomy", "guide", "opener", f"{section}.png")
     if os.path.exists(mm):
@@ -77,16 +77,22 @@ def map_slide(prs, name, note, lit="all", upto=None, current=None, frame_part=No
 
 
 # ---------------------------------------------------------------- close-up
-def closeup(prs, part, head, kicker, note, sub=None, color=WHITE, scale=None):
-    s = blank(prs, INDIGO)
+COL = 4.85   # text column width on close-ups
+
+
+def closeup(prs, part, head, kicker, note, sub=None, ground=PAPER, color=INK, scale=None, head_size=40):
+    """Editorial split: a text column on paper (or indigo), the macro photograph on the right."""
+    s = blank(prs, ground)
     p, placeholder = closeup_path(part)
-    cover(s, p)
-    mono(s, MX, 0.5, 5.2, 0.3, kicker, size=12, color=color, track=1.0)
-    text(s, MX, 0.95, 4.6, 3.6, head, size=44, font=HEAD, color=color, spacing=0.98)
+    cover(s, p, x=COL, y=0, w=SW - COL, h=SH)
+    if kicker:
+        mono(s, MX, 0.5, COL - MX - 0.3, 0.3, kicker, size=12, color=(FADED if ground == INDIGO else INK2), track=1.0)
+    if head:
+        text(s, MX, 0.95, COL - MX - 0.35, 3.6, head, size=head_size, font=HEAD, color=color, spacing=0.98)
     if sub:
-        text(s, MX, 4.7, 4.3, 1.8, sub, size=BODYPT, color=color, spacing=1.12)
-    tags = ["GENERATED"] if not placeholder else ["PLACEHOLDER"]
-    tag(s, SW - MX - 1.55, 6.92, tags[0], size=10, color=RED, w=1.55, hole=True)
+        text(s, MX, 4.55, COL - MX - 0.4, 2.0, sub, size=BODYPT, color=(FADED if ground == INDIGO else INK2), spacing=1.12)
+    lab = "GENERATED" if not placeholder else "PLACEHOLDER"
+    tag(s, SW - 0.35 - 1.55, 6.92, lab, size=10, color=RED, w=1.55, hole=True)
     notes(s, note)
     return s
 
