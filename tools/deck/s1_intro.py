@@ -190,7 +190,7 @@ So the pair is our map. [Touch each part of the demonstration pair.] The left le
          size=26, font=HEAD, color=INK, spacing=1.05)
     kicker(s, 7.9, 3.6, 4.8, "Every slide says whose evidence it is")
     for i, (t, d) in enumerate([("This pair", "our code, listings, record"),
-                                ("This brand", "Levi Strauss & Co. documents"),
+                                ("This brand", "Levi's own documents"),
                                 ("This sector", "garment studies elsewhere")]):
         y = 4.0 + i * 0.52
         kicker(s, 7.9, y + 0.04, 1.9, t, color=INK, size=11)
