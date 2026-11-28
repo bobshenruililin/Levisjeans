@@ -174,18 +174,21 @@ Evidence: Türkiye ban 2009; Clean Clothes Campaign (2012) documented sandblasti
           sources="Greenpeace East Asia (2010) Dirty Laundry / Xintang & Gurao sampling · Shen et al. (2019) on pollution relocation in Guangdong")
     headline(s, "Up the river from Hong Kong, metals turned up in 17 of 21 water and sediment samples.", w=11.0, h=1.5,
              size=36)
-    ev(s, "greenpeace-2010-xintang", MX, 2.35, 3.3, 3.6, caption="GREENPEACE EAST ASIA · 2010", desc="Greenpeace 2010 report cover")
+    ev(s, "greenpeace-2010-photo", MX, 2.35, 3.3, 1.6, desc="Greenpeace photo", fit="cover")
+    ev(s, "greenpeace-2010-title", MX, 4.15, 3.3, 0.3, fit="contain")
+    ev(s, "greenpeace-2010-keyline", MX, 4.6, 3.3, 0.35, fit="contain",
+       caption="GREENPEACE (2010) SUMMARY, REPRINT · KEY LINE HIGHLIGHTED")
     flow(s, [("DISCHARGE", "Dye and wash houses release metals."), ("TRANSPORT", "Rivers carry them downstream."),
              ("EXPOSURE", "Fish, crops, drinking water."), ("POSSIBLE OUTCOME", "Not measured here.")],
          4.45, 2.35, 8.28, 2.3, gap=0.3, text_size=17, label_size=11, colors=[INK, INK, INK, RED])
     text(s, 4.45, 5.0, 8.2, 1.0, "The samples show discharge, not dose: nobody's exposure was measured.",
          size=BODYPT, color=INK2, spacing=1.1)
     notes(s, """NETANYA · 5:45–6:10 · slide · about 55 words
-Dyeing happens closer than we think. Xintang, upriver in the Pearl River Delta, once made hundreds of millions of jeans a year. Greenpeace found metals such as lead and cadmium in seventeen of twenty-one water and sediment samples there and in Gurao. That shows discharge, not anyone's dose. Megan follows the hands that sew.
+Dyeing happens closer than we think. Xintang, upriver in the Pearl River Delta, once made hundreds of millions of jeans a year. Greenpeace found heavy metals, including cadmium, lead and mercury, in seventeen of twenty-one water and sediment samples there and in Gurao. That shows discharge, not anyone's dose. Megan follows the hands that sew.
 
 [Handoff: Megan steps forward on the map.]
 
-Evidence: Greenpeace East Asia (2010) sampling, Xintang and Gurao, Guangdong: 17 of 21 samples contained heavy metals (incl. lead, cadmium, chromium). The 21 covers both towns. Advocacy sampling; no exposure or disease measured; no Levi's link. Shen et al. (2019) document pollution-intensive industry relocating within Guangdong. Scale: THIS SECTOR.""")
+Evidence: Greenpeace East Asia (2010), 'The Dirty Secret behind Jeans and Bras', sampling Apr–Oct 2010 in Xintang and Gurao, Guangdong: 'five heavy metals (cadmium, chromium, mercury, lead, and copper) in 17 out of 21 water and sediment samples'; one sample's cadmium exceeded China's national limit 128-fold. Xintang: 'over 260 million pairs of jeans a year' (Greenpeace summary). The 21 covers both towns. Advocacy sampling; no exposure or disease measured; no Levi's link. Shen et al. (2019) document pollution-intensive industry relocating within Guangdong. Scale: THIS SECTOR.""")
 
     # ================================================================ MEGAN
     map_slide(prs, "m-before-hand", lit="hand", dim_soft="before", upto=3, current="hand", labels="part",
@@ -203,13 +206,13 @@ Evidence: GENERATED illustration; no face, no real person. Not a photograph of a
           sources="ILO, Rana Plaza Arrangement (1,134 deaths) · Clean Clothes Campaign, 16 Oct 2024 · just-style, Oct 2024")
     headline(s, "Rana Plaza produced a binding safety accord; Levi's joined its successor eleven years later.",
              w=11.6, h=1.5, size=36)
-    bignum(s, MX, 2.3, 5.0, "1,134", "", size=120, color=RED)
-    text(s, MX, 4.1, 4.6, 1.0, "people killed at Rana Plaza, Bangladesh, 24 April 2013.", size=BODYPT, color=INK,
+    bignum(s, MX, 2.15, 5.0, "1,134", "", size=120, color=RED)
+    text(s, MX, 3.95, 5.2, 1.0, "people killed at Rana Plaza, Bangladesh, 24 April 2013.", size=BODYPT, color=INK,
          spacing=1.1)
-    ev(s, "rana-plaza-news", 6.05, 2.3, 3.2, 3.5, caption="NEWS REPORT · APRIL 2013", desc="Rana Plaza news page (real)")
-    mono(s, 9.75, 2.35, 3.0, 0.3, "OCTOBER 2024", size=12, color=INK, bold=True, track=1.0)
-    text(s, 9.75, 2.7, 3.0, 3.2, "Levi's signs the International Accord and its Pakistan programme, after almost 70,000 petition signatures.",
-         size=20, color=INK, spacing=1.12)
+    ev(s, "rana-plaza-news", 6.35, 2.2, 6.38, 3.75, caption="BBC NEWS · 10 MAY 2013 · HEADER, UNALTERED", desc="Rana Plaza news page (real)", fit="cover")
+    mono(s, MX, 5.0, 5.4, 0.3, "OCTOBER 2024", size=12, color=INK, bold=True, track=1.0)
+    text(s, MX, 5.32, 5.6, 1.3, "Levi's signs the International Accord and its Pakistan programme, after almost 70,000 petition signatures.",
+         size=19, color=INK, spacing=1.1)
     notes(s, """MEGAN · 6:26–6:55 · slide · about 60 words
 In 2013 the Rana Plaza building in Bangladesh collapsed on garment workers. One thousand one hundred and thirty-four people died. Brands then signed a binding accord: independent inspections, and unions able to demand repairs. Levi's stayed outside it for eleven years. It signed the International Accord, for Pakistan, in October 2024, after almost seventy thousand people signed a petition.
 
