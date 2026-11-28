@@ -4,14 +4,14 @@ Target window **6:10–9:40** (210 s). Script: **447 words ≈ 3:18** at 135 wpm
 
 Read the spoken part aloud with a stopwatch. Keep the content; change the wording to your own voice. Square brackets are actions, not words to say. The *Evidence* paragraph is for Q&A and is not read out.
 
-## Slide 19
+## Slide 20
 
 > MEGAN · 6:10–6:18 · map · about 18 words
 
 [Touch the front pocket of the demonstration pair.]
 The thread climbs to the pocket, and to a worker's hand. Who benefits from the factory job, and who bears its risk?
 
-## Slide 20
+## Slide 21
 
 > MEGAN · 6:18–6:26 · close-up · about 15 words
 
@@ -20,7 +20,7 @@ Every pocket on this pair was guided under a needle by someone's hand.
 
 *Evidence:* GENERATED illustration; no face, no real person. Not a photograph of a worker in our pair's factory.
 
-## Slide 21
+## Slide 22
 
 > MEGAN · 6:26–6:55 · slide · about 60 words
 
@@ -29,7 +29,7 @@ In 2013 the Rana Plaza building in Bangladesh collapsed on garment workers. One 
 
 *Evidence:* ILO compensation arrangement uses 1,134 deaths. Clean Clothes Campaign (Oct 2024): Levi's signed the International Accord and the Pakistan Accord after years of campaigning; petition almost 70,000 signatures. Reports describe a fatal explosion at Combined Fabrics, a Levi's supplier in Pakistan, days before the announcement (one worker killed, four injured: just-style/CCC). The draft's "four deaths" is NOT supported; do not say it. Levi's has not joined the Bangladesh programme. Scale: SECTOR (collapse), BRAND (signing).
 
-## Slide 22
+## Slide 23
 
 > MEGAN · 6:55–7:25 · slide · about 60 words
 
@@ -38,7 +38,7 @@ This is Fahim. In February 2024 he lost his leg above the knee in a road acciden
 
 *Evidence:* ILO (2026) feature; photo © EIS Pilot Special Unit, used with credit as published by the ILO. Bangladesh's Employment Injury Scheme pilot began June 2022; ILO reports 92 contributing brands and a national scheme planned for July 2027. No product-level link between his factory and our pair. Scale: SECTOR.
 
-## Slide 23
+## Slide 24
 
 > MEGAN · 7:25–7:50 · slide · about 50 words
 
@@ -47,7 +47,7 @@ But one scheme is not protection. A study in seven Bangladeshi garment factories
 
 *Evidence:* Ahmed et al. (2020), case–control comparison of insured vs uninsured workers across seven factories. Trained-provider use rose; out-of-pocket difference not statistically significant. Non-randomised, so "no significant reduction" is not proof of no effect. WHO SDG 3.8.2 defines financial hardship from health spending. Scale: SECTOR (the axes are illustrative, not plotted values).
 
-## Slide 24
+## Slide 25
 
 > MEGAN · 7:50–8:25 · slide · about 70 words
 
@@ -56,7 +56,7 @@ So why not just boycott? Trade quotas from 1974 capped exports from Hong Kong an
 
 *Evidence:* Multi-Fibre Arrangement (1974) bilateral quotas; Spinanger (1998): Hong Kong supplied nearly 80% of developing-country clothing exports in the early 1960s. Desh–Daewoo partnership: ~130 trainees in Busan (Pusan), 1979 (World Bank). Heath & Mobarak (2015): village-level variation in access to garment jobs → younger girls' schooling up, older girls' paid work up, marriage and first births delayed. They estimate life events, not mortality. Scale: SECTOR.
 
-## Slide 25
+## Slide 26
 
 > MEGAN · 8:25–8:55 · slide · about 60 words
 
@@ -65,7 +65,7 @@ Prevention costs money. A buyer's price and deadline set what a factory can spen
 
 *Evidence:* IFC (2021) performance-linked supplier finance with LS&Co. (lower interest for eligible suppliers; financing stays on the supplier's balance sheet). International Accord: complaints mechanism, independent inspections, remediation verification. OECD (2018) on purchasing practices. Scale: THIS BRAND.
 
-## Slide 26
+## Slide 27
 
 > MEGAN · 8:55–9:40 · map · about 85 words
 

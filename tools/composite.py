@@ -111,6 +111,57 @@ def match_paper(d, base, region, margin):
     return d
 
 
+def _nconv(v, w, r):
+    return _blur(v * w, r) / (_blur(w, r) + 1e-6)
+
+
+def composite_part(base, d, region, margin_px):
+    """Change-aware paste of one edit window.
+    Paper (M0 low chroma): out = M0 + (D - background(D)) -> keeps labels, fibres, shadows; drops vignettes.
+    Denim: window core + genuinely changed pixels (dilated, closed, feathered) -> frames and seams never cut off."""
+    x0, y0, x1, y1 = [int(v * K) for v in region]
+    m = margin_px
+    X0, Y0, X1, Y1 = max(0, x0 - m), max(0, y0 - m), min(base.width, x1 + m), min(base.height, y1 + m)
+    B = np.asarray(base.crop((X0, Y0, X1, Y1))).astype(float)
+    D = np.asarray(d.crop((X0, Y0, X1, Y1))).astype(float)
+    h, w = B.shape[:2]
+    chB = B.max(2) - B.min(2)
+    paper = ((chB < 14) & (B.mean(2) > 150)).astype(float)
+    paper_s = np.clip(_blur(paper, 3), 0, 1)
+    # paper: keep M0's paper; take from the edit only genuinely new objects (blue fibres, white label/fibres)
+    chD = D.max(2) - D.min(2)
+    obj = ((chD > 20) | (D.mean(2) > 232) | ((D.mean(2) - B.mean(2) > 12) & (D.mean(2) > 196))) & (paper > 0.5)
+    obj_img = Image.fromarray((obj * 255).astype("uint8")).filter(ImageFilter.MedianFilter(5)).filter(ImageFilter.MaxFilter(5))
+    obj_a = np.asarray(obj_img.filter(ImageFilter.GaussianBlur(2))).astype(float) / 255
+    shadow = Image.new("L", (w, h), 0)
+    so = max(3, int(OUT_W * 0.004))
+    shadow.paste(obj_img.filter(ImageFilter.GaussianBlur(so * 2)), (so, so + 2))
+    sh = np.asarray(shadow).astype(float) / 255 * 0.22
+    out_paper = B * (1 - sh[..., None])
+    out_paper = out_paper * (1 - obj_a[..., None]) + D * obj_a[..., None]
+    # denim: core window + changed pixels
+    Bb = np.asarray(Image.fromarray(B.astype("uint8")).filter(ImageFilter.GaussianBlur(3))).astype(float)
+    Db = np.asarray(Image.fromarray(D.astype("uint8")).filter(ImageFilter.GaussianBlur(3))).astype(float)
+    changed = (np.abs(Bb - Db).sum(2) > 75) & (paper < 0.5)
+    ch_img = Image.fromarray((changed * 255).astype("uint8"))
+    ch_img = ch_img.filter(ImageFilter.MaxFilter(15)).filter(ImageFilter.MaxFilter(15)).filter(ImageFilter.MinFilter(11))
+    core = Image.new("L", (w, h), 0)
+    f = int(OUT_W * 0.008)
+    ImageDraw.Draw(core).rectangle([x0 - X0 + f, y0 - Y0 + f, x1 - X0 - f, y1 - Y0 - f], fill=255)
+    den = np.maximum(np.asarray(core), np.asarray(ch_img)).astype(float) / 255
+    den = np.clip(_blur(den, max(3, f)), 0, 1) * (1 - paper_s)
+    # fade everything to M0 at the outer margin
+    edge = Image.new("L", (w, h), 0)
+    ImageDraw.Draw(edge).rectangle([int(m * 0.6), int(m * 0.6), w - int(m * 0.6), h - int(m * 0.6)], fill=255)
+    edge = np.asarray(edge.filter(ImageFilter.GaussianBlur(int(m * 0.25)))).astype(float) / 255
+    a_den = (den * edge)[..., None]
+    a_pap = (paper_s * edge)[..., None]
+    out = B * (1 - a_den - a_pap) + D * a_den + out_paper * a_pap
+    base = base.copy()
+    base.paste(Image.fromarray(np.clip(out, 0, 255).astype("uint8")), (X0, Y0))
+    return base
+
+
 def window_mask(size, region, feather):
     m = Image.new("L", size, 0)
     x0, y0, x1, y1 = [v * K for v in region]
@@ -137,7 +188,7 @@ def main():
         return
     feather = int(OUT_W * 0.012)
     used = []
-    skip = set(os.environ.get("SKIP_EDITS", "D5-rivet").split(","))
+    skip = set(os.environ.get("SKIP_EDITS", "D5-rivet,D4-tag,D7-carelabel").split(","))
     for p in g.PARTS:
         if p["file"] in skip:
             continue
@@ -145,9 +196,20 @@ def main():
         if not dp:
             continue
         d, dinfo = fit(Image.open(dp), paper)
-        d = match_paper(d, base, p["region"], feather * 2)
-        base = Image.composite(d, base, window_mask(base.size, p["region"], feather))
+        base = composite_part(base, d, p["region"], int(OUT_W * 0.05))
         used.append(p["file"])
+    # components laid over the finished composite (e.g. the swing tag lifted by colour from its best take)
+    cal = json.load(open(os.path.join(AN, "anatomy-m0.json"))) if os.path.exists(os.path.join(AN, "anatomy-m0.json")) else {}
+    for comp in [cal.get("care_component"), cal.get("tag_component")]:
+      if comp and os.path.exists(os.path.join(AN, comp["source"])):
+        src = Image.open(os.path.join(AN, comp["source"])).convert("RGB").resize(base.size, Image.LANCZOS)
+        mk = Image.open(os.path.join(AN, comp["mask"])).convert("L").resize(base.size, Image.LANCZOS)
+        sh = Image.new("L", base.size, 0)
+        sh.paste(mk.filter(ImageFilter.GaussianBlur(int(OUT_W * 0.004))), (int(OUT_W * 0.003), int(OUT_W * 0.004)))
+        dark = Image.eval(base, lambda v: int(v * 0.72))
+        base = Image.composite(dark, base, Image.eval(sh, lambda v: int(v * 0.45)))
+        base = Image.composite(src, base, mk.filter(ImageFilter.GaussianBlur(1)))
+        used.append(comp["source"] + " component")
     base.save(os.path.join(AN, "composite.png"), optimize=True)
     print("composite.png written with edits:", used or "none (M0 only)")
 

@@ -51,18 +51,18 @@ def opener(prs, section, number, name, questions, speakers, note):
     else:
         x0 = MX
         text(s, MX, 1.15, 8.2, 2.2, name, size=64, font=HEAD, color=WHITE, spacing=0.95)
-    text(s, x0, 0.62, 4.4, 1.6, name, size=36, font=HEAD, color=WHITE, spacing=0.98)
+    text(s, x0, 0.62, 3.6, 1.6, name, size=32, font=HEAD, color=WHITE, spacing=0.98)
     paras = [[(q, {})] for q in questions]
-    text(s, x0, 2.35, 4.3, 3.6, paras, size=22, color=FADED, spacing=1.15, para_space=10)
-    mono(s, x0, 6.75, 4.3, 0.3, speakers, size=16, color=COPPER, track=1.0, bold=True)
+    text(s, x0, 2.3, 3.55, 4.2, paras, size=19, color=FADED, spacing=1.15, para_space=10)
+    mono(s, x0, 6.75, 3.6, 0.3, speakers, size=14, color=COPPER, track=1.0, bold=True)
     mm = A("build", "opener", f"{section}.png")
     if not os.path.exists(mm):
         mm = A("assets", "anatomy", "guide", "opener", f"{section}.png")
     if os.path.exists(mm):
         from PIL import Image as _I
         iw, ih = _I.open(mm).size
-        h = 6.5
-        image(s, mm, SW - 0.45 - h * iw / ih, 0.5, h=h)
+        h = 6.3
+        image(s, mm, SW - 0.4 - h * iw / ih, 0.6, h=h)
     notes(s, note)
     return s
 

@@ -150,13 +150,34 @@ def line(slide, x1, y1, x2, y2, color=HAIR, lw=0.75, dash=False):
     return c
 
 
+def deriv(path, max_px=2400, q=88):
+    """Optimised derivative for embedding (masters stay untouched): JPEG for large opaque images."""
+    try:
+        if os.path.getsize(path) < 1_200_000 or path.lower().endswith((".jpg", ".jpeg")):
+            return path
+        from PIL import Image as _I
+        im = _I.open(path)
+        if im.mode in ("RGBA", "LA") or (im.mode == "P" and "transparency" in im.info):
+            return path
+        out_dir = A("build", "deriv")
+        os.makedirs(out_dir, exist_ok=True)
+        out = os.path.join(out_dir, os.path.splitext(os.path.basename(path))[0] + f"-{max_px}.jpg")
+        if not os.path.exists(out) or os.path.getmtime(out) < os.path.getmtime(path):
+            im = im.convert("RGB")
+            im.thumbnail((max_px, max_px), _I.LANCZOS)
+            im.save(out, quality=q, optimize=True, progressive=True)
+        return out
+    except Exception:
+        return path
+
+
 def image(slide, path, x, y, w=None, h=None, crop=None):
     kw = {}
     if w is not None:
         kw["width"] = Inches(w)
     if h is not None:
         kw["height"] = Inches(h)
-    pic = slide.shapes.add_picture(path, Inches(x), Inches(y), **kw)
+    pic = slide.shapes.add_picture(deriv(path), Inches(x), Inches(y), **kw)
     if crop:
         l, t, r, b = crop
         pic.crop_left, pic.crop_top, pic.crop_right, pic.crop_bottom = l, t, r, b
@@ -175,7 +196,7 @@ def cover(slide, path, x=0, y=0, w=SW, h=SH):
     else:
         keep = img / box
         c = (0, (1 - keep) / 2, 0, (1 - keep) / 2)
-    pic = slide.shapes.add_picture(path, Inches(x), Inches(y), Inches(w), Inches(h))
+    pic = slide.shapes.add_picture(deriv(path), Inches(x), Inches(y), Inches(w), Inches(h))
     pic.crop_left, pic.crop_top, pic.crop_right, pic.crop_bottom = c
     return pic
 

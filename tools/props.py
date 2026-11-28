@@ -39,33 +39,44 @@ ITEMS = [("LUNGS", "71 of 74 former sandblasters ill"),
 SRC_LINE = "Akgun 2015 · Greenpeace 2010 · ILO 2024 · The Or Foundation (estimate)"
 
 
+import receipt as R
+
+
 def receipt_front(scale=1.0):
-    return f"""
-<div class="r" style="font-size:{scale}em">
-  <div class="mono small center">GHAD2001 · GROUP 4 · ILLUSTRATIVE</div>
-  <div class="rule"></div>
-  <div class="mono big">501 ORIGINAL</div>
-  <div class="mono">TEACH ME DESTRUCTED · PC9 005013599</div>
-  <div class="row mono price"><span>PAID</span><span>HK${F.PRICE_SALE}</span></div>
-  <div class="mono small">LIST HK${F.PRICE_LIST:,} · −83% · SOLD OUT</div>
-  <div class="rule dash"></div>
-  <div class="mono small">NOT ON THIS RECEIPT</div>
-  <div class="row mono"><span>WATER</span><span class="red b">—</span></div>
-  <div class="row mono"><span>LUNGS</span><span class="red b">—</span></div>
-  <div class="row mono"><span>WAGES</span><span class="red b">—</span></div>
-  <div class="row mono"><span>DRAINS</span><span class="red b">—</span></div>
-  <div class="mono small center" style="margin-top:auto">TURN OVER AT THE END ↻</div>
-</div>"""
+    rows = []
+    for row in R.FRONT:
+        k = row[0]
+        if k == "rule":
+            rows.append('<div class="rule"></div>')
+        elif k == "dash":
+            rows.append('<div class="rule dash"></div>')
+        elif k == "small":
+            rows.append(f'<div class="mono small">{row[1]}</div>')
+        elif k == "big":
+            rows.append(f'<div class="mono big">{row[1]}</div>')
+        elif k == "row":
+            rows.append(f'<div class="row mono"><span>{row[1]}</span><span>{row[2]}</span></div>')
+        elif k == "total":
+            rows.append(f'<div class="row mono" style="font-size:1.45em;font-weight:600;border-top:1.5px solid #16181D;padding-top:.3em"><span>{row[1]}</span><span>{row[2]}</span></div>')
+        elif k == "red":
+            rows.append(f'<div class="mono small red b">{row[1]}</div>')
+        elif k == "mid":
+            rows.append(f'<div class="mono mid b">{row[1]}</div>')
+    return f'<div class="r" style="font-size:{scale}em">' + "".join(rows) + "</div>"
 
 
 def receipt_back(scale=1.0, compact=False):
-    rows = "".join(f"""<div class="row item"><span class="mono b">{k}</span><span class="serif claim">{v}</span></div>""" for k, v in ITEMS)
+    rows = "".join(f"""
+  <div class="item">
+    <div class="row"><span class="mono b">{k}</span><span class="serif claim">{v}</span></div>
+    <div class="mono fix">→ {fix.upper()}</div>
+  </div>""" for k, v, fix in R.BACK)
     return f"""
 <div class="r" style="font-size:{scale}em">
-  <div class="mono red b head">WHO PAID FOR THE REST?</div>
+  <div class="mono red b head">{R.BACK_TITLE}</div>
   <div class="rule"></div>{rows}
-  <div class="serif q" style="margin-top:auto">If value can travel across borders, why shouldn't responsibility?</div>
-  <div class="mono tiny">{SRC_LINE}</div>
+  <div class="serif q">{R.BACK_LINE}</div>
+  <div class="mono tiny">{R.BACK_SOURCES.upper()}</div>
 </div>"""
 
 
@@ -102,7 +113,7 @@ def main():
     jobs = []
     # 1. Oversized receipt: 140 x 297 mm strip on A4, duplex (flip on long edge)
     strip = "position:absolute; left:31.5mm; top:43.5mm; width:147mm; height:210mm; outline: .3pt dashed #bbb;"
-    body = f"<div class='page'><div style='{strip}'>{receipt_front(1.45)}</div></div><div class='page'><div style='{strip}'>{receipt_back(1.45)}</div></div>"
+    body = f"<div class='page'><div style='{strip}'>{receipt_front(1.45)}</div></div><div class='page'><div style='{strip}'>{receipt_back(1.12)}</div></div>"
     jobs.append(("receipt-oversized-duplex", write("receipt", doc(body))))
     # 2. Seat copies: 4-up A6, front page then back page (columns swapped for long-edge duplex)
     def grid(cells):

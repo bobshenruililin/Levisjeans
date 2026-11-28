@@ -4,20 +4,20 @@ Target window **17:20–20:00** (160 s). Script: **350 words ≈ 2:35** at 135 w
 
 Read the spoken part aloud with a stopwatch. Keep the content; change the wording to your own voice. Square brackets are actions, not words to say. The *Evidence* paragraph is for Q&A and is not read out.
 
-## Slide 51
+## Slide 52
 
 > HANSON · 17:20–17:27 · opener · about 15 words
 
 To conclude: what globalisation does to this pair, and what should change.
 
-## Slide 52
+## Slide 53
 
 > HANSON · 17:27–17:40 · map · about 30 words
 
 [Hold up the whole demonstration pair.]
 Here is the whole pair again. The red thread has joined every part, and it ends where it began: at the tag, the record, with the people who make decisions.
 
-## Slide 53
+## Slide 54
 
 > HANSON · 17:40–18:25 · slide · about 90 words
 
@@ -26,7 +26,7 @@ Think of two people whose lives changed because a company could place an order a
 
 *Evidence:* synthesis of the case studies above; locations explain mechanisms and do not reconstruct one itinerary for style 005013599.
 
-## Slide 54
+## Slide 55
 
 > HANSON · 18:25–19:20 · slide · about 115 words
 
@@ -35,7 +35,7 @@ So, three decisions, and for each one somebody who pays, somebody who checks and
 
 *Evidence:* EC indicative timetable for the textile Digital Product Passport delegated act (target 2027); dates of application depend on the rule. ILO technical brief: national Employment Injury Scheme planned July 2027. Directive (EU) 2025/1892 EPR by 17 Apr 2028 with no destination-country transfer. ARC (Sept 2026) shows a voluntary pilot exists. These are recommendations; costs not estimated.
 
-## Slide 55
+## Slide 56
 
 > HANSON · 19:20–19:45 · slide · about 55 words
 
@@ -44,7 +44,7 @@ Turn the receipt over. On the back is everything the front could not price: the 
 
 [If seat receipts were handed out: "Turn yours over too."]
 
-## Slide 56
+## Slide 57
 
 > HANSON · 19:45–20:00 · close · about 30 words
 

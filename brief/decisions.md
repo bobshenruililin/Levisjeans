@@ -19,3 +19,13 @@ Each entry gives what we decided, why, and who decided. **Settled** decisions fr
 | 13 | 28 Nov | The red thread is straight and taut between pins | Reads as an investigation board; Catmull curves overshot | Done |
 | 14 | 28 Nov | HK textile export value HK$1,458/t, so **under HK$1 for our pair** | EPD 2024, Plate 3.6; the pair weight is our estimate | Done |
 | 15 | 28 Nov | Levi's is **not** in the Apparel Recovery Coalition; we say so | Four brands: H&M, Inditex, BESTSELLER, adidas | Done |
+| 16 | 28 Nov | **Images generated in-house** with `gpt-image-2.6-sunburst` (OpenAI Images API, edits endpoint with real references); `quality=max` + `complexity=high` for finals | Bob's instruction; images support the document, typography stays native | Done |
+| 17 | 28 Nov | **M0 = take 2** (button fly, knee-centred rips) + a masked accuracy edit: the 501's fly buttons are **concealed** behind a placket | Accuracy to the real 501 | Done |
+| 18 | 28 Nov | Edit windows recalibrated to the real M0 (`assets/anatomy/anatomy-m0.json`); change-aware compositing (paper keeps M0, only new objects transfer) | Removes vignettes and halos; frames never cut | Done |
+| 19 | 28 Nov | Tag and care label composited as **colour-lifted components** (tag from take 2 for shape consistency with the opener tags and C4) | Consistency across the map, openers and close-ups | Done |
+| 20 | 28 Nov | Rejected: D4 takes 1 and 3, D5 rivet, D6 take 1, the first tags 02 and 03, M0 take 1 (reasons in `ledger.csv`) | QA | Done |
+| 21 | 28 Nov | **Fewer secondary labels:** no running head, no five-name nav strip, one scale tag, no close-up kickers. The little photographic pair with a red dot is the navigation | Bob's feedback | Done |
+| 22 | 28 Nov | Section openers are **photographed swing tags** printed with the section name (one tag, text-only edits), beside the questions and the little jeans with the section's parts in red | Signs generated as images; the record motif | Done |
+| 23 | 28 Nov | **Receipt shortened** to item, price and four unpriced costs; the back gives four costs → who pays. Seat copies: 8 sheets (31 seats) | Bob: the old receipt was too long and unclear | Done |
+| 24 | 28 Nov | Campaign stills are real: *Launderette* (Google Arts & Culture / Sunspel), Beyoncé (Hypebeast), Rosé (ELLE SG), Alia Bhatt (PR Newswire) | Real people and campaigns are never generated | Done |
+| 25 | 28 Nov | No real Kantamanto photo could be licensed; the Accra slide shows a GENERATED bale labelled as an object, not the place. Kojima photo blocked (Wikimedia 429); the patchwork close-up stands in | Honesty about what is real | Open: add `kantamanto-photo.jpg` if one is found |

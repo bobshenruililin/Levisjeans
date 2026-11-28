@@ -44,6 +44,15 @@ Our pair listed at eleven hundred and ninety-nine Hong Kong dollars and sold out
 
 ## Slide 4
 
+> BOB · 1:05–1:10 · close-up · no new words
+
+[Silent beat while the record slide is set up; or say: "Every pair carries a code."]
+
+
+*Evidence:* GENERATED close-up of a swing tag printed with our product code.
+
+## Slide 5
+
 > BOB · 1:05–1:40 · slide 4 · about 85 words
 
 So we looked for the record. For jeans sold in France, Levi's publishes the country of every stage. A sister 501: fabric, weaving, dyeing, sewing and laundry, all in Türkiye. Our code has no record, and no listing names a factory. The difference is a law: France has required this since 2023. Hong Kong shoppers get "Made in" and a blank. Our own limit: the pair sold out on the tenth of November. We never held it.
@@ -53,7 +62,7 @@ So we looked for the record. For jeans sold in France, Levi's publishes the coun
 
 *Evidence:* productinfo.levi.com/products/00501-0162 lists 7 stages, all "Turkiye", for each purchase order (we counted about 246 PO records on 28 Nov 2026). productinfo.levi.com/products/00501-3599 returns "No product information found". The France record names countries, not factories. Legal basis: France's anti-waste and circular economy law (AGEC, 2020), art. 13-I, decree no. 2022-748: country of weaving, dyeing/printing and making-up, for textiles placed on the French market from 1 Jan 2023. The EU's textile Digital Product Passport is still being drafted (target 2027).
 
-## Slide 5
+## Slide 6
 
 > BOB · 1:40–2:05 · slide 5 · about 60 words
 
@@ -61,7 +70,7 @@ So the pair is our map. [Touch each part of the demonstration pair as you name i
 
 [The thread starts at the tag. Every map that returns shows it a little longer.]
 
-## Slide 6
+## Slide 7
 
 > BOB · 2:05–2:30 · slide 6 · about 70 words
 

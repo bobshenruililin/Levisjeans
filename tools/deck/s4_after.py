@@ -1,4 +1,5 @@
 """IV · After consumption · Yewon 14:40-17:20"""
+import os
 from kit import *
 from stypes import *
 import mapviz as mv
@@ -28,21 +29,20 @@ Evidence: GENERATED close-up.""")
     frame(s, "after", Y, ["sector", "pair"], part="hems",
           sources="HK EPD, Monitoring of Solid Waste in Hong Kong: Waste Statistics for 2024 (Dec 2025), Tables 2.x, Plates 3.3 and 3.6")
     headline(s, "Hong Kong buries 400 tonnes of textiles a day and exports most of what it recovers.", w=11.6, h=1.3)
-    bignum(s, MX, 2.2, 5.0, "400", " t/day", size=120)
-    text(s, MX, 3.95, 4.8, 1.0, "of textiles sent to landfill in 2024: 3.8% of municipal waste.", size=22,
-         color=INK, spacing=1.1)
-    x = 6.1
-    rows = [("25,100 t", "recovered for recycling in the year"),
-            ("66%", "of that “delivered outside Hong Kong for recycling”"),
-            ("HK$1,458", "declared value per tonne exported: under HK$1 for our pair")]
+    genimg(s, "S-bag", MX, 1.95, 4.3, 4.4)
+    x = 5.3
+    bignum(s, x, 1.85, 3.6, "400", "", size=96)
+    text(s, x, 3.35, 3.3, 1.0, "tonnes of textiles a day to landfill, 2024 (3.8% of waste)", size=17, color=INK2, spacing=1.05)
+    rows = [("25,100 t", "recovered in the year"), ("66%", "of it “delivered outside Hong Kong”"),
+            ("HK$1,458", "declared per tonne: under HK$1 for our pair")]
     for i, (n, d) in enumerate(rows):
-        y = 2.2 + i * 0.95
-        line(s, x, y - 0.08, 12.73, y - 0.08, color=HAIR, lw=0.5)
-        text(s, x, y, 2.6, 0.7, n, size=32, font=HEAD, color=(RED if i == 2 else INK))
-        text(s, x + 2.7, y + 0.06, 3.9, 0.8, d, size=18, color=INK2, spacing=1.05)
-    text(s, MX, 5.35, 12.1, 0.8, [[("A declaration is not proof of processing: ", {"color": RED}),
-                                   ("only a receiving facility's records show what happened next.", {})]],
-         size=BODYPT, color=INK)
+        y = 1.95 + i * 1.02
+        line(s, 8.95, y - 0.08, 12.73, y - 0.08, color=HAIR, lw=0.5)
+        text(s, 8.95, y, 3.8, 0.55, n, size=28, font=HEAD, color=(RED if i == 2 else INK))
+        text(s, 8.95, y + 0.5, 3.8, 0.5, d, size=15, color=INK2)
+    text(s, x, 5.2, 7.4, 1.2, [[("A declaration is not proof of processing: ", {"color": RED}),
+                                ("only a receiving facility's records show what happened next.", {})]],
+         size=20, color=INK, spacing=1.1)
     notes(s, """YEWON · 15:06–15:40 · slide · about 75 words
 Putting jeans in a collection bin takes seconds. In 2024 Hong Kong sent four hundred tonnes of textiles to landfill every day. It recovered about twenty-five thousand tonnes in the whole year, and two thirds of that was recorded as "delivered outside Hong Kong for recycling". Those exports were declared at fourteen hundred and fifty-eight dollars a tonne. Our pair listed at eleven hundred and ninety-nine; it would leave Hong Kong worth less than a dollar. And a declaration is not proof of processing.
 
@@ -81,7 +81,11 @@ Evidence: EEA Circularity Metrics Lab (published 27 Feb 2025, modified 14 Apr 20
     frame(s, "after", Y, "sector", part="hems",
           sources="The Or Foundation (advocacy) Kantamanto estimates · Atmos (2022) · Accra Metropolitan Assembly · WHO solid waste and health · Brooks (2015) Clothing Poverty")
     headline(s, "In Accra, about four in ten second-hand garments leave the market as waste.", w=11.6, h=1.3)
-    ev(s, "kantamanto-photo", MX, 2.2, 5.2, 3.9, caption="KANTAMANTO MARKET, ACCRA · PHOTO CREDIT ON CAPTURE", desc="Kantamanto photo (real, credited)")
+    if os.path.exists(A("assets", "authentic", "kantamanto-photo.jpg")):
+        ev(s, "kantamanto-photo", MX, 2.2, 5.2, 3.9, caption="KANTAMANTO MARKET, ACCRA")
+    else:
+        genimg(s, "S-bale", MX, 2.0, 5.2, 4.3)
+        mono(s, MX, 6.42, 4.2, 0.25, "A BALE LIKE THOSE SOLD AT KANTAMANTO", size=9, color=INK2, track=0.6)
     mono(s, 6.35, 2.2, 6.3, 0.3, "THE OR FOUNDATION (ADVOCACY GROUP) ESTIMATES", size=11, color=INK2, bold=True, track=0.6)
     text(s, 6.35, 2.55, 6.4, 0.9, "≈ 15 million garments a week arrive; ≈ 40% leave as waste.", size=22, color=INK,
          spacing=1.08)
@@ -102,18 +106,17 @@ Evidence: The Or Foundation estimates (~15 million items/week; ~40% leave as was
     frame(s, "after", Y, ["sector", "brand"], part="hems",
           sources="Directive (EU) 2025/1892, Art. 22a–22d (in force 16 Oct 2025) · Circle Economy / Apparel Recovery Coalition, 29 Sept 2026 · LS&Co. 2025 metrics")
     headline(s, "Europe's producer fees stop at Europe's border; Accra's costs do not.", w=11.6, h=1.0)
-    bw = 3.85
+    genimg(s, "S-sorting", MX, 1.85, 12.13, 2.75)
     for i, (k, v) in enumerate([("REUSE", "Needs another wearer and local demand."), ("FIBRE", "Needs a suitable textile and a processor."),
                                 ("SAFE DISPOSAL", "Needs someone to pay for the residue.")]):
-        x = MX + i * (bw + 0.3)
-        rect(s, x, 2.05, bw, 1.55, fill=WHITE, line=HAIR, lw=0.6)
-        mono(s, x + 0.2, 2.2, bw - 0.4, 0.3, k, size=12, color=(RED if i == 2 else INK), bold=True, track=1.0)
-        text(s, x + 0.2, 2.6, bw - 0.4, 0.9, v, size=20, color=INK, spacing=1.08)
+        x = MX + 0.9 + i * 3.95
+        mono(s, x, 4.78, 3.6, 0.3, k, size=12, color=(RED if i == 2 else INK), bold=True, track=1.0)
+        text(s, x, 5.08, 3.6, 0.6, v, size=16, color=INK2, spacing=1.05)
     for i, (k, v, col) in enumerate([("EU · BY 17 APRIL 2028", "Every member state must run a textile producer-responsibility scheme. Fees stay in Europe.", INK),
                                       ("ACCRA · 29 SEPT 2026", "Four brands launch a voluntary Apparel Recovery Coalition with The Or Foundation. Levi's is not one of them.", INK)]):
         x = MX + i * 6.15
-        mono(s, x, 4.05, 5.9, 0.3, k, size=12, color=INK2, bold=True, track=0.8)
-        text(s, x, 4.42, 5.8, 1.6, v, size=22, color=col, spacing=1.1)
+        mono(s, x, 5.72, 5.9, 0.3, k, size=11, color=INK2, bold=True, track=0.8)
+        text(s, x, 6.0, 5.8, 0.9, v, size=16, color=col, spacing=1.08)
     notes(s, """YEWON · 16:45–17:20 · slide · about 75 words
 At the sorting table a garment has three futures: another wearer, usable fibre, or disposal that somebody has to pay for. Europe now makes producers pay for textile collection: every member state must run a scheme by April 2028. But those fees stay in Europe. In September, four brands launched a voluntary coalition in Accra to test paying across the border. Levi's is not one of them. Hanson brings the thread home.
 

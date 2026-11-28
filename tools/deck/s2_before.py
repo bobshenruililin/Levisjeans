@@ -37,23 +37,19 @@ Evidence: illustration (GENERATED). The five questions are the course's flow fra
     frame(s, "before", N, "brand", part="cotton",
           sources="Levi Strauss & Co. (2015) The Life Cycle of a Jean, modelled 501 · HK Water Supplies Dept, Annual Report 2024/25")
     headline(s, "Most of a pair's water is used in the cotton field, before anyone sees the jeans.")
-    bignum(s, MX, 2.35, 6.5, "2,565", " litres", size=120)
-    text(s, MX, 4.15, 5.6, 1.0, "of 3,781 litres over one modelled pair's life: 68% in the field.", size=BODYPT,
+    bignum(s, MX, 2.1, 6.5, "2,565", " litres", size=110)
+    text(s, MX, 3.75, 6.3, 1.0, "of 3,781 litres over one modelled pair's life (68%): about 28 days of a Hong Kong resident's household water.", size=20,
          color=INK, spacing=1.1)
-    # stacked bar
-    bx, by, bw, bh = 7.2, 2.55, 5.5, 0.62
-    parts = [(0.68, DENIM, "FIBRE 68%"), (0.23, FADED, "HOME CARE 23%"), (0.09, (205, 210, 218), "OTHER 9%")]
-    x = bx
-    for f, c, lab in parts:
-        rect(s, x, by, bw * f, bh, fill=c)
-        x += bw * f
-    mono(s, bx, by + bh + 0.1, 2.5, 0.3, "FIBRE 68%", size=11, color=INK2, bold=True)
-    mono(s, bx + 2.6, by + bh + 0.1, bw - 2.6, 0.3, "HOME CARE 23% · OTHER 9%", size=11, color=INK2, bold=True, align="r")
-    text(s, 7.2, 3.75, 5.5, 1.0, "≈ 28 days of one Hong Kong resident's household water.", size=BODYPT, color=INK,
-         spacing=1.1)
-    text(s, MX, 5.35, 11.5, 1.0, [[("But volume is not harm. ", {"color": RED}),
-                                   ("A litre from a rain-fed field is not a litre taken from a shrinking river.", {})]],
-         size=BODYPT, color=INK2, spacing=1.1)
+    bx, by, bw, bh = MX, 4.7, 6.3, 0.5
+    for f, c in [(0.68, DENIM), (0.23, FADED), (0.09, (190, 196, 206))]:
+        rect(s, bx, by, bw * f, bh, fill=c)
+        bx += bw * f
+    mono(s, MX, by + bh + 0.08, 3.0, 0.3, "FIBRE 68%", size=11, color=INK2, bold=True)
+    mono(s, MX + 3.0, by + bh + 0.08, 3.3, 0.3, "HOME CARE 23% · OTHER 9%", size=11, color=INK2, bold=True, align="r")
+    text(s, MX, 5.75, 6.4, 0.9, [[("Volume is not harm: ", {"color": RED}),
+                                  ("a rain-fed litre is not a litre taken from a shrinking river.", {})]],
+         size=20, color=INK2, spacing=1.1)
+    genimg(s, "S-water", 7.35, 1.95, 5.38, 4.4)
     notes(s, """NETANYA · 3:05–3:35 · slide · about 65 words
 In Levi's own life-cycle study, one modelled 501 used about three thousand seven hundred litres of water. Two thirds of it was used growing the cotton: about four weeks of a Hong Kong resident's household water. But litres mislead. A litre of rain in a wet field is not a litre taken from a river a town drinks from. What matters is local scarcity.
 
@@ -106,8 +102,7 @@ Evidence: the 2015 LCA reports four indicators (climate change, water consumptio
     frame(s, "before", N, ["pair", "brand", "sector"], part="cotton", generated=True,
           sources="Levi's US listing (group record, 10 Nov 2026) · LS&Co. factory & mill list · USGS mineral summaries · Cotton Incorporated")
     headline(s, "\"100% cotton\" leaves out the copper, the dye and the chemistry.", w=8.6, h=1.0)
-    p, _ = closeup_path("materials")
-    evidence_frame(s, p, 7.6, 2.2, 5.1, 3.2)
+    genimg(s, "C10-materials", 7.6, 2.05, 5.13, 3.5)
     cols = [("THIS PAIR", "Made in China, says the US listing. No factory is named.", INK),
             ("THIS BRAND", "Denim from Tier 2 mills, e.g. in China, Pakistan and Mexico.", INK),
             ("THIS SECTOR", "Rivets from mined copper and zinc; indigo is a petrochemical dye.", INK)]
@@ -157,12 +152,19 @@ Evidence: Akgun et al. (2015), 4-year follow-up: 74 of an original 145 former sa
     frame(s, "before", N, ["brand", "sector"], part="knee",
           sources="Clean Clothes Campaign (2012) Deadly Denim; (2019) Bleached Denim · LS&Co. (2010) ban; (2018) Project F.L.X. · OSHA laser hazards")
     headline(s, "Each fix moved the hazard: to another country, another chemical, another machine.", w=10.5, h=1.5)
-    flow(s, [("2009 · TÜRKIYE BANS IT", "Sandblasting moves to less regulated workshops abroad."),
-             ("2010 · LEVI'S BANS IT", "Hand-sanding and permanganate spray take its place."),
-             ("2018 · LEVI'S LASERS", "≈ 90 seconds a pair. New risks: fumes, beams, maintenance.")],
-         MX, 2.55, 12.1, 2.1, text_size=22)
-    text(s, MX, 5.1, 12, 0.8, [[("What protects lungs is not the ban but the controls: ", {}),
-                                ("enclose, extract, guard, inspect.", {"color": RED})]], size=BODYPT, color=INK)
+    cols = [("S-sand", "2009 · TÜRKIYE BANS IT", "Sandblasting moves to less regulated workshops abroad."),
+            ("S-spray", "2010 · LEVI'S BANS IT", "Hand-sanding and permanganate spray take its place."),
+            ("S-laser", "2018 · LEVI'S LASERS", "≈ 90 seconds a pair. New risks: fumes, beams, maintenance.")]
+    cw, gap = 3.85, 0.27
+    for i, (img, lab, t) in enumerate(cols):
+        x = MX + i * (cw + gap)
+        genimg(s, img, x, 2.05, cw, 2.45, label=(i == 2))
+        if i < 2:
+            arrow(s, x + cw + 0.03, 3.28, x + cw + gap - 0.03, 3.28, color=INK)
+        mono(s, x, 4.72, cw, 0.3, lab, size=12, color=INK, bold=True, track=0.8)
+        text(s, x, 5.05, cw, 0.9, t, size=17, color=INK, spacing=1.05)
+    text(s, MX, 6.15, 11.0, 0.6, [[("What protects lungs is not the ban but the controls: ", {}),
+                                 ("enclose, extract, guard, inspect.", {"color": RED})]], size=19, color=INK)
     notes(s, """NETANYA · 5:25–5:45 · slide · about 50 words
 Turkey banned sandblasting in 2009, and campaigners found the work moving to Bangladesh. Levi's banned it in 2010; hand-sanding and chemical sprays took over. In 2018 Levi's introduced lasers, about ninety seconds a pair. Each fix moved the hazard. What protects a lung is enclosure, extraction and inspection.
 
@@ -285,14 +287,19 @@ Evidence: Multi-Fibre Arrangement (1974) bilateral quotas; Spinanger (1998): Hon
     frame(s, "before", M, "brand", part="hand",
           sources="IFC (2021) IFC and Levi Strauss & Co. deepen partnership · International Accord (2026) · OECD (2018) due diligence guidance, garment sector")
     headline(s, "Who pays for the extraction fan?", w=10, h=1.0)
-    flow(s, [("BUYER TERMS", "Price and deadline."), ("FACTORY CONTROLS", "Ventilation, safe hours."),
-             ("WORKER EXPOSURE", "What a worker breathes.")], MX, 1.95, 12.1, 1.45, text_size=22,
-         colors=[INK, INK, RED])
-    for i, (k, v, col) in enumerate([("SUPPLIER FINANCE · IFC–LEVI'S 2021", "Cheaper loans for suppliers that improve. The supplier still carries the debt.", INK),
-                                      ("BINDING WORKER VOICE · THE ACCORD", "Complaints, independent inspection, verified repairs. Workers can trigger it.", INK)]):
-        x = MX + i * 6.15
-        mono(s, x, 3.95, 5.9, 0.3, k, size=12, color=INK2, bold=True, track=0.8)
-        text(s, x, 4.32, 5.8, 1.4, v, size=BODYPT, color=col, spacing=1.1)
+    for i, (k, v, col) in enumerate([("BUYER TERMS", "Price and deadline.", INK), ("FACTORY CONTROLS", "Ventilation, safe hours.", INK),
+                                      ("WORKER EXPOSURE", "What a worker breathes.", RED)]):
+        y = 1.95 + i * 0.62
+        mono(s, MX, y + 0.06, 2.6, 0.3, k, size=12, color=(RED if col == RED else INK2), bold=True, track=0.8)
+        text(s, MX + 2.7, y, 4.0, 0.5, v, size=21, color=col)
+        if i < 2:
+            arrow(s, MX + 0.2, y + 0.36, MX + 0.2, y + 0.6, color=INK2)
+    for i, (k, v) in enumerate([("SUPPLIER FINANCE · IFC–LEVI'S 2021", "Cheaper loans for suppliers that improve. The supplier still carries the debt."),
+                                ("BINDING WORKER VOICE · THE ACCORD", "Complaints, independent inspection, verified repairs. Workers can trigger it.")]):
+        y = 4.0 + i * 1.25
+        mono(s, MX, y, 6.6, 0.3, k, size=12, color=INK2, bold=True, track=0.8)
+        text(s, MX, y + 0.33, 6.6, 0.9, v, size=20, color=INK, spacing=1.08)
+    genimg(s, "S-fan", 7.75, 1.95, 4.98, 4.45)
     notes(s, """MEGAN · 8:25–8:55 · slide · about 60 words
 Prevention costs money. A buyer's price and deadline set what a factory can spend on ventilation, and that sets what a worker breathes. Levi's answer includes cheaper loans with the World Bank's private-sector arm; the supplier still carries the debt. The Accord gives workers a binding voice: complaints, inspections and repairs that are checked. Which one passes our test? The one that gives the worker a say.
 
@@ -301,10 +308,10 @@ Evidence: IFC (2021) performance-linked supplier finance with LS&Co. (lower inte
     # ---------------------------------------------------------------- the harbour
     def harbour_extra(s):
         x = MX
-        mono(s, x, 2.3, 3.2, 0.3, "02 · BEFORE CONSUMPTION · MEGAN", size=12, color=INK2)
-        text(s, x, 2.7, 3.25, 1.9, "A city can clean its harbour. The sea lane needs a global rule.", size=26, font=HEAD,
+        genimg(s, "S-container", x, 0.55, 3.2, 2.7)
+        text(s, x, 3.55, 3.25, 1.9, "A city can clean its harbour. The sea lane needs a global rule.", size=26, font=HEAD,
              color=INK, spacing=1.02)
-        text(s, x, 4.7, 3.2, 1.6, "Our pair's own shipment was not traced.", size=20, color=RED, spacing=1.1)
+        text(s, x, 5.5, 3.2, 1.0, "Our pair's own shipment was not traced.", size=20, color=RED, spacing=1.1)
         x2 = mv.PX0 + mv.PW + 0.3
         for i, (k, v) in enumerate([("ROUTE", "factory → ocean container → regional hub → Hong Kong door"),
                                     ("WHO CONTROLS", "Hong Kong sourcing firms, e.g. Crystal International (founded 1970)"),

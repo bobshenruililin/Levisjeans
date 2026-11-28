@@ -13,8 +13,8 @@
     640
    ],
    "anchor": [
-    850,
-    470
+    808,
+    640
    ]
   },
   "cotton": {
@@ -85,8 +85,8 @@
     385
    ],
    "anchor": [
-    1420,
-    225
+    1392,
+    212
    ]
   },
   "wallet": {
@@ -127,5 +127,14 @@
  "knee_right": [
   1370,
   1760
- ]
+ ],
+ "tag_component": {
+  "source": "D4-tag-take2.jpg",
+  "mask": "refs/masks/tag-component.png",
+  "note": "tag lifted by colour from take 2 and laid over the composite"
+ },
+ "care_component": {
+  "source": "D7-carelabel.png",
+  "mask": "refs/masks/care-component.png"
+ }
 }

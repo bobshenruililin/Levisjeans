@@ -4,3 +4,8 @@ build/placeholders/
 __pycache__/
 *.pyc
 __pycache__/
+build/deriv/
+build/minimap/
+build/opener/
+build/props-src/
+build/props-preview/

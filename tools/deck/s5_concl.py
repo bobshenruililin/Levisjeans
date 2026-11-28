@@ -79,19 +79,8 @@ Evidence: EC indicative timetable for the textile Digital Product Passport deleg
     headline(s, "Turn the receipt over.", w=6.5, h=1.0, size=44)
     text(s, MX, 1.95, 6.3, 2.0, "Each person in this talk now has a record they could question, and someone who should answer.",
          size=BODYPT, color=INK2, spacing=1.12)
-    rx, ry, rw, rh = 7.15, 0.95, 5.6, 5.75
-    rect(s, rx, ry, rw, rh, fill=WHITE, line=HAIR, lw=0.6)
-    mono(s, rx + 0.35, ry + 0.3, rw - 0.7, 0.4, "WHO PAID FOR THE REST?", size=18, color=RED, bold=True, track=1.0)
-    items = [("LUNGS", "71 of 74 former sandblasters", "Buyers fund extraction"),
-             ("RIVER", "metals in 17 of 21 samples", "Dye houses treat, inspected"),
-             ("WAGE", "the pair = 1⅓ months' pay", "National injury insurance"),
-             ("DRAINS", "4 in 10 garments → waste", "Producer fees reach Accra")]
-    for i, (k, v, fix) in enumerate(items):
-        y = ry + 1.0 + i * 1.12
-        line(s, rx + 0.35, y - 0.12, rx + rw - 0.35, y - 0.12, color=HAIR, lw=0.5, dash=True)
-        mono(s, rx + 0.35, y, 1.4, 0.3, k, size=13, color=INK, bold=True)
-        text(s, rx + 1.65, y - 0.03, rw - 2.0, 0.4, v, size=17, color=INK)
-        mono(s, rx + 1.65, y + 0.4, rw - 2.0, 0.3, "→ " + fix.upper(), size=11, color=INK2, bold=True)
+    import receipt
+    receipt.draw(s, "back", 7.15, 0.75, 5.6, 6.0)
     notes(s, """HANSON · 19:20–19:45 · slide · about 55 words
 [Take Bob's receipt and turn it over to the room.]
 Turn the receipt over. On the back is everything the front could not price: the lungs, the river, the wage and the drains, and next to each, who should fix it. Each person in this talk now has a record they could question, and someone who should answer.
@@ -100,9 +89,7 @@ Turn the receipt over. On the back is everything the front could not price: the 
 
     # ---------------------------------------------------------------- the last line
     s = blank(prs, INDIGO)
-    rect(s, 9.0, 1.2, 3.3, 3.3, fill=None, line=FADED, lw=0.75)
-    mono(s, 9.0, 2.1, 3.3, 0.5, "MADE IN", size=24, color=FADED, align="c", bold=True, track=1.5)
-    mono(s, 9.0, 2.85, 3.3, 0.5, "______", size=24, color=RED, align="c", bold=True, track=1.5)
+    genimg(s, "L-madein", 8.6, 1.35, 4.13, 2.75, label=False)
     text(s, MX, 1.35, 7.9, 4.0, "If value can travel across borders, why shouldn't responsibility?", size=54,
          font=HEAD, color=WHITE, spacing=1.0)
     mono(s, MX, 6.7, 8, 0.3, "GHAD2001 · GROUP 4 · BOB · NETANYA · MEGAN · IAN · SYLVIA · YEWON · HANSON", size=11,

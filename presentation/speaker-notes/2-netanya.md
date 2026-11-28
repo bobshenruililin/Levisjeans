@@ -4,7 +4,7 @@ Target window **2:30–6:10** (220 s). Script: **493 words ≈ 3:39** at 135 wpm
 
 Read the spoken part aloud with a stopwatch. Keep the content; change the wording to your own voice. Square brackets are actions, not words to say. The *Evidence* paragraph is for Q&A and is not read out.
 
-## Slide 7
+## Slide 8
 
 > NETANYA · 2:30–2:38 · opener · about 15 words
 
@@ -12,14 +12,14 @@ Before consumption: what the pair is made from, where, how, and who pays for it.
 
 [No pause. Cut to the map.]
 
-## Slide 8
+## Slide 9
 
 > NETANYA · 2:38–2:48 · map · about 20 words
 
 [Touch the waistband of the demonstration pair.]
 The red thread leaves the tag and goes to the cotton. Where do the environmental costs of a pair of jeans start?
 
-## Slide 9
+## Slide 10
 
 > NETANYA · 2:48–3:05 · close-up · about 40 words
 
@@ -28,7 +28,7 @@ A pair of jeans begins as a crop. At each stage we ask five questions: what move
 
 *Evidence:* illustration (GENERATED). The five questions are the course's flow framework.
 
-## Slide 10
+## Slide 11
 
 > NETANYA · 3:05–3:35 · slide · about 65 words
 
@@ -37,7 +37,7 @@ In Levi's own life-cycle study, one modelled 501 used about three thousand seven
 
 *Evidence:* LCA 2015 (Levi Strauss & Co. with Industrial Ecology Consultants; ISO 14040/44): fibre 2,565 of 3,781 L (68%); consumer care 23%; other stages about 9%. Modelled medium-stonewash 501 with historical sourcing assumptions, not our code. HK household fresh water ≈ 133 L per person per day (WSD 2024/25): 3,781 / 133 ≈ 28 days. Company-reported (FY2021): 95% of Levi's cotton was Better Cotton, organic or recycled; that is a sourcing programme, not a measured outcome for water. Scale: THIS BRAND.
 
-## Slide 11
+## Slide 12
 
 > NETANYA · 3:35–4:00 · slide · about 55 words
 
@@ -46,7 +46,7 @@ Where water is scarce, cotton can take a sea. Soviet irrigation for cotton diver
 
 *Evidence:* Crighton, Barwin, Small & Upshur (2011), systematic review: 26 peer-reviewed articles and 4 reports, 1994–2008. "No clear evidence for the link between dust exposure and respiratory function was identified." The draft's "driving paediatric anaemia" overclaimed causation; the review lists anaemia among significant problems with direct and indirect pathways. NASA images are public domain. Scale: THIS SECTOR (no link to our pair's cotton). Today Uzbekistan's harvest was certified free of systemic forced labour in 2021 (ILO, 2022); not shown.
 
-## Slide 12
+## Slide 13
 
 > NETANYA · 4:00–4:20 · slide · about 45 words
 
@@ -55,7 +55,7 @@ Notice what the company measured. Its study counts carbon, water, fertiliser run
 
 *Evidence:* the 2015 LCA reports four indicators (climate change, water consumption, eutrophication, land use) and non-renewable energy by stage; it follows ISO 14040/44 and the SAC product category rules. No human toxicity or occupational health indicator. Scale: THIS BRAND.
 
-## Slide 13
+## Slide 14
 
 > NETANYA · 4:20–4:40 · slide · about 45 words
 
@@ -64,14 +64,14 @@ The fibre label says one hundred per cent cotton. It leaves out copper and zinc 
 
 *Evidence:* "Made in China" is the group's record of the US listing for 005013599 on 10 Nov 2026 (the US site blocked automated re-checks on 28 Nov). Levi's factory and mill list names Tier 2 denim mills including in China, Pakistan and Mexico (brand level, not linked to our code). Copper and zinc origins are sector examples (USGS); YKK or China/Bangladesh cut-and-sew are NOT verified for this pair. Indigo: synthetic since BASF 1897. Image: GENERATED still life.
 
-## Slide 14
+## Slide 15
 
 > NETANYA · 4:40–4:46 · map · about 15 words
 
 [Touch the torn knee of the demonstration pair.]
 The thread drops to the knee. How does a shopper's taste become a worker's exposure?
 
-## Slide 15
+## Slide 16
 
 > NETANYA · 4:46–4:58 · close-up · about 30 words
 
@@ -80,7 +80,7 @@ The worn look is made in a factory. Before anyone wore these jeans, someone scra
 
 *Evidence:* GENERATED close-up. The finishing method for our code is not disclosed.
 
-## Slide 16
+## Slide 17
 
 > NETANYA · 4:58–5:25 · slide · about 60 words
 
@@ -89,7 +89,7 @@ In Turkey, doctors followed former denim sandblasters. In 2007, forty-one of sev
 
 *Evidence:* Akgun et al. (2015), 4-year follow-up: 74 of an original 145 former sandblasters re-examined; radiological silicosis 41/74 (55%) at baseline → 71/74 (96%) at follow-up; 9 deaths known in the original cohort. Attrition limits generalisation. Türkiye; no link to Levi's. Scale: THIS SECTOR. Carry-over film R-B-silicosis.mp4 can replace this slide.
 
-## Slide 17
+## Slide 18
 
 > NETANYA · 5:25–5:45 · slide · about 50 words
 
@@ -98,7 +98,7 @@ Turkey banned sandblasting in 2009, and campaigners found the work moving to Ban
 
 *Evidence:* Türkiye ban 2009; Clean Clothes Campaign (2012) documented sandblasting in Bangladesh; CCC Turkey (2019) on potassium permanganate spraying (small study, ~8 factories); Levi's 2010 global ban; Project F.L.X. (2018) laser finishing, company figure ~90 s per pair vs 2–3 pairs an hour by hand. A ban can move a hazard geographically or swap one risk for another. Scale: BRAND (Levi's decisions) and SECTOR (displacement).
 
-## Slide 18
+## Slide 19
 
 > NETANYA · 5:45–6:10 · slide · about 55 words
 

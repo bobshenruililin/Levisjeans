@@ -8,40 +8,41 @@ assets/anatomy/D7-carelabel.png,gpt-image-2.6-sunburst,D7-carelabel,2026-11-28,k
 assets/anatomy/D1-cotton.png,gpt-image-2.6-sunburst,D1-cotton,2026-11-28,kept,window composited; paper colour-matched to M0
 assets/anatomy/D2-hand.png,gpt-image-2.6-sunburst,D2-hand,2026-11-28,kept,window composited; paper colour-matched to M0
 assets/anatomy/D4-tag-take1.jpg,gpt-image-2.6-sunburst,D4-tag,2026-11-28,rejected,tag hung from the wrong belt loop and fell into the hand window; redo with a clear window
-assets/anatomy/D6-culture.png,gpt-image-2.6-sunburst,D6-culture,2026-11-28,kept,window composited; paper colour-matched to M0
+assets/anatomy/D6-culture-take1.png,gpt-image-2.6-sunburst,D6-culture,2026-11-28,rejected,"panel filled the whole window; no finished border, so its bottom edge smeared in the composite"
 assets/anatomy/M0-flyfix.jpg,gpt-image-2.6-sunburst,M0-fly,2026-11-28,kept (window only),accuracy: 501 concealed button fly; fly window pasted onto take 2 -> M0.png
 assets/anatomy/D9-hems.png,gpt-image-2.6-sunburst,D9-hems,2026-11-28,kept,window composited; paper colour-matched to M0
 assets/anatomy/D8-wallet.png,gpt-image-2.6-sunburst,D8-wallet,2026-11-28,kept,window composited; paper colour-matched to M0
-assets/anatomy/C10-materials.png,gpt-image-2.6-sunburst,C10-materials,2026-11-28,pending,still life
-assets/anatomy/S-sand.png,gpt-image-2.6-sunburst,S-sand,2026-11-28,pending,still life
-assets/anatomy/S-spray.png,gpt-image-2.6-sunburst,S-spray,2026-11-28,pending,still life
-assets/anatomy/S-water.png,gpt-image-2.6-sunburst,S-water,2026-11-28,pending,still life
-assets/anatomy/S-laser.png,gpt-image-2.6-sunburst,S-laser,2026-11-28,pending,still life
-assets/anatomy/S-container.png,gpt-image-2.6-sunburst,S-container,2026-11-28,pending,still life
-assets/anatomy/D4-tag.png,gpt-image-2.6-sunburst,D4-tag,2026-11-28,pending,"take 2, clear window"
-assets/anatomy/S-drying.png,gpt-image-2.6-sunburst,S-drying,2026-11-28,pending,still life
-assets/anatomy/S-bag.png,gpt-image-2.6-sunburst,S-bag,2026-11-28,pending,still life
-assets/anatomy/S-bale.png,gpt-image-2.6-sunburst,S-bale,2026-11-28,pending,still life
-assets/anatomy/S-sorting.png,gpt-image-2.6-sunburst,S-sorting,2026-11-28,pending,still life
-assets/anatomy/S-button.png,gpt-image-2.6-sunburst,S-button,2026-11-28,pending,still life
-assets/anatomy/D4-tag.png,gpt-image-2.6-sunburst,D4-tag,2026-11-28,pending,"take 3, small tag inside window"
-assets/anatomy/C5-rivet.png,gpt-image-2.6-sunburst,C5-rivet,2026-11-28,pending,close-up
-assets/anatomy/C1-cotton.png,gpt-image-2.6-sunburst,C1-cotton,2026-11-28,pending,close-up
-assets/anatomy/C6-culture.png,gpt-image-2.6-sunburst,C6-culture,2026-11-28,pending,close-up
-assets/anatomy/C3-knee.png,gpt-image-2.6-sunburst,C3-knee,2026-11-28,pending,close-up
-assets/anatomy/S-fan.png,gpt-image-2.6-sunburst,S-fan,2026-11-28,pending,still life
+assets/anatomy/C10-materials.png,gpt-image-2.6-sunburst,C10-materials,2026-11-28,kept,QA passed: matches master light/paper; exact text verified where present
+assets/anatomy/S-sand.png,gpt-image-2.6-sunburst,S-sand,2026-11-28,kept,QA passed: matches master light/paper; exact text verified where present
+assets/anatomy/S-spray.png,gpt-image-2.6-sunburst,S-spray,2026-11-28,kept,QA passed: matches master light/paper; exact text verified where present
+assets/anatomy/S-water.png,gpt-image-2.6-sunburst,S-water,2026-11-28,kept,QA passed: matches master light/paper; exact text verified where present
+assets/anatomy/S-laser.png,gpt-image-2.6-sunburst,S-laser,2026-11-28,kept,QA passed: matches master light/paper; exact text verified where present
+assets/anatomy/S-container.png,gpt-image-2.6-sunburst,S-container,2026-11-28,kept,QA passed: matches master light/paper; exact text verified where present
+assets/anatomy/D4-tag.png,gpt-image-2.6-sunburst,D4-tag,2026-11-28,rejected,take 3 sits inside the window but its plain rectangular shape is inconsistent with the opener and C4 tags; take 2 tag used as a colour-lifted component instead
+assets/anatomy/S-drying.png,gpt-image-2.6-sunburst,S-drying,2026-11-28,kept,QA passed: matches master light/paper; exact text verified where present
+assets/anatomy/S-bag.png,gpt-image-2.6-sunburst,S-bag,2026-11-28,kept,QA passed: matches master light/paper; exact text verified where present
+assets/anatomy/S-bale.png,gpt-image-2.6-sunburst,S-bale,2026-11-28,kept,QA passed: matches master light/paper; exact text verified where present
+assets/anatomy/S-sorting.png,gpt-image-2.6-sunburst,S-sorting,2026-11-28,kept,QA passed: matches master light/paper; exact text verified where present
+assets/anatomy/S-button.png,gpt-image-2.6-sunburst,S-button,2026-11-28,kept,QA passed: matches master light/paper; exact text verified where present
+assets/anatomy/D4-tag.png,gpt-image-2.6-sunburst,D4-tag,2026-11-28,rejected,take 3 sits inside the window but its plain rectangular shape is inconsistent with the opener and C4 tags; take 2 tag used as a colour-lifted component instead
+assets/anatomy/C5-rivet.png,gpt-image-2.6-sunburst,C5-rivet,2026-11-28,kept,QA passed: matches master light/paper; exact text verified where present
+assets/anatomy/C1-cotton.png,gpt-image-2.6-sunburst,C1-cotton,2026-11-28,kept,QA passed: matches master light/paper; exact text verified where present
+assets/anatomy/C6-culture.png,gpt-image-2.6-sunburst,C6-culture,2026-11-28,kept,QA passed: matches master light/paper; exact text verified where present
+assets/anatomy/C3-knee.png,gpt-image-2.6-sunburst,C3-knee,2026-11-28,kept,QA passed: matches master light/paper; exact text verified where present
+assets/anatomy/S-fan.png,gpt-image-2.6-sunburst,S-fan,2026-11-28,kept,QA passed: matches master light/paper; exact text verified where present
 assets/anatomy/T03-tag-take1.jpg,gpt-image-2.6-sunburst,T03,2026-11-28,rejected,tag shape or eyelet inconsistent with T01; redone as text-only edit of T01
 assets/anatomy/T02-tag-take1.jpg,gpt-image-2.6-sunburst,T02,2026-11-28,rejected,tag shape or eyelet inconsistent with T01; redone as text-only edit of T01
-assets/anatomy/T01-tag.png,gpt-image-2.6-sunburst,T01,2026-11-28,pending,section tag sign
-assets/anatomy/C2-hand.png,gpt-image-2.6-sunburst,C2-hand,2026-11-28,pending,close-up
-assets/anatomy/C7-carelabel.png,gpt-image-2.6-sunburst,C7-carelabel,2026-11-28,pending,close-up
-assets/anatomy/C9-hems.png,gpt-image-2.6-sunburst,C9-hems,2026-11-28,pending,close-up
-assets/anatomy/C8-wallet.png,gpt-image-2.6-sunburst,C8-wallet,2026-11-28,pending,close-up
-assets/anatomy/C4-tag.png,gpt-image-2.6-sunburst,C4-tag,2026-11-28,pending,close-up with exact text
-assets/anatomy/L-madein.png,gpt-image-2.6-sunburst,L-madein,2026-11-28,pending,label sign
-assets/anatomy/T04-tag.png,gpt-image-2.6-sunburst,T04,2026-11-28,pending,section tag sign
-assets/anatomy/T05-tag.png,gpt-image-2.6-sunburst,T05,2026-11-28,pending,section tag sign
-assets/anatomy/T04-tag.png,gpt-image-2.6-sunburst,T04,2026-11-28,pending,1792x2048 max 90s
-assets/anatomy/T02-tag.png,gpt-image-2.6-sunburst,T02,2026-11-28,pending,1792x2048 max 93s
-assets/anatomy/T05-tag.png,gpt-image-2.6-sunburst,T05,2026-11-28,pending,1792x2048 max 93s
-assets/anatomy/T03-tag.png,gpt-image-2.6-sunburst,T03,2026-11-28,pending,1792x2048 max 96s
+assets/anatomy/T01-tag.png,gpt-image-2.6-sunburst,T01,2026-11-28,kept,QA passed: matches master light/paper; exact text verified where present
+assets/anatomy/C2-hand.png,gpt-image-2.6-sunburst,C2-hand,2026-11-28,kept,QA passed: matches master light/paper; exact text verified where present
+assets/anatomy/C7-carelabel.png,gpt-image-2.6-sunburst,C7-carelabel,2026-11-28,kept,QA passed: matches master light/paper; exact text verified where present
+assets/anatomy/C9-hems.png,gpt-image-2.6-sunburst,C9-hems,2026-11-28,kept,QA passed: matches master light/paper; exact text verified where present
+assets/anatomy/C8-wallet.png,gpt-image-2.6-sunburst,C8-wallet,2026-11-28,kept,"QA passed; minor odd marks on fly edge, cropped out by the slide frame"
+assets/anatomy/C4-tag.png,gpt-image-2.6-sunburst,C4-tag,2026-11-28,kept,QA passed: matches master light/paper; exact text verified where present
+assets/anatomy/L-madein.png,gpt-image-2.6-sunburst,L-madein,2026-11-28,kept,QA passed: matches master light/paper; exact text verified where present
+assets/anatomy/T04-tag.png,gpt-image-2.6-sunburst,T04,2026-11-28,kept,QA passed: matches master light/paper; exact text verified where present
+assets/anatomy/T05-tag.png,gpt-image-2.6-sunburst,T05,2026-11-28,kept,QA passed: matches master light/paper; exact text verified where present
+assets/anatomy/T04-tag.png,gpt-image-2.6-sunburst,T04,2026-11-28,kept,QA passed: matches master light/paper; exact text verified where present
+assets/anatomy/T02-tag.png,gpt-image-2.6-sunburst,T02,2026-11-28,kept,QA passed: matches master light/paper; exact text verified where present
+assets/anatomy/T05-tag.png,gpt-image-2.6-sunburst,T05,2026-11-28,kept,QA passed: matches master light/paper; exact text verified where present
+assets/anatomy/T03-tag.png,gpt-image-2.6-sunburst,T03,2026-11-28,kept,QA passed: matches master light/paper; exact text verified where present
+assets/anatomy/D6-culture.png,gpt-image-2.6-sunburst,D6-culture,2026-11-28,kept,take 2: stitched border inside the window; lower edge wears into the knee rip (accepted)

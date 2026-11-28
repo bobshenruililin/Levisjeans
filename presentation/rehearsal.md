@@ -4,7 +4,7 @@ Estimated at 135 words per minute. Handoffs are silent (the next speaker steps f
 
 | Speaker | Slides | Words | Estimate | Window | Budget |
 | --- | --- | --- | --- | --- | --- |
-| Bob | 6 | 351 | 2:36 | 0:00–2:30 | 2:30 |
+| Bob | 7 | 351 | 2:36 | 0:00–2:30 | 2:30 |
 | Netanya | 12 | 493 | 3:39 | 2:30–6:10 | 3:40 |
 | Megan | 8 | 447 | 3:18 | 6:10–9:40 | 3:30 |
 | Ian | 10 | 334 | 2:28 | 9:40–12:10 | 2:30 |

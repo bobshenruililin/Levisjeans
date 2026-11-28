@@ -12,7 +12,7 @@ def build(prs):
     s = closeup(prs, "knee", "", "", note="", ground=INDIGO)
     text(s, MX, 1.9, 4.25, 2.0, ["Teach Me", "Destructed"], size=56, font=HEAD, color=WHITE, spacing=0.92)
     text(s, MX, 3.75, 3.9, 1.2, "The global life of one pair of Levi's 501s", size=BODYPT, color=FADED, spacing=1.1)
-    mono(s, MX, 6.35, 4.2, 0.6, "PC9 005013599  ·  GHAD2001  ·  GROUP 4", size=12, color=FADED,
+    mono(s, MX, 6.35, 4.2, 0.6, "PC9 005013599 · GROUP 4", size=12, color=FADED,
          track=1.0)
     notes(s, """BOB · 0:00–0:25 · slide 1 · about 60 words
 [Hold up the demonstration pair: torn knees facing the room.]
@@ -26,13 +26,10 @@ Evidence: Levi's Hong Kong listing for PC9 005013599, "Teach Me Destructed", men
     # 2 · Label check ----------------------------------------------------------
     s = blank(prs, PAPER)
     frame(s, "intro", SPK, None, part="tag")
-    text(s, MX, 1.55, 7.2, 2.4, "If you're wearing jeans, find the label.", size=60, font=HEAD, color=INK, spacing=0.95)
+    text(s, MX, 1.55, 6.4, 2.6, "If you're wearing jeans, find the label.", size=54, font=HEAD, color=INK, spacing=0.95)
     text(s, MX, 4.25, 6.5, 0.8, "What does it say?", size=H2, font=HEAD, color=RED)
-    # the woven label: returns on slide 40
-    rect(s, 8.55, 1.75, 3.9, 3.9, fill=WHITE, line=HAIR, lw=0.6)
-    for i, (t, sz, col) in enumerate([("100% COTTON", 22, INK2), ("W32 L32", 22, INK2), ("MADE IN", 30, INK),
-                                       ("______", 30, RED)]):
-        mono(s, 8.55, 2.15 + i * 0.78, 3.9, 0.6, t, size=sz, color=col, align="c", bold=(i >= 2), track=1.5)
+    # the woven label (generated photograph): returns on the last slide
+    genimg(s, "L-madein", 7.35, 1.6, 5.38, 3.58)
     notes(s, """BOB · 0:25–0:40 · slide 2 · about 35 words
 If you're wearing jeans, find the label. What does it say?
 
@@ -48,22 +45,8 @@ Most of us found a size, a fibre and a country. Keep that answer. We will come b
     headline(s, "A receipt prices the jeans, not the water, the lungs or the drains.", w=6.9, h=1.6, size=H1)
     text(s, MX, 2.6, 6.4, 1.6, [[("Costs moved onto people outside the sale are ", {}), ("externalities", {"color": RED}),
                                  (". This talk is about who pays them.", {})]], size=BODYPT, color=INK2, spacing=1.15)
-    rx, ry, rw = 8.4, 1.2, 4.1
-    rect(s, rx, ry, rw, 5.45, fill=WHITE, line=HAIR, lw=0.6)
-    lines = [("ILLUSTRATIVE RECEIPT", INK2, 11), ("GHAD2001 · GROUP 4", INK2, 11), ("", INK, 11),
-             ("501 ORIGINAL", INK, 16), ("TEACH ME DESTRUCTED", INK, 16), ("PC9 005013599", INK2, 13),
-             ("", INK, 11), (f"LIST PRICE   HK${F.PRICE_LIST:,}", INK2, 14), (f"SALE −83%    HK${F.PRICE_SALE}", INK, 18),
-             ("SOLD OUT", RED, 12)]
-    y = ry + 0.3
-    for t, c, sz in lines:
-        mono(s, rx + 0.3, y, rw - 0.6, 0.32, t, size=sz, color=c, bold=(sz >= 16), track=0.6)
-        y += 0.36 if t else 0.18
-    line(s, rx + 0.3, y + 0.12, rx + rw - 0.3, y + 0.12, color=HAIR, dash=True)
-    y += 0.32
-    for t in ("WATER", "WORKERS' LUNGS", "AFTER LAST WEAR"):
-        mono(s, rx + 0.3, y, rw - 0.6, 0.32, t, size=14, color=INK2, track=0.6)
-        mono(s, rx + 0.3, y, rw - 0.6, 0.32, "NOT PRICED", size=14, color=RED, align="r", bold=True, track=0.6)
-        y += 0.42
+    import receipt
+    receipt.draw(s, "front", 8.35, 0.95, 4.38, 5.7)
     notes(s, """BOB · 0:40–1:05 · slide 3 · about 60 words
 [Bring out the oversized receipt.]
 
@@ -72,6 +55,13 @@ Our pair listed at eleven hundred and ninety-nine Hong Kong dollars and sold out
 [Pass the receipt to the side of the room; it comes back to Hanson.]
 
 Evidence: the receipt is an illustration, not a transaction. Prices are from the levi.com.hk page for PC9 005013599, read 28 Nov 2026: list HK$1,199, sale HK$199 ("83% OFF"), every size sold out. Screenshot: assets/authentic/levi-hk-005013599-listing.png.""")
+
+    # 4a · The tag: our code ------------------------------------------------------
+    closeup(prs, "tag", "Every pair carries a code. Ours leads to a price, not a place.", "",
+            sub="PC9 005013599: style 00501, finish 3599.", note="""BOB · 1:05–1:10 · close-up · no new words
+[Silent beat while the record slide is set up; or say: "Every pair carries a code."]
+
+Evidence: GENERATED close-up of a swing tag printed with our product code.""")
 
     # 4 · The record -----------------------------------------------------------
     s = blank(prs, PAPER)
