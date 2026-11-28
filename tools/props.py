@@ -32,79 +32,59 @@ body { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; }
 .crop { position:absolute; width: 6mm; height: 6mm; border-color: #999; border-style: solid; border-width: 0; }
 """
 
-ITEMS = [("LUNGS", "71 of 74 former denim sandblasters had silicosis by 2011", "Akgun et al., Chest 2015",
-          "Brand buyers fund dust and fume extraction", "workers who can see the air readings"),
-         ("RIVER", "Heavy metals in 17 of 21 water and sediment samples, Xintang & Gurao", "Greenpeace East Asia 2010",
-          "Dye houses treat effluent", "inspections with published results"),
-         ("WAGE", f"This pair = {F.months_bd:.2f}".rstrip('0') + " months of a Bangladeshi entry garment wage", "ILO 2024; HK Labour Dept 2026",
-          "A national employment-injury entitlement", "what households still pay for care"),
-         ("DRAINS", "About 4 in 10 garments arriving in Kantamanto leave as waste", "The Or Foundation (advocacy estimate)",
-          "Producer fees that reach receiving cities", "tonnes reaching a second wearer")]
+ITEMS = [("LUNGS", "71 of 74 former sandblasters ill"),
+         ("RIVER", "metals in 17 of 21 samples"),
+         ("WAGE", "this pair = 1⅓ months' pay"),
+         ("DRAINS", "4 in 10 garments end as waste")]
+SRC_LINE = "Akgun 2015 · Greenpeace 2010 · ILO 2024 · The Or Foundation (estimate)"
 
 
 def receipt_front(scale=1.0):
-    s = scale
     return f"""
-<div class="r" style="font-size:{s}em">
-  <div class="mono small">ILLUSTRATIVE RECEIPT · NOT A TRANSACTION</div>
-  <div class="mono small">GHAD2001 · GROUP 4 · HKU</div>
+<div class="r" style="font-size:{scale}em">
+  <div class="mono small center">GHAD2001 · GROUP 4 · ILLUSTRATIVE</div>
   <div class="rule"></div>
-  <div class="mono big">501® ORIGINAL</div>
-  <div class="mono big">TEACH ME DESTRUCTED</div>
-  <div class="mono">PC9 005013599 · W32 L32</div>
-  <div class="mono">100% COTTON</div>
-  <div class="rule"></div>
-  <div class="row mono"><span>LIST PRICE</span><span>HK${F.PRICE_LIST:,}</span></div>
-  <div class="row mono"><span>MARKDOWN −83%</span><span>−HK${F.PRICE_LIST - F.PRICE_SALE:,}</span></div>
-  <div class="row mono total"><span>TOTAL</span><span>HK${F.PRICE_SALE}</span></div>
-  <div class="mono small red">SOLD OUT · LEVI.COM.HK · 10 NOV 2026</div>
+  <div class="mono big">501 ORIGINAL</div>
+  <div class="mono">TEACH ME DESTRUCTED · PC9 005013599</div>
+  <div class="row mono price"><span>PAID</span><span>HK${F.PRICE_SALE}</span></div>
+  <div class="mono small">LIST HK${F.PRICE_LIST:,} · −83% · SOLD OUT</div>
   <div class="rule dash"></div>
-  <div class="row mono"><span>WATER</span><span class="red b">NOT PRICED</span></div>
-  <div class="row mono"><span>WORKERS' LUNGS</span><span class="red b">NOT PRICED</span></div>
-  <div class="row mono"><span>A FAIR WAGE</span><span class="red b">NOT PRICED</span></div>
-  <div class="row mono"><span>THE LAST WEAR</span><span class="red b">NOT PRICED</span></div>
-  <div class="rule dash"></div>
-  <div class="mono small center">KEEP THIS RECEIPT · TURN IT OVER AT THE END</div>
+  <div class="mono small">NOT ON THIS RECEIPT</div>
+  <div class="row mono"><span>WATER</span><span class="red b">—</span></div>
+  <div class="row mono"><span>LUNGS</span><span class="red b">—</span></div>
+  <div class="row mono"><span>WAGES</span><span class="red b">—</span></div>
+  <div class="row mono"><span>DRAINS</span><span class="red b">—</span></div>
+  <div class="mono small center" style="margin-top:auto">TURN OVER AT THE END ↻</div>
 </div>"""
 
 
 def receipt_back(scale=1.0, compact=False):
-    rows = "".join(f"""
-  <div class="item">
-    <div class="mono b">{k}</div>
-    <div class="serif claim">{v}</div>
-    <div class="mono tiny">SOURCE · {src.upper()}</div>
-    <div class="mono fix">→ {fix.upper()}</div>
-    {"" if compact else f'<div class="mono tiny">MEASURE · {m.upper()}</div>'}
-  </div>""" for k, v, src, fix, m in ITEMS)
+    rows = "".join(f"""<div class="row item"><span class="mono b">{k}</span><span class="serif claim">{v}</span></div>""" for k, v in ITEMS)
     return f"""
 <div class="r" style="font-size:{scale}em">
   <div class="mono red b head">WHO PAID FOR THE REST?</div>
   <div class="rule"></div>{rows}
-  <div class="rule"></div>
-  <div class="serif q">If value can travel across borders, why shouldn't responsibility?</div>
-  <div class="mono tiny center">GHAD2001 · GROUP 4 · BOB · NETANYA · MEGAN · IAN · SYLVIA · YEWON · HANSON</div>
+  <div class="serif q" style="margin-top:auto">If value can travel across borders, why shouldn't responsibility?</div>
+  <div class="mono tiny">{SRC_LINE}</div>
 </div>"""
 
 
 RCSS = """
-.r { width: 100%; height: 100%; background: #fff; padding: 9% 10%; display: flex; flex-direction: column; gap: .55em; }
-.r .mono { font-size: 1em; }
-.r .small { font-size: .78em; color: var(--ink2); }
-.r .tiny { font-size: .62em; color: var(--ink2); }
-.r .big { font-size: 1.35em; font-weight: 600; }
+.r { width: 100%; height: 100%; background: #fff; padding: 9% 10%; display: flex; flex-direction: column; gap: .6em; }
+.r .small { font-size: .75em; color: var(--ink2); }
+.r .tiny { font-size: .55em; color: var(--ink2); }
+.r .big { font-size: 1.9em; font-weight: 600; }
 .r .b { font-weight: 600; }
 .r .red { color: var(--red); }
 .r .center { text-align: center; }
-.r .row { display: flex; justify-content: space-between; }
-.r .total { font-size: 1.5em; font-weight: 600; border-top: 1.5px solid var(--ink); padding-top: .3em; }
-.r .rule { border-top: 1px solid var(--hair); margin: .4em 0; }
+.r .row { display: flex; justify-content: space-between; align-items: baseline; gap: 1em; }
+.r .price { font-size: 2.2em; font-weight: 600; border-top: 2px solid var(--ink); padding-top: .2em; }
+.r .rule { border-top: 1px solid var(--hair); margin: .3em 0; }
 .r .rule.dash { border-top: 1.5px dashed var(--hair); }
-.r .head { font-size: 1.6em; }
-.r .item { display: flex; flex-direction: column; gap: .15em; padding: .35em 0; border-bottom: 1px dashed var(--hair); }
-.r .claim { font-size: 1.25em; line-height: 1.15; }
-.r .fix { font-size: .85em; color: var(--ink); font-weight: 600; }
-.r .q { font-size: 1.7em; line-height: 1.1; margin-top: .3em; }
+.r .head { font-size: 1.7em; }
+.r .item { padding: .45em 0; border-bottom: 1px dashed var(--hair); }
+.r .claim { font-size: 1.35em; text-align: right; line-height: 1.1; }
+.r .q { font-size: 1.8em; line-height: 1.08; }
 """
 
 
@@ -121,14 +101,14 @@ def write(name, html):
 def main():
     jobs = []
     # 1. Oversized receipt: 140 x 297 mm strip on A4, duplex (flip on long edge)
-    strip = "position:absolute; left:35mm; top:0; width:140mm; height:297mm; outline: .3pt dashed #bbb;"
-    body = f"<div class='page'><div style='{strip}'>{receipt_front(1.38)}</div></div><div class='page'><div style='{strip}'>{receipt_back(1.18)}</div></div>"
+    strip = "position:absolute; left:31.5mm; top:43.5mm; width:147mm; height:210mm; outline: .3pt dashed #bbb;"
+    body = f"<div class='page'><div style='{strip}'>{receipt_front(1.45)}</div></div><div class='page'><div style='{strip}'>{receipt_back(1.45)}</div></div>"
     jobs.append(("receipt-oversized-duplex", write("receipt", doc(body))))
     # 2. Seat copies: 4-up A6, front page then back page (columns swapped for long-edge duplex)
     def grid(cells):
         return "<div class='page' style='display:grid;grid-template-columns:105mm 105mm;grid-template-rows:148.5mm 148.5mm;'>" + "".join(
             f"<div style='outline:.3pt dashed #bbb'>{c}</div>" for c in cells) + "</div>"
-    f, b = receipt_front(0.62), receipt_back(0.6, compact=True)
+    f, b = receipt_front(0.98), receipt_back(0.98)
     body = grid([f, f, f, f]) + grid([b, b, b, b])
     jobs.append(("receipt-seat-copies-4up-duplex", write("seats", doc(body))))
     # 3. Impossible care label (conceptual), A4 landscape, duplex

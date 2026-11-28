@@ -12,77 +12,40 @@ body { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; }
 .page { width: 210mm; height: 297mm; position: relative; page-break-after: always; overflow: hidden; }
 .crop { position:absolute; width: 6mm; height: 6mm; border-color: #999; border-style: solid; border-width: 0; }
 
-.r { width: 100%; height: 100%; background: #fff; padding: 9% 10%; display: flex; flex-direction: column; gap: .55em; }
-.r .mono { font-size: 1em; }
-.r .small { font-size: .78em; color: var(--ink2); }
-.r .tiny { font-size: .62em; color: var(--ink2); }
-.r .big { font-size: 1.35em; font-weight: 600; }
+.r { width: 100%; height: 100%; background: #fff; padding: 9% 10%; display: flex; flex-direction: column; gap: .6em; }
+.r .small { font-size: .75em; color: var(--ink2); }
+.r .tiny { font-size: .55em; color: var(--ink2); }
+.r .big { font-size: 1.9em; font-weight: 600; }
 .r .b { font-weight: 600; }
 .r .red { color: var(--red); }
 .r .center { text-align: center; }
-.r .row { display: flex; justify-content: space-between; }
-.r .total { font-size: 1.5em; font-weight: 600; border-top: 1.5px solid var(--ink); padding-top: .3em; }
-.r .rule { border-top: 1px solid var(--hair); margin: .4em 0; }
+.r .row { display: flex; justify-content: space-between; align-items: baseline; gap: 1em; }
+.r .price { font-size: 2.2em; font-weight: 600; border-top: 2px solid var(--ink); padding-top: .2em; }
+.r .rule { border-top: 1px solid var(--hair); margin: .3em 0; }
 .r .rule.dash { border-top: 1.5px dashed var(--hair); }
-.r .head { font-size: 1.6em; }
-.r .item { display: flex; flex-direction: column; gap: .15em; padding: .35em 0; border-bottom: 1px dashed var(--hair); }
-.r .claim { font-size: 1.25em; line-height: 1.15; }
-.r .fix { font-size: .85em; color: var(--ink); font-weight: 600; }
-.r .q { font-size: 1.7em; line-height: 1.1; margin-top: .3em; }
-</style></head><body><div class='page'><div style='position:absolute; left:35mm; top:0; width:140mm; height:297mm; outline: .3pt dashed #bbb;'>
-<div class="r" style="font-size:1.38em">
-  <div class="mono small">ILLUSTRATIVE RECEIPT · NOT A TRANSACTION</div>
-  <div class="mono small">GHAD2001 · GROUP 4 · HKU</div>
+.r .head { font-size: 1.7em; }
+.r .item { padding: .45em 0; border-bottom: 1px dashed var(--hair); }
+.r .claim { font-size: 1.35em; text-align: right; line-height: 1.1; }
+.r .q { font-size: 1.8em; line-height: 1.08; }
+</style></head><body><div class='page'><div style='position:absolute; left:31.5mm; top:43.5mm; width:147mm; height:210mm; outline: .3pt dashed #bbb;'>
+<div class="r" style="font-size:1.45em">
+  <div class="mono small center">GHAD2001 · GROUP 4 · ILLUSTRATIVE</div>
   <div class="rule"></div>
-  <div class="mono big">501® ORIGINAL</div>
-  <div class="mono big">TEACH ME DESTRUCTED</div>
-  <div class="mono">PC9 005013599 · W32 L32</div>
-  <div class="mono">100% COTTON</div>
-  <div class="rule"></div>
-  <div class="row mono"><span>LIST PRICE</span><span>HK$1,199</span></div>
-  <div class="row mono"><span>MARKDOWN −83%</span><span>−HK$1,000</span></div>
-  <div class="row mono total"><span>TOTAL</span><span>HK$199</span></div>
-  <div class="mono small red">SOLD OUT · LEVI.COM.HK · 10 NOV 2026</div>
+  <div class="mono big">501 ORIGINAL</div>
+  <div class="mono">TEACH ME DESTRUCTED · PC9 005013599</div>
+  <div class="row mono price"><span>PAID</span><span>HK$199</span></div>
+  <div class="mono small">LIST HK$1,199 · −83% · SOLD OUT</div>
   <div class="rule dash"></div>
-  <div class="row mono"><span>WATER</span><span class="red b">NOT PRICED</span></div>
-  <div class="row mono"><span>WORKERS' LUNGS</span><span class="red b">NOT PRICED</span></div>
-  <div class="row mono"><span>A FAIR WAGE</span><span class="red b">NOT PRICED</span></div>
-  <div class="row mono"><span>THE LAST WEAR</span><span class="red b">NOT PRICED</span></div>
-  <div class="rule dash"></div>
-  <div class="mono small center">KEEP THIS RECEIPT · TURN IT OVER AT THE END</div>
-</div></div></div><div class='page'><div style='position:absolute; left:35mm; top:0; width:140mm; height:297mm; outline: .3pt dashed #bbb;'>
-<div class="r" style="font-size:1.18em">
+  <div class="mono small">NOT ON THIS RECEIPT</div>
+  <div class="row mono"><span>WATER</span><span class="red b">—</span></div>
+  <div class="row mono"><span>LUNGS</span><span class="red b">—</span></div>
+  <div class="row mono"><span>WAGES</span><span class="red b">—</span></div>
+  <div class="row mono"><span>DRAINS</span><span class="red b">—</span></div>
+  <div class="mono small center" style="margin-top:auto">TURN OVER AT THE END ↻</div>
+</div></div></div><div class='page'><div style='position:absolute; left:31.5mm; top:43.5mm; width:147mm; height:210mm; outline: .3pt dashed #bbb;'>
+<div class="r" style="font-size:1.45em">
   <div class="mono red b head">WHO PAID FOR THE REST?</div>
-  <div class="rule"></div>
-  <div class="item">
-    <div class="mono b">LUNGS</div>
-    <div class="serif claim">71 of 74 former denim sandblasters had silicosis by 2011</div>
-    <div class="mono tiny">SOURCE · AKGUN ET AL., CHEST 2015</div>
-    <div class="mono fix">→ BRAND BUYERS FUND DUST AND FUME EXTRACTION</div>
-    <div class="mono tiny">MEASURE · WORKERS WHO CAN SEE THE AIR READINGS</div>
-  </div>
-  <div class="item">
-    <div class="mono b">RIVER</div>
-    <div class="serif claim">Heavy metals in 17 of 21 water and sediment samples, Xintang & Gurao</div>
-    <div class="mono tiny">SOURCE · GREENPEACE EAST ASIA 2010</div>
-    <div class="mono fix">→ DYE HOUSES TREAT EFFLUENT</div>
-    <div class="mono tiny">MEASURE · INSPECTIONS WITH PUBLISHED RESULTS</div>
-  </div>
-  <div class="item">
-    <div class="mono b">WAGE</div>
-    <div class="serif claim">This pair = 1.35 months of a Bangladeshi entry garment wage</div>
-    <div class="mono tiny">SOURCE · ILO 2024; HK LABOUR DEPT 2026</div>
-    <div class="mono fix">→ A NATIONAL EMPLOYMENT-INJURY ENTITLEMENT</div>
-    <div class="mono tiny">MEASURE · WHAT HOUSEHOLDS STILL PAY FOR CARE</div>
-  </div>
-  <div class="item">
-    <div class="mono b">DRAINS</div>
-    <div class="serif claim">About 4 in 10 garments arriving in Kantamanto leave as waste</div>
-    <div class="mono tiny">SOURCE · THE OR FOUNDATION (ADVOCACY ESTIMATE)</div>
-    <div class="mono fix">→ PRODUCER FEES THAT REACH RECEIVING CITIES</div>
-    <div class="mono tiny">MEASURE · TONNES REACHING A SECOND WEARER</div>
-  </div>
-  <div class="rule"></div>
-  <div class="serif q">If value can travel across borders, why shouldn't responsibility?</div>
-  <div class="mono tiny center">GHAD2001 · GROUP 4 · BOB · NETANYA · MEGAN · IAN · SYLVIA · YEWON · HANSON</div>
+  <div class="rule"></div><div class="row item"><span class="mono b">LUNGS</span><span class="serif claim">71 of 74 former sandblasters ill</span></div><div class="row item"><span class="mono b">RIVER</span><span class="serif claim">metals in 17 of 21 samples</span></div><div class="row item"><span class="mono b">WAGE</span><span class="serif claim">this pair = 1⅓ months' pay</span></div><div class="row item"><span class="mono b">DRAINS</span><span class="serif claim">4 in 10 garments end as waste</span></div>
+  <div class="serif q" style="margin-top:auto">If value can travel across borders, why shouldn't responsibility?</div>
+  <div class="mono tiny">Akgun 2015 · Greenpeace 2010 · ILO 2024 · The Or Foundation (estimate)</div>
 </div></div></div></body></html>

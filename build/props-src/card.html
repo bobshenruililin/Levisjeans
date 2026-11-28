@@ -12,23 +12,21 @@ body { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; }
 .page { width: 210mm; height: 297mm; position: relative; page-break-after: always; overflow: hidden; }
 .crop { position:absolute; width: 6mm; height: 6mm; border-color: #999; border-style: solid; border-width: 0; }
 
-.r { width: 100%; height: 100%; background: #fff; padding: 9% 10%; display: flex; flex-direction: column; gap: .55em; }
-.r .mono { font-size: 1em; }
-.r .small { font-size: .78em; color: var(--ink2); }
-.r .tiny { font-size: .62em; color: var(--ink2); }
-.r .big { font-size: 1.35em; font-weight: 600; }
+.r { width: 100%; height: 100%; background: #fff; padding: 9% 10%; display: flex; flex-direction: column; gap: .6em; }
+.r .small { font-size: .75em; color: var(--ink2); }
+.r .tiny { font-size: .55em; color: var(--ink2); }
+.r .big { font-size: 1.9em; font-weight: 600; }
 .r .b { font-weight: 600; }
 .r .red { color: var(--red); }
 .r .center { text-align: center; }
-.r .row { display: flex; justify-content: space-between; }
-.r .total { font-size: 1.5em; font-weight: 600; border-top: 1.5px solid var(--ink); padding-top: .3em; }
-.r .rule { border-top: 1px solid var(--hair); margin: .4em 0; }
+.r .row { display: flex; justify-content: space-between; align-items: baseline; gap: 1em; }
+.r .price { font-size: 2.2em; font-weight: 600; border-top: 2px solid var(--ink); padding-top: .2em; }
+.r .rule { border-top: 1px solid var(--hair); margin: .3em 0; }
 .r .rule.dash { border-top: 1.5px dashed var(--hair); }
-.r .head { font-size: 1.6em; }
-.r .item { display: flex; flex-direction: column; gap: .15em; padding: .35em 0; border-bottom: 1px dashed var(--hair); }
-.r .claim { font-size: 1.25em; line-height: 1.15; }
-.r .fix { font-size: .85em; color: var(--ink); font-weight: 600; }
-.r .q { font-size: 1.7em; line-height: 1.1; margin-top: .3em; }
+.r .head { font-size: 1.7em; }
+.r .item { padding: .45em 0; border-bottom: 1px dashed var(--hair); }
+.r .claim { font-size: 1.35em; text-align: right; line-height: 1.1; }
+.r .q { font-size: 1.8em; line-height: 1.08; }
 </style></head><body>
 <div class='page' style='width:210mm;height:148mm;background:#141C2E;color:#fff;padding:12mm;display:grid;grid-template-columns:1fr 62mm;gap:8mm'>
  <div style='display:flex;flex-direction:column;gap:4mm'>
