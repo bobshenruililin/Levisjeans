@@ -1,0 +1,337 @@
+[
+ {
+  "id": "D1-cotton",
+  "out": "assets/anatomy/D1-cotton.png",
+  "prompt": "Edit this photograph ONLY inside the transparent area of the mask. Everything outside it must stay identical: same jeans, position, scale, wash, folds, lighting and grey paper. Inside the area, the seams, pocket lines and fabric edges must continue exactly where they are in the original so the edit is invisible at the border. No text, logos or labels. Inside the area (upper-left waistband and coin pocket), the light-blue denim gradually loosens and unravels into soft, fluffy white raw cotton fibres and loosely spun yarn, as if the fabric is returning to its raw material. A single open cotton boll with dry brown bracts rests on the coin pocket. Keep the belt loop and copper rivets. Photographic, delicate, natural light, no glow.",
+  "size": "2048x3072",
+  "refs": [
+   "assets/anatomy/M0.png"
+  ],
+  "mask": "assets/anatomy/refs/masks/cotton.png",
+  "note": "masked edit of M0",
+  "quality": "high"
+ },
+ {
+  "id": "D2-hand",
+  "out": "assets/anatomy/D2-hand.png",
+  "prompt": "Edit this photograph ONLY inside the transparent area of the mask. Everything outside it must stay identical: same jeans, position, scale, wash, folds, lighting and grey paper. Inside the area, the seams, pocket lines and fabric edges must continue exactly where they are in the original so the edit is invisible at the border. No text, logos or labels. Inside the area (the left front panel below the pocket), cut a clean rectangular cutaway window into the denim, like a museum cross-section, with neatly cut denim edges and a little frayed thread at the rim. Through the window we see, at a smaller scale, a weathered adult working hand guiding a piece of denim under the presser foot of an industrial sewing machine, fingertips faintly stained blue. The wrist continues out of the window's edge; never a severed hand. No face, no jewellery, no branding. It must read as a view through a window in the jeans.",
+  "size": "2048x3072",
+  "refs": [
+   "assets/anatomy/M0.png"
+  ],
+  "mask": "assets/anatomy/refs/masks/hand.png",
+  "note": "masked edit of M0",
+  "quality": "high"
+ },
+ {
+  "id": "D3-knee",
+  "out": "assets/anatomy/D3-knee.png",
+  "prompt": "Edit this photograph ONLY inside the transparent area of the mask. Everything outside it must stay identical: same jeans, position, scale, wash, folds, lighting and grey paper. Inside the area, the seams, pocket lines and fabric edges must continue exactly where they are in the original so the edit is invisible at the border. No text, logos or labels. Inside the area (the left knee rip), sharpen the existing factory rip: crisp white horizontal weft threads bridging the hole, frayed blue warp ends, the lighter backing patch visible, and a trace of pale grey mineral dust and a few fine grains of sand caught in the fibres.",
+  "size": "2048x3072",
+  "refs": [
+   "assets/anatomy/M0.png"
+  ],
+  "mask": "assets/anatomy/refs/masks/knee.png",
+  "note": "masked edit of M0",
+  "quality": "high"
+ },
+ {
+  "id": "D4-tag",
+  "out": "assets/anatomy/D4-tag.png",
+  "prompt": "Edit this photograph ONLY inside the transparent area of the mask. Everything outside it must stay identical: same jeans, position, scale, wash, folds, lighting and grey paper. Inside the area, the seams, pocket lines and fabric edges must continue exactly where they are in the original so the edit is invisible at the border. No text, logos or labels. Inside the area, add a plain blank kraft-paper swing tag hanging from the belt loop on a thin natural cotton string, lying flat on the denim at a slight angle, with a small reinforced eyelet hole. The tag is completely blank: no printing, no text.",
+  "size": "2048x3072",
+  "refs": [
+   "assets/anatomy/M0.png"
+  ],
+  "mask": "assets/anatomy/refs/masks/tag.png",
+  "note": "masked edit of M0",
+  "quality": "high"
+ },
+ {
+  "id": "D5-rivet",
+  "out": "assets/anatomy/D5-rivet.png",
+  "prompt": "Edit this photograph ONLY inside the transparent area of the mask. Everything outside it must stay identical: same jeans, position, scale, wash, folds, lighting and grey paper. Inside the area, the seams, pocket lines and fabric edges must continue exactly where they are in the original so the edit is invisible at the border. No text, logos or labels. Inside the area, make the copper rivet at the outer corner of the right front pocket a clear focal point: slightly burnished warm copper with fine wear and a little green patina at the rim, the surrounding golden-tan stitches crisp. No lettering on the rivet.",
+  "size": "2048x3072",
+  "refs": [
+   "assets/anatomy/M0.png"
+  ],
+  "mask": "assets/anatomy/refs/masks/rivet.png",
+  "note": "masked edit of M0",
+  "quality": "high"
+ },
+ {
+  "id": "D6-culture",
+  "out": "assets/anatomy/D6-culture.png",
+  "prompt": "Edit this photograph ONLY inside the transparent area of the mask. Everything outside it must stay identical: same jeans, position, scale, wash, folds, lighting and grey paper. Inside the area, the seams, pocket lines and fabric edges must continue exactly where they are in the original so the edit is invisible at the border. No text, logos or labels. Inside the area (the right thigh), set in an editorial patchwork panel sewn into the jeans as if real: five contrasting denim pieces joined with visible topstitching \u2014 rigid dark raw selvedge denim with a white-and-red selvedge edge line, bleached near-white denim, washed black denim, a heavily distressed patch with white weft showing, and a fine-wale indigo corduroy-like denim. No logos, no printed patterns with writing.",
+  "size": "2048x3072",
+  "refs": [
+   "assets/anatomy/M0.png"
+  ],
+  "mask": "assets/anatomy/refs/masks/culture.png",
+  "note": "masked edit of M0",
+  "quality": "high"
+ },
+ {
+  "id": "D7-carelabel",
+  "out": "assets/anatomy/D7-carelabel.png",
+  "prompt": "Edit this photograph ONLY inside the transparent area of the mask. Everything outside it must stay identical: same jeans, position, scale, wash, folds, lighting and grey paper. Inside the area, the seams, pocket lines and fabric edges must continue exactly where they are in the original so the edit is invisible at the border. No text, logos or labels. Inside the area, a blank white woven care label sewn inside the right waistband is folded out over the top edge so it lies flat on the grey paper, with a fine woven texture and a slightly curled edge. Completely blank: no symbols, no text.",
+  "size": "2048x3072",
+  "refs": [
+   "assets/anatomy/M0.png"
+  ],
+  "mask": "assets/anatomy/refs/masks/care.png",
+  "note": "masked edit of M0",
+  "quality": "high"
+ },
+ {
+  "id": "D8-wallet",
+  "out": "assets/anatomy/D8-wallet.png",
+  "prompt": "Edit this photograph ONLY inside the transparent area of the mask. Everything outside it must stay identical: same jeans, position, scale, wash, folds, lighting and grey paper. Inside the area, the seams, pocket lines and fabric edges must continue exactly where they are in the original so the edit is invisible at the border. No text, logos or labels. Inside the area, a worn brown leather bifold wallet is partly emerging from the right front pocket opening, its edge scuffed, with a folded white thermal till receipt tucked beside it. The receipt shows no readable text (only faint grey lines). No logos.",
+  "size": "2048x3072",
+  "refs": [
+   "assets/anatomy/M0.png"
+  ],
+  "mask": "assets/anatomy/refs/masks/wallet.png",
+  "note": "masked edit of M0",
+  "quality": "high"
+ },
+ {
+  "id": "D9-hems",
+  "out": "assets/anatomy/D9-hems.png",
+  "prompt": "Edit this photograph ONLY inside the transparent area of the mask. Everything outside it must stay identical: same jeans, position, scale, wash, folds, lighting and grey paper. Inside the area, the seams, pocket lines and fabric edges must continue exactly where they are in the original so the edit is invisible at the border. No text, logos or labels. Inside the area (both hems and the paper below them): the LEFT hem has a neat, visible repair in copper-coloured thread \u2014 a small darned patch with careful running stitches, clean and wearable. The RIGHT hem is fraying into loose light-blue and white threads that trail a short way onto the grey paper.",
+  "size": "2048x3072",
+  "refs": [
+   "assets/anatomy/M0.png"
+  ],
+  "mask": "assets/anatomy/refs/masks/hems.png",
+  "note": "masked edit of M0",
+  "quality": "high"
+ },
+ {
+  "id": "C10-materials",
+  "out": "assets/anatomy/C10-materials.png",
+  "prompt": "Photograph on the same seamless cool-grey studio paper as the reference image (match its exact grey, about RGB 210,210,212, and its soft top-left light). Overhead still life, museum catalogue: a small folded swatch of light-blue bleached denim twill, five loose copper rivets and two copper shank buttons, a cone of golden-tan cotton thread, a pinch of raw white cotton fibre with a cotton boll, and a small glass dish of deep indigo dye powder. Objects arranged with generous space, precise and quiet.",
+  "size": "2048x1808",
+  "refs": [
+   "assets/anatomy/refs/paper-swatch.png",
+   "assets/anatomy/refs/denim-swatch.png"
+  ],
+  "note": "still life",
+  "quality": "max",
+  "complexity": "high"
+ },
+ {
+  "id": "S-water",
+  "out": "assets/anatomy/S-water.png",
+  "prompt": "Photograph on the same seamless cool-grey studio paper as the reference image (match its exact grey, about RGB 210,210,212, and its soft top-left light). Macro still life: one open cotton boll with bright white fibre resting on the grey paper; a few clear water droplets bead on the fibre and one droplet sits on the paper beside it, catching the light. Calm, exact, documentary.",
+  "size": "2048x1808",
+  "refs": [
+   "assets/anatomy/refs/paper-swatch.png"
+  ],
+  "note": "still life",
+  "quality": "max",
+  "complexity": "high"
+ },
+ {
+  "id": "S-sand",
+  "out": "assets/anatomy/S-sand.png",
+  "prompt": "Photograph on the same seamless cool-grey studio paper as the reference image (match its exact grey, about RGB 210,210,212, and its soft top-left light). Studio object photograph: a heavy industrial sandblasting nozzle with a worn black rubber hose, lying beside a small conical heap of fine pale quartz sand on the grey paper; a faint dust haze settled on the paper around the heap.",
+  "size": "2048x1808",
+  "refs": [
+   "assets/anatomy/refs/paper-swatch.png"
+  ],
+  "note": "still life",
+  "quality": "max",
+  "complexity": "high"
+ },
+ {
+  "id": "S-spray",
+  "out": "assets/anatomy/S-spray.png",
+  "prompt": "Photograph on the same seamless cool-grey studio paper as the reference image (match its exact grey, about RGB 210,210,212, and its soft top-left light). Studio object photograph: a plain unlabelled plastic trigger spray bottle filled with deep purple-magenta potassium permanganate solution, beside a grey pumice stone and a small swatch of light-blue denim with a pale bleached patch where it was sprayed. No labels on the bottle.",
+  "size": "2048x1808",
+  "refs": [
+   "assets/anatomy/refs/paper-swatch.png",
+   "assets/anatomy/refs/denim-swatch.png"
+  ],
+  "note": "still life",
+  "quality": "max",
+  "complexity": "high"
+ },
+ {
+  "id": "S-laser",
+  "out": "assets/anatomy/S-laser.png",
+  "prompt": "Photograph on the same seamless cool-grey studio paper as the reference image (match its exact grey, about RGB 210,210,212, and its soft top-left light). Studio object photograph: an industrial laser engraving head (black anodised aluminium with a lens and a small red aiming dot) mounted on a short metal bracket, attached to a ribbed grey flexible fume-extraction duct that curls across the grey paper. Precise engineering object, no logos or text.",
+  "size": "2048x1808",
+  "refs": [
+   "assets/anatomy/refs/paper-swatch.png"
+  ],
+  "note": "still life",
+  "quality": "max",
+  "complexity": "high"
+ },
+ {
+  "id": "S-fan",
+  "out": "assets/anatomy/S-fan.png",
+  "prompt": "Photograph on the same seamless cool-grey studio paper as the reference image (match its exact grey, about RGB 210,210,212, and its soft top-left light). Studio object photograph: an industrial axial extraction fan in a round galvanised steel housing with a protective wire guard, standing on the grey paper, a short ribbed duct attached. Clean, neutral, museum-object style. No labels.",
+  "size": "2048x1808",
+  "refs": [
+   "assets/anatomy/refs/paper-swatch.png"
+  ],
+  "note": "still life",
+  "quality": "max",
+  "complexity": "high"
+ },
+ {
+  "id": "S-container",
+  "out": "assets/anatomy/S-container.png",
+  "prompt": "Photograph on the same seamless cool-grey studio paper as the reference image (match its exact grey, about RGB 210,210,212, and its soft top-left light). Studio still life: a precise scale model of a single corrugated steel shipping container (weathered rust-red paint, no markings or text) with its end doors open, a neatly folded pair of light-blue distressed jeans visible inside; on the grey paper with a soft shadow.",
+  "size": "2048x1808",
+  "refs": [
+   "assets/anatomy/refs/paper-swatch.png",
+   "assets/anatomy/refs/denim-swatch.png"
+  ],
+  "note": "still life",
+  "quality": "max",
+  "complexity": "high"
+ },
+ {
+  "id": "S-drying",
+  "out": "assets/anatomy/S-drying.png",
+  "prompt": "Photograph on the same seamless cool-grey studio paper as the reference image (match its exact grey, about RGB 210,210,212, and its soft top-left light). Documentary interior photograph, no people: a soaking-wet pair of light-blue distressed jeans hanging from a bamboo clothes pole inside a small, cramped flat beside a closed window fogged with condensation; drops of water fall to a towel on the tiled floor; a dark spot of mould in the corner of the window frame. Overcast humid light. No text, no recognisable place.",
+  "size": "2048x1808",
+  "refs": [
+   "assets/anatomy/refs/denim-swatch.png"
+  ],
+  "note": "still life",
+  "quality": "max",
+  "complexity": "high"
+ },
+ {
+  "id": "S-button",
+  "out": "assets/anatomy/S-button.png",
+  "prompt": "Photograph on the same seamless cool-grey studio paper as the reference image (match its exact grey, about RGB 210,210,212, and its soft top-left light). Macro still life on the grey paper: the back of a metal jeans shank button with slight dull-grey nickel wear, and next to it a small glass petri dish holding a tangle of tiny light-blue denim microfibres floating in a little water, seen from above. Scientific, exact, quiet.",
+  "size": "2048x1808",
+  "refs": [
+   "assets/anatomy/refs/paper-swatch.png"
+  ],
+  "note": "still life",
+  "quality": "max",
+  "complexity": "high"
+ },
+ {
+  "id": "S-bag",
+  "out": "assets/anatomy/S-bag.png",
+  "prompt": "Photograph on the same seamless cool-grey studio paper as the reference image (match its exact grey, about RGB 210,210,212, and its soft top-left light). Studio object photograph: a knotted translucent plastic bag of discarded used clothes on the grey paper, with a pair of light-blue distressed jeans pressed against the plastic and a sleeve of a T-shirt poking out. Museum-object framing, no text.",
+  "size": "2048x1808",
+  "refs": [
+   "assets/anatomy/refs/paper-swatch.png",
+   "assets/anatomy/refs/denim-swatch.png"
+  ],
+  "note": "still life",
+  "quality": "max",
+  "complexity": "high"
+ },
+ {
+  "id": "S-bale",
+  "out": "assets/anatomy/S-bale.png",
+  "prompt": "Photograph on the same seamless cool-grey studio paper as the reference image (match its exact grey, about RGB 210,210,212, and its soft top-left light). Studio object photograph: a dense compressed rectangular bale of second-hand clothing wrapped in clear plastic film and bound with white plastic strapping, mixed colours with light-blue denim visible, standing on the grey paper, soft shadow. No labels or text.",
+  "size": "2048x1808",
+  "refs": [
+   "assets/anatomy/refs/paper-swatch.png"
+  ],
+  "note": "still life",
+  "quality": "max",
+  "complexity": "high"
+ },
+ {
+  "id": "S-sorting",
+  "out": "assets/anatomy/S-sorting.png",
+  "prompt": "Photograph on the same seamless cool-grey studio paper as the reference image (match its exact grey, about RGB 210,210,212, and its soft top-left light). Overhead still life on the grey paper, three separate piles in a row with clear space between: on the left, a neatly folded light-blue pair of jeans (for a second wearer); in the middle, a soft heap of shredded blue-and-white denim fibre (for recycling); on the right, a small pile of torn scraps, dust and tangled threads (residue). Precise and calm.",
+  "size": "2048x1808",
+  "refs": [
+   "assets/anatomy/refs/paper-swatch.png",
+   "assets/anatomy/refs/denim-swatch.png"
+  ],
+  "note": "still life",
+  "quality": "max",
+  "complexity": "high"
+ },
+ {
+  "id": "T01",
+  "out": "assets/anatomy/T01-tag.png",
+  "prompt": "Photograph, overhead: a single plain kraft-paper swing tag with a reinforced eyelet and a short natural cotton string, lying slightly angled on light-blue bleached denim twill that fills the whole frame. The tag is printed in a clean black monospaced typewriter font, perfectly legible, centred, exactly these words and nothing else:\nline 1 (small): \"01 / 05\"\nline 2 (large): \"INTRODUCTION\"\nNo other text, no logos, no barcodes. Soft top-left studio light.",
+  "size": "1792x2048",
+  "refs": [
+   "assets/anatomy/refs/denim-swatch.png"
+  ],
+  "style": false,
+  "note": "section tag sign",
+  "quality": "max",
+  "complexity": "high"
+ },
+ {
+  "id": "T02",
+  "out": "assets/anatomy/T02-tag.png",
+  "prompt": "Photograph, overhead: a single plain kraft-paper swing tag with a reinforced eyelet and a short natural cotton string, lying slightly angled on light-blue bleached denim twill that fills the whole frame. The tag is printed in a clean black monospaced typewriter font, perfectly legible, centred, exactly these words and nothing else:\nline 1 (small): \"02 / 05\"\nline 2 (large): \"BEFORE CONSUMPTION\"\nNo other text, no logos, no barcodes. Soft top-left studio light.",
+  "size": "1792x2048",
+  "refs": [
+   "assets/anatomy/refs/denim-swatch.png"
+  ],
+  "style": false,
+  "note": "section tag sign",
+  "quality": "max",
+  "complexity": "high"
+ },
+ {
+  "id": "T03",
+  "out": "assets/anatomy/T03-tag.png",
+  "prompt": "Photograph, overhead: a single plain kraft-paper swing tag with a reinforced eyelet and a short natural cotton string, lying slightly angled on light-blue bleached denim twill that fills the whole frame. The tag is printed in a clean black monospaced typewriter font, perfectly legible, centred, exactly these words and nothing else:\nline 1 (small): \"03 / 05\"\nline 2 (large): \"USAGE & CONSUMPTION\"\nNo other text, no logos, no barcodes. Soft top-left studio light.",
+  "size": "1792x2048",
+  "refs": [
+   "assets/anatomy/refs/denim-swatch.png"
+  ],
+  "style": false,
+  "note": "section tag sign",
+  "quality": "max",
+  "complexity": "high"
+ },
+ {
+  "id": "T04",
+  "out": "assets/anatomy/T04-tag.png",
+  "prompt": "Photograph, overhead: a single plain kraft-paper swing tag with a reinforced eyelet and a short natural cotton string, lying slightly angled on light-blue bleached denim twill that fills the whole frame. The tag is printed in a clean black monospaced typewriter font, perfectly legible, centred, exactly these words and nothing else:\nline 1 (small): \"04 / 05\"\nline 2 (large): \"AFTER CONSUMPTION\"\nNo other text, no logos, no barcodes. Soft top-left studio light.",
+  "size": "1792x2048",
+  "refs": [
+   "assets/anatomy/refs/denim-swatch.png"
+  ],
+  "style": false,
+  "note": "section tag sign",
+  "quality": "max",
+  "complexity": "high"
+ },
+ {
+  "id": "T05",
+  "out": "assets/anatomy/T05-tag.png",
+  "prompt": "Photograph, overhead: a single plain kraft-paper swing tag with a reinforced eyelet and a short natural cotton string, lying slightly angled on light-blue bleached denim twill that fills the whole frame. The tag is printed in a clean black monospaced typewriter font, perfectly legible, centred, exactly these words and nothing else:\nline 1 (small): \"05 / 05\"\nline 2 (large): \"CONCLUSION\"\nNo other text, no logos, no barcodes. Soft top-left studio light.",
+  "size": "1792x2048",
+  "refs": [
+   "assets/anatomy/refs/denim-swatch.png"
+  ],
+  "style": false,
+  "note": "section tag sign",
+  "quality": "max",
+  "complexity": "high"
+ },
+ {
+  "id": "L-madein",
+  "out": "assets/anatomy/L-madein.png",
+  "prompt": "Macro photograph of a single white woven garment label sewn into light-blue denim, filling most of the frame, with a fine woven texture and slightly frayed edges. Woven in black, in a clean sans-serif, exactly these two lines and nothing else: \"100% COTTON\" and below it \"MADE IN ______\" (the blank is a woven underline). No logos, no other text. Soft top-left light.",
+  "size": "2048x1360",
+  "refs": [
+   "assets/anatomy/refs/denim-swatch.png"
+  ],
+  "style": false,
+  "note": "label sign",
+  "quality": "max",
+  "complexity": "high"
+ }
+]

@@ -1,0 +1,131 @@
+{
+ "note": "Part windows and anchors measured on M0.png (2048x3072 px). geometry.py converts them to design space. Re-measure if M0 changes.",
+ "size": [
+  2048,
+  3072
+ ],
+ "parts": {
+  "tag": {
+   "region": [
+    705,
+    215,
+    1000,
+    640
+   ],
+   "anchor": [
+    850,
+    470
+   ]
+  },
+  "cotton": {
+   "region": [
+    380,
+    195,
+    705,
+    610
+   ],
+   "anchor": [
+    650,
+    470
+   ]
+  },
+  "knee": {
+   "region": [
+    380,
+    1420,
+    935,
+    2180
+   ],
+   "anchor": [
+    650,
+    1790
+   ]
+  },
+  "hand": {
+   "region": [
+    460,
+    650,
+    960,
+    1010
+   ],
+   "anchor": [
+    700,
+    830
+   ]
+  },
+  "rivet": {
+   "region": [
+    1452,
+    500,
+    1705,
+    762
+   ],
+   "anchor": [
+    1590,
+    612
+   ]
+  },
+  "culture": {
+   "region": [
+    1080,
+    960,
+    1630,
+    1335
+   ],
+   "anchor": [
+    1360,
+    1150
+   ]
+  },
+  "care": {
+   "region": [
+    1280,
+    80,
+    1565,
+    385
+   ],
+   "anchor": [
+    1420,
+    225
+   ]
+  },
+  "wallet": {
+   "region": [
+    1110,
+    390,
+    1448,
+    782
+   ],
+   "anchor": [
+    1290,
+    560
+   ]
+  },
+  "hems": {
+   "region": [
+    330,
+    2560,
+    1700,
+    3010
+   ],
+   "anchor": [
+    1006,
+    2860
+   ]
+  }
+ },
+ "hems": {
+  "left": [
+   665,
+   2772
+  ],
+  "right": [
+   1347,
+   2772
+  ]
+ },
+ "knee_right": [
+  1370,
+  1760
+ ]
+}

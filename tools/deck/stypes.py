@@ -37,16 +37,32 @@ def closeup_path(part):
 
 
 # ---------------------------------------------------------------- opener (deep indigo)
+TAGS = {"intro": "T01-tag", "before": "T02-tag", "usage": "T03-tag", "after": "T04-tag", "concl": "T05-tag"}
+
+
 def opener(prs, section, number, name, questions, speakers, note):
+    """Deep indigo. Left: the photographed swing tag carrying the section's name (the record motif).
+    Right: the brief's questions and the little jeans with the section's parts in red."""
     s = blank(prs, INDIGO)
-    mono(s, MX, 0.5, 6, 0.3, f"{number} / 05", size=LABEL, color=FADED, track=1.0)
-    text(s, MX, 1.15, 8.2, 2.2, name, size=64, font=HEAD, color=WHITE, spacing=0.95)
+    tagp = A("assets", "anatomy", TAGS[section] + ".png")
+    if os.path.exists(tagp):
+        cover(s, tagp, 0, 0, 5.6, SH)
+        x0 = 6.15
+    else:
+        x0 = MX
+        text(s, MX, 1.15, 8.2, 2.2, name, size=64, font=HEAD, color=WHITE, spacing=0.95)
+    text(s, x0, 0.62, 4.4, 1.6, name, size=36, font=HEAD, color=WHITE, spacing=0.98)
     paras = [[(q, {})] for q in questions]
-    text(s, MX, 3.75, 7.4, 2.6, paras, size=BODYPT, color=FADED, spacing=1.12, para_space=8)
-    mono(s, MX, 6.75, 6, 0.3, speakers, size=LABEL, color=COPPER, track=1.0, bold=True)
-    mm = A("assets", "anatomy", "guide", "opener", f"{section}.png")
+    text(s, x0, 2.35, 4.3, 3.6, paras, size=22, color=FADED, spacing=1.15, para_space=10)
+    mono(s, x0, 6.75, 4.3, 0.3, speakers, size=16, color=COPPER, track=1.0, bold=True)
+    mm = A("build", "opener", f"{section}.png")
+    if not os.path.exists(mm):
+        mm = A("assets", "anatomy", "guide", "opener", f"{section}.png")
     if os.path.exists(mm):
-        image(s, mm, 9.15, 0.55, h=6.4)
+        from PIL import Image as _I
+        iw, ih = _I.open(mm).size
+        h = 6.5
+        image(s, mm, SW - 0.45 - h * iw / ih, 0.5, h=h)
     notes(s, note)
     return s
 
@@ -66,10 +82,7 @@ def map_slide(prs, name, note, lit="all", upto=None, current=None, frame_part=No
         right = (ax < SW / 2)
         x = (mv.PX0 + mv.PW + 0.3) if right else MX
         w = SW - MX - x if right else (mv.PX0 - 0.3 - MX)
-        if section:
-            mono(s, x, 2.35, w, 0.3, SECTION_FULL[section] + (f"  ·  {speaker.upper()}" if speaker else ""), size=12,
-                 color=INK2)
-        text(s, x, 2.75, w, 2.6, question, size=H2, font=HEAD, color=INK, spacing=1.0)
+        text(s, x, 2.6, w, 2.6, question, size=H2, font=HEAD, color=INK, spacing=1.0)
     if extra:
         extra(s)
     notes(s, note)
@@ -85,14 +98,12 @@ def closeup(prs, part, head, kicker, note, sub=None, ground=PAPER, color=INK, sc
     s = blank(prs, ground)
     p, placeholder = closeup_path(part)
     cover(s, p, x=COL, y=0, w=SW - COL, h=SH)
-    if kicker:
-        mono(s, MX, 0.5, COL - MX - 0.3, 0.3, kicker, size=12, color=(FADED if ground == INDIGO else INK2), track=1.0)
     if head:
         text(s, MX, 0.95, COL - MX - 0.35, 3.6, head, size=head_size, font=HEAD, color=color, spacing=0.98)
     if sub:
         text(s, MX, 4.55, COL - MX - 0.4, 2.0, sub, size=BODYPT, color=(FADED if ground == INDIGO else INK2), spacing=1.12)
     lab = "GENERATED" if not placeholder else "PLACEHOLDER"
-    tag(s, SW - 0.35 - 1.55, 6.92, lab, size=10, color=RED, w=1.55, hole=True)
+    mono(s, SW - 1.75, 7.12, 1.45, 0.25, lab, size=8, color=WHITE, align="r", bold=True, track=0.8)
     notes(s, note)
     return s
 

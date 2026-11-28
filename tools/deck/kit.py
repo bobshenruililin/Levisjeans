@@ -200,56 +200,49 @@ SCALE_TAGS = {"pair": "THIS PAIR", "brand": "THIS BRAND", "sector": "THIS SECTOR
 
 
 def scale_tag(slide, scale, generated=False, x_right=SW - MX, y=0.36):
-    labels = [SCALE_TAGS[s] for s in ([scale] if isinstance(scale, str) else scale)]
-    if generated:
-        labels.append("GENERATED")
-    x = x_right
-    for lab in reversed(labels):
-        w = len(lab) * (META / 72 * 0.62) * 1.05 + 0.42
-        x -= w
-        col = RED if lab == "GENERATED" else INK
-        tag(slide, x, y, lab, color=col)
-        x -= 0.12
+    """One tag only: the scale of the slide's main claim."""
+    lab = SCALE_TAGS[scale if isinstance(scale, str) else scale[0]]
+    w = len(lab) * (META / 72 * 0.62) * 1.05 + 0.42
+    tag(slide, x_right - w, y, lab, color=INK)
 
 
 # ---------------------------------------------------------------- frames
-SECTION_NAMES = ["INTRODUCTION", "BEFORE", "USAGE", "AFTER", "CONCLUSION"]
 SECTION_KEYS = ["intro", "before", "usage", "after", "concl"]
 SECTION_FULL = {"intro": "01 · INTRODUCTION", "before": "02 · BEFORE CONSUMPTION",
                 "usage": "03 · USAGE & CONSUMPTION", "after": "04 · AFTER CONSUMPTION",
                 "concl": "05 · CONCLUSION & SUGGESTIONS"}
 
 
-def nav(slide, section, part=None, dark=False):
-    """Bottom-right: five section names (current lit) + minimap with the current part."""
-    x = SW - MX - 0.55
-    names = SECTION_NAMES
-    cw = 10 / 72 * 0.62 * 1.05
-    widths = [len(n) * cw for n in names]
-    gap = 0.16
-    total = sum(widths) + gap * (len(names) - 1)
-    x0 = x - 0.18 - total
-    cur = SECTION_KEYS.index(section)
-    for i, n in enumerate(names):
-        col = (RED if i == cur else (FADED if dark else MUTE))
-        mono(slide, x0, 7.02, widths[i] + 0.05, 0.22, n, size=10, color=col, bold=(i == cur), track=0.6)
-        x0 += widths[i] + gap
-    mm = A("assets", "anatomy", "guide", "minimap", f"{part or 'none'}.png")
-    if dark:
-        mm = A("assets", "anatomy", "guide", "minimap", f"dark-{part or 'none'}.png")
+def minimap(slide, part=None, x=None, y=6.42, h=0.9):
+    """The little photographic jeans with a red dot: the only navigation an evidence slide needs."""
+    mm = A("build", "minimap", f"{part or 'none'}.png")
+    if not os.path.exists(mm):
+        mm = A("assets", "anatomy", "guide", "minimap", f"{part or 'none'}.png")
     if os.path.exists(mm):
-        image(slide, mm, SW - MX - 0.42, 6.55, h=0.75)
+        from PIL import Image
+        iw, ih = Image.open(mm).size
+        w = h * iw / ih
+        image(slide, mm, (SW - MX - w) if x is None else x, y, w=w, h=h)
 
 
 def frame(slide, section, speaker, scale, part=None, sources="", generated=False, dark=False):
-    """Running head, scale tag, sources and nav for every evidence slide."""
-    head = SECTION_FULL[section] + (f"  ·  {speaker.upper()}" if speaker else "")
-    mono(slide, MX, 0.40, 8, 0.3, head, size=META, color=(FADED if dark else INK2), track=0.8)
+    """Scale tag (top right), sources (bottom left), minimap (bottom right). Nothing else."""
     if scale:
-        scale_tag(slide, scale, generated)
+        scale_tag(slide, scale)
     if sources:
-        mono(slide, MX, 6.86, 6.95, 0.5, sources, size=10, color=(FADED if dark else INK2), track=0.2)
-    nav(slide, section, part, dark)
+        mono(slide, MX, 6.9, 9.6, 0.45, sources, size=10, color=(FADED if dark else INK2), track=0.2)
+    minimap(slide, part)
+
+
+def genimg(slide, key, x, y, w, h, label=True):
+    """A generated image (assets/anatomy/<key>.png), cover-cropped, with a small GENERATED tag."""
+    p = A("assets", "anatomy", key + ".png")
+    if not os.path.exists(p):
+        rect(slide, x, y, w, h, fill=(200, 200, 202))
+        return
+    cover(slide, p, x, y, w, h)
+    if label:
+        mono(slide, x + w - 1.3, y + h + 0.06, 1.3, 0.22, "GENERATED", size=8, color=RED, align="r", bold=True, track=0.8)
 
 
 def evidence_frame(slide, path, x, y, w, h, caption=None, fit="cover"):

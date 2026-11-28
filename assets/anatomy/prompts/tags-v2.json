@@ -1,0 +1,54 @@
+[
+ {
+  "id": "T02",
+  "out": "assets/anatomy/T02-tag.png",
+  "size": "1792x2048",
+  "quality": "max",
+  "complexity": "high",
+  "refs": [
+   "assets/anatomy/T01-tag.png"
+  ],
+  "mask": "assets/anatomy/refs/masks/tagtext.png",
+  "style": false,
+  "prompt": "Edit ONLY the printed text inside the transparent area of the mask. Keep the kraft tag, its shape, eyelet, string, angle, lighting and the denim exactly identical. Replace the two printed lines with exactly these words in the same black monospaced typewriter font and the same alignment: line 1 (small, same size as before): \"02 / 05\"; line 2: \"BEFORE CONSUMPTION\" (reduce the font size only as much as needed so the line fits inside the tag with comfortable margins). No other text."
+ },
+ {
+  "id": "T03",
+  "out": "assets/anatomy/T03-tag.png",
+  "size": "1792x2048",
+  "quality": "max",
+  "complexity": "high",
+  "refs": [
+   "assets/anatomy/T01-tag.png"
+  ],
+  "mask": "assets/anatomy/refs/masks/tagtext.png",
+  "style": false,
+  "prompt": "Edit ONLY the printed text inside the transparent area of the mask. Keep the kraft tag, its shape, eyelet, string, angle, lighting and the denim exactly identical. Replace the two printed lines with exactly these words in the same black monospaced typewriter font and the same alignment: line 1 (small, same size as before): \"03 / 05\"; line 2: \"USAGE & CONSUMPTION\" (reduce the font size only as much as needed so the line fits inside the tag with comfortable margins). No other text."
+ },
+ {
+  "id": "T04",
+  "out": "assets/anatomy/T04-tag.png",
+  "size": "1792x2048",
+  "quality": "max",
+  "complexity": "high",
+  "refs": [
+   "assets/anatomy/T01-tag.png"
+  ],
+  "mask": "assets/anatomy/refs/masks/tagtext.png",
+  "style": false,
+  "prompt": "Edit ONLY the printed text inside the transparent area of the mask. Keep the kraft tag, its shape, eyelet, string, angle, lighting and the denim exactly identical. Replace the two printed lines with exactly these words in the same black monospaced typewriter font and the same alignment: line 1 (small, same size as before): \"04 / 05\"; line 2: \"AFTER CONSUMPTION\" (reduce the font size only as much as needed so the line fits inside the tag with comfortable margins). No other text."
+ },
+ {
+  "id": "T05",
+  "out": "assets/anatomy/T05-tag.png",
+  "size": "1792x2048",
+  "quality": "max",
+  "complexity": "high",
+  "refs": [
+   "assets/anatomy/T01-tag.png"
+  ],
+  "mask": "assets/anatomy/refs/masks/tagtext.png",
+  "style": false,
+  "prompt": "Edit ONLY the printed text inside the transparent area of the mask. Keep the kraft tag, its shape, eyelet, string, angle, lighting and the denim exactly identical. Replace the two printed lines with exactly these words in the same black monospaced typewriter font and the same alignment: line 1 (small, same size as before): \"05 / 05\"; line 2: \"CONCLUSION\" (reduce the font size only as much as needed so the line fits inside the tag with comfortable margins). No other text."
+ }
+]

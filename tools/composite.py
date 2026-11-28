@@ -55,6 +55,9 @@ def pair_bbox(im, paper, thr=28):
 def fit(im, paper, target_box=None):
     """Return a 2:3 OUT_W image where the pair box matches the geometry's pair box."""
     im = im.convert("RGB")
+    if g.CALIBRATED and abs(im.width / im.height - 2 / 3) < 0.01:
+        # M0-calibrated geometry: the photo IS the coordinate system; no refit
+        return im.resize((OUT_W, int(OUT_W * 1.5)), Image.LANCZOS), dict(native=True)
     bb = pair_bbox(im, paper)
     tx0, ty0, tx1, ty1 = [v * K for v in (g.CX - g.HIP_HALF, g.TOP, g.CX + g.HIP_HALF, g.BOT)]
     canvas = Image.new("RGB", (OUT_W, int(OUT_W * 1.5)), paper)
@@ -72,6 +75,40 @@ def fit(im, paper, target_box=None):
     # refill any uncovered margin with paper (paste already on paper canvas)
     return canvas, dict(scale=s, dx=dx, dy=dy, bbox=[int(v) for v in bb],
                         width_ratio=((x1 - x0) * s) / (tx1 - tx0))
+
+
+def _blur(a, r):
+    """Separable box blur x2 (≈ Gaussian) on a 2-D float array."""
+    for _ in range(2):
+        for ax in (0, 1):
+            c = np.cumsum(np.pad(a, [(r + 1, r) if i == ax else (0, 0) for i in range(2)], mode="edge"), axis=ax)
+            a = (np.take(c, range(2 * r + 1, c.shape[ax]), axis=ax) - np.take(c, range(0, c.shape[ax] - 2 * r - 1), axis=ax)) / (2 * r + 1)
+    return a
+
+
+def match_paper(d, base, region, margin):
+    """Remove the edit's low-frequency paper drift (vignettes) inside the window, keeping local detail
+    such as shadows and fibres: D' = D * (blurred M0 paper / blurred D paper), applied on M0's paper pixels."""
+    x0, y0, x1, y1 = [int(v * K) for v in region]
+    x0, y0 = max(0, x0 - margin), max(0, y0 - margin)
+    x1, y1 = min(base.width, x1 + margin), min(base.height, y1 + margin)
+    B = np.asarray(base.crop((x0, y0, x1, y1))).astype(float)
+    D = np.asarray(d.crop((x0, y0, x1, y1))).astype(float)
+    chroma = B.max(axis=2) - B.min(axis=2)
+    w = ((chroma < 14) & (B.mean(axis=2) > 150)).astype(float)
+    if w.sum() < 50:
+        return d
+    r = max(8, int(OUT_W * 0.03))
+    ws = _blur(w, r) + 1e-6
+    out = D.copy()
+    soft = np.clip(_blur(w, max(2, r // 6)), 0, 1)
+    for ch in range(3):
+        gain = (_blur(B[..., ch] * w, r) / ws) / (_blur(D[..., ch] * w, r) / ws + 1e-6)
+        gain = np.where(ws > 0.02, gain, 1.0)
+        out[..., ch] = D[..., ch] * (1 + (gain - 1) * soft)
+    d = d.copy()
+    d.paste(Image.fromarray(np.clip(out, 0, 255).astype("uint8")), (x0, y0))
+    return d
 
 
 def window_mask(size, region, feather):
@@ -93,18 +130,22 @@ def main():
     print("paper", paper, "(warm cast!)" if warm > 6 else "")
     base, info = fit(m0, paper)
     print("M0 fit:", info)
-    if info and not (0.85 < info["width_ratio"] < 1.15):
+    if info and "width_ratio" in info and not (0.85 < info["width_ratio"] < 1.15):
         print("WARNING: the pair's width/height ratio differs from the guide by more than 15%;"
               " labels may sit slightly off. Consider adjusting tools/geometry.py HIP_HALF.")
     if "--check" in sys.argv:
         return
     feather = int(OUT_W * 0.012)
     used = []
+    skip = set(os.environ.get("SKIP_EDITS", "D5-rivet").split(","))
     for p in g.PARTS:
+        if p["file"] in skip:
+            continue
         dp = find(p["file"])
         if not dp:
             continue
         d, dinfo = fit(Image.open(dp), paper)
+        d = match_paper(d, base, p["region"], feather * 2)
         base = Image.composite(d, base, window_mask(base.size, p["region"], feather))
         used.append(p["file"])
     base.save(os.path.join(AN, "composite.png"), optimize=True)

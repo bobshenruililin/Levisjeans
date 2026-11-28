@@ -3,3 +3,4 @@ build/overlays/
 build/placeholders/
 __pycache__/
 *.pyc
+__pycache__/

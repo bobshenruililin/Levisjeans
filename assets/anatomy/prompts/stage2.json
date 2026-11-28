@@ -1,0 +1,119 @@
+[
+ {
+  "id": "C1-cotton",
+  "out": "assets/anatomy/C1-cotton.png",
+  "prompt": "Macro close-up photograph for an editorial presentation. Use the FIRST reference image as the exact object to show (same wash, same denim, same object, same colours) and the second reference for the grey paper tone and soft top-left light. Shallow depth of field, tactile, exact detail, real cotton twill with diagonal weave and individual fibres. The subject sits in the centre of the frame with calm space around it. The upper-left waistband and coin pocket where the light-blue denim unravels into soft white raw cotton fibre and loosely spun yarn, with an open cotton boll resting on the coin pocket; the transition from cloth back to crop is the subject.",
+  "size": "2048x1808",
+  "quality": "max",
+  "complexity": "high",
+  "refs": [
+   "assets/anatomy/refs/crop-cotton.png",
+   "assets/anatomy/refs/paper-swatch.png"
+  ],
+  "note": "close-up"
+ },
+ {
+  "id": "C2-hand",
+  "out": "assets/anatomy/C2-hand.png",
+  "prompt": "Macro close-up photograph for an editorial presentation. Use the FIRST reference image as the exact object to show (same wash, same denim, same object, same colours) and the second reference for the grey paper tone and soft top-left light. Shallow depth of field, tactile, exact detail, real cotton twill with diagonal weave and individual fibres. The subject sits in the centre of the frame with calm space around it. The rectangular cutaway window in the jeans: through it, a weathered adult working hand guides denim under an industrial sewing-machine presser foot, fingertips faintly stained blue, needle down. The wrist continues out of frame; never a severed hand. No face, no jewellery, no branding.",
+  "size": "2048x1808",
+  "quality": "max",
+  "complexity": "high",
+  "refs": [
+   "assets/anatomy/refs/crop-hand.png",
+   "assets/anatomy/refs/paper-swatch.png"
+  ],
+  "note": "close-up"
+ },
+ {
+  "id": "C3-knee",
+  "out": "assets/anatomy/C3-knee.png",
+  "prompt": "Macro close-up photograph for an editorial presentation. Use the FIRST reference image as the exact object to show (same wash, same denim, same object, same colours) and the second reference for the grey paper tone and soft top-left light. Shallow depth of field, tactile, exact detail, real cotton twill with diagonal weave and individual fibres. The subject sits in the centre of the frame with calm space around it. Extreme macro of the left knee rip: crisp white horizontal weft threads bridging the hole, frayed blue warp ends, the lighter backing patch behind, a trace of pale grey mineral dust and a few fine grains of sand caught in the fibres. This is the opening image of the talk: luminous, precise, beautiful.",
+  "size": "2048x1808",
+  "quality": "max",
+  "complexity": "high",
+  "refs": [
+   "assets/anatomy/refs/crop-knee.png",
+   "assets/anatomy/refs/paper-swatch.png"
+  ],
+  "note": "close-up"
+ },
+ {
+  "id": "C5-rivet",
+  "out": "assets/anatomy/C5-rivet.png",
+  "prompt": "Macro close-up photograph for an editorial presentation. Use the FIRST reference image as the exact object to show (same wash, same denim, same object, same colours) and the second reference for the grey paper tone and soft top-left light. Shallow depth of field, tactile, exact detail, real cotton twill with diagonal weave and individual fibres. The subject sits in the centre of the frame with calm space around it. The copper rivet at the outer corner of the right front pocket: burnished warm copper, fine wear and a hint of green patina at the rim, golden-tan stitches crisp around it, light-blue faded twill. Sculptural and strong. No lettering on the rivet.",
+  "size": "2048x1808",
+  "quality": "max",
+  "complexity": "high",
+  "refs": [
+   "assets/anatomy/refs/crop-rivet.png",
+   "assets/anatomy/refs/paper-swatch.png"
+  ],
+  "note": "close-up"
+ },
+ {
+  "id": "C6-culture",
+  "out": "assets/anatomy/C6-culture.png",
+  "prompt": "Macro close-up photograph for an editorial presentation. Use the FIRST reference image as the exact object to show (same wash, same denim, same object, same colours) and the second reference for the grey paper tone and soft top-left light. Shallow depth of field, tactile, exact detail, real cotton twill with diagonal weave and individual fibres. The subject sits in the centre of the frame with calm space around it. The patchwork panel set into the thigh: rigid dark raw selvedge denim with its white-and-red selvedge edge line, bleached near-white denim, washed black denim, a heavily distressed patch with white weft showing and fine-wale indigo, joined with visible golden topstitching. Contrasting textures meeting at the seams. No logos or text.",
+  "size": "2048x1808",
+  "quality": "max",
+  "complexity": "high",
+  "refs": [
+   "assets/anatomy/refs/crop-culture.png",
+   "assets/anatomy/refs/paper-swatch.png"
+  ],
+  "note": "close-up"
+ },
+ {
+  "id": "C7-carelabel",
+  "out": "assets/anatomy/C7-carelabel.png",
+  "prompt": "Macro close-up photograph for an editorial presentation. Use the FIRST reference image as the exact object to show (same wash, same denim, same object, same colours) and the second reference for the grey paper tone and soft top-left light. Shallow depth of field, tactile, exact detail, real cotton twill with diagonal weave and individual fibres. The subject sits in the centre of the frame with calm space around it. A white woven care label folded out of the waistband of the light-blue jeans, lying on the grey paper. Woven in black in a plain sans-serif, perfectly legible, exactly these four lines and nothing else: \"MACHINE WASH COLD\" / \"DO NOT BLEACH\" / \"TUMBLE DRY MEDIUM\" / \"HOT IRON IF NEEDED\", above a row of five standard laundry care symbols. No brand name, no logo, no other words.",
+  "size": "2048x1808",
+  "quality": "max",
+  "complexity": "high",
+  "refs": [
+   "assets/anatomy/refs/crop-care.png",
+   "assets/anatomy/refs/paper-swatch.png"
+  ],
+  "note": "close-up"
+ },
+ {
+  "id": "C8-wallet",
+  "out": "assets/anatomy/C8-wallet.png",
+  "prompt": "Macro close-up photograph for an editorial presentation. Use the FIRST reference image as the exact object to show (same wash, same denim, same object, same colours) and the second reference for the grey paper tone and soft top-left light. Shallow depth of field, tactile, exact detail, real cotton twill with diagonal weave and individual fibres. The subject sits in the centre of the frame with calm space around it. A worn brown leather bifold wallet partly emerging from the right front pocket of the light-blue jeans, scuffed edges and leather grain, with a folded white thermal till receipt tucked beside it showing only faint grey lines, no readable text. No logos.",
+  "size": "2048x1808",
+  "quality": "max",
+  "complexity": "high",
+  "refs": [
+   "assets/anatomy/refs/crop-wallet.png",
+   "assets/anatomy/refs/paper-swatch.png"
+  ],
+  "note": "close-up"
+ },
+ {
+  "id": "C9-hems",
+  "out": "assets/anatomy/C9-hems.png",
+  "prompt": "Macro close-up photograph for an editorial presentation. Use the FIRST reference image as the exact object to show (same wash, same denim, same object, same colours) and the second reference for the grey paper tone and soft top-left light. Shallow depth of field, tactile, exact detail, real cotton twill with diagonal weave and individual fibres. The subject sits in the centre of the frame with calm space around it. Both hems side by side on the grey paper: on the left, a neat darned repair in copper-coloured thread with small careful running stitches; on the right, the hem fraying into loose light-blue and white threads that trail onto the paper. Two futures for one pair.",
+  "size": "2048x1808",
+  "quality": "max",
+  "complexity": "high",
+  "refs": [
+   "assets/anatomy/refs/crop-hems.png",
+   "assets/anatomy/refs/paper-swatch.png"
+  ],
+  "note": "close-up"
+ },
+ {
+  "id": "C4-tag",
+  "out": "assets/anatomy/C4-tag.png",
+  "prompt": "Macro close-up photograph for an editorial presentation. Use the FIRST reference image as the exact object to show (same wash, same denim, same object, same colours) and the second reference for the grey paper tone and soft top-left light. Shallow depth of field, tactile, exact detail, real cotton twill with diagonal weave and individual fibres. The subject sits in the centre of the frame with calm space around it. The kraft-paper swing tag hanging on its cotton string from the belt loop of the light-blue jeans, lying on the denim, brass eyelet. The tag is printed in a clean black monospaced typewriter font, perfectly legible, exactly this text and nothing else: \"PC9 005013599\". No logo, no barcode, no other words.",
+  "size": "2048x1808",
+  "quality": "max",
+  "complexity": "high",
+  "refs": [
+   "assets/anatomy/refs/crop-tag-take2.png",
+   "assets/anatomy/refs/paper-swatch.png"
+  ],
+  "note": "close-up with exact text"
+ }
+]

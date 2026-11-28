@@ -152,6 +152,8 @@ def place_photo(slide, overlay):
     image(slide, overlay, PX0, 0, w=PW, h=SH, crop=CROP)
     if is_placeholder():
         mono(slide, PX0 + 0.1, 7.18, PW, 0.25, "PLACEHOLDER DRAWING · REPLACED BY M0 COMPOSITE", size=9, color=MUTE)
+    else:
+        mono(slide, PX0 + PW - 1.6, 7.18, 1.45, 0.22, "GENERATED", size=8, color=RED, align="r", bold=True, track=0.8)
 
 
 def leader(slide, tag_box, anchor_key, active=True):

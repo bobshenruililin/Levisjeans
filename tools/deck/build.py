@@ -16,6 +16,8 @@ for name in ("s2_before", "s3_usage", "s4_after", "s5_concl", "s6_backup"):
 
 def main():
     openerart.render_all()
+    import minimaps
+    minimaps.render_all()
     prs = new_deck()
     for m in SECTIONS:
         m.build(prs)

@@ -107,6 +107,21 @@ PARTS = [
 ]
 PART = {p["id"]: p for p in PARTS}
 
+# ---- calibration to the real M0 (overrides the guide geometry when present) ----
+_CAL = os.path.join(os.path.dirname(__file__), "..", "assets", "anatomy", "anatomy-m0.json")
+CALIBRATED = False
+if os.path.exists(_CAL):
+    _c = json.load(open(_CAL))
+    _k = W / _c["size"][0]                      # M0 px -> design space (both 2:3)
+    for _id, _v in _c["parts"].items():
+        PART[_id]["region"] = tuple(v * _k for v in _v["region"])
+        PART[_id]["anchor"] = tuple(v * _k for v in _v["anchor"])
+    HEM_L = tuple(v * _k for v in _c["hems"]["left"])
+    HEM_R = tuple(v * _k for v in _c["hems"]["right"])
+    KNEE_L = PART["knee"]["anchor"]
+    KNEE_R = tuple(v * _k for v in _c["knee_right"])
+    CALIBRATED = True
+
 # red-thread route: talk order; 'harbour' revisits the tag (Megan, slide 21);
 # the conclusion closes the loop back to the tag (the decision-makers).
 THREAD = ["tag", "cotton", "knee", "hand", "tag*", "rivet", "culture", "care", "wallet",

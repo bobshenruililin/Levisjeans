@@ -1,1 +1,47 @@
 file,model,prompt_ref,date,decision,reason
+../../../tmp/claude-0/-home-user-Levisjeans/fc10751d-8a00-5cb2-a088-de41d6f30d91/scratchpad/gen/test.png,gpt-image-2.6-sunburst,test,2026-11-28,test,"API connectivity test (scratch, not in repo)"
+assets/anatomy/M0-take1.jpg,gpt-image-2.6-sunburst,M0,2026-11-28,rejected,"fly reads as a zip; largest rips sit on the thighs, not the knees; legs wider than the guide"
+assets/anatomy/M0-take2.png,gpt-image-2.6-sunburst,M0,2026-11-28,kept,"kept as M0.png: button fly, knee-centred rips, coin pocket, cool-grey paper, proportions close to guide"
+assets/anatomy/D3-knee.png,gpt-image-2.6-sunburst,D3-knee,2026-11-28,kept,window composited; paper colour-matched to M0
+assets/anatomy/D5-rivet-take1-rejected.jpg,gpt-image-2.6-sunburst,D5-rivet,2026-11-28,rejected,window rendered a magnified texture at the wrong scale; M0 rivet used instead
+assets/anatomy/D7-carelabel.png,gpt-image-2.6-sunburst,D7-carelabel,2026-11-28,kept,window composited; paper colour-matched to M0
+assets/anatomy/D1-cotton.png,gpt-image-2.6-sunburst,D1-cotton,2026-11-28,kept,window composited; paper colour-matched to M0
+assets/anatomy/D2-hand.png,gpt-image-2.6-sunburst,D2-hand,2026-11-28,kept,window composited; paper colour-matched to M0
+assets/anatomy/D4-tag-take1.jpg,gpt-image-2.6-sunburst,D4-tag,2026-11-28,rejected,tag hung from the wrong belt loop and fell into the hand window; redo with a clear window
+assets/anatomy/D6-culture.png,gpt-image-2.6-sunburst,D6-culture,2026-11-28,kept,window composited; paper colour-matched to M0
+assets/anatomy/M0-flyfix.jpg,gpt-image-2.6-sunburst,M0-fly,2026-11-28,kept (window only),accuracy: 501 concealed button fly; fly window pasted onto take 2 -> M0.png
+assets/anatomy/D9-hems.png,gpt-image-2.6-sunburst,D9-hems,2026-11-28,kept,window composited; paper colour-matched to M0
+assets/anatomy/D8-wallet.png,gpt-image-2.6-sunburst,D8-wallet,2026-11-28,kept,window composited; paper colour-matched to M0
+assets/anatomy/C10-materials.png,gpt-image-2.6-sunburst,C10-materials,2026-11-28,pending,still life
+assets/anatomy/S-sand.png,gpt-image-2.6-sunburst,S-sand,2026-11-28,pending,still life
+assets/anatomy/S-spray.png,gpt-image-2.6-sunburst,S-spray,2026-11-28,pending,still life
+assets/anatomy/S-water.png,gpt-image-2.6-sunburst,S-water,2026-11-28,pending,still life
+assets/anatomy/S-laser.png,gpt-image-2.6-sunburst,S-laser,2026-11-28,pending,still life
+assets/anatomy/S-container.png,gpt-image-2.6-sunburst,S-container,2026-11-28,pending,still life
+assets/anatomy/D4-tag.png,gpt-image-2.6-sunburst,D4-tag,2026-11-28,pending,"take 2, clear window"
+assets/anatomy/S-drying.png,gpt-image-2.6-sunburst,S-drying,2026-11-28,pending,still life
+assets/anatomy/S-bag.png,gpt-image-2.6-sunburst,S-bag,2026-11-28,pending,still life
+assets/anatomy/S-bale.png,gpt-image-2.6-sunburst,S-bale,2026-11-28,pending,still life
+assets/anatomy/S-sorting.png,gpt-image-2.6-sunburst,S-sorting,2026-11-28,pending,still life
+assets/anatomy/S-button.png,gpt-image-2.6-sunburst,S-button,2026-11-28,pending,still life
+assets/anatomy/D4-tag.png,gpt-image-2.6-sunburst,D4-tag,2026-11-28,pending,"take 3, small tag inside window"
+assets/anatomy/C5-rivet.png,gpt-image-2.6-sunburst,C5-rivet,2026-11-28,pending,close-up
+assets/anatomy/C1-cotton.png,gpt-image-2.6-sunburst,C1-cotton,2026-11-28,pending,close-up
+assets/anatomy/C6-culture.png,gpt-image-2.6-sunburst,C6-culture,2026-11-28,pending,close-up
+assets/anatomy/C3-knee.png,gpt-image-2.6-sunburst,C3-knee,2026-11-28,pending,close-up
+assets/anatomy/S-fan.png,gpt-image-2.6-sunburst,S-fan,2026-11-28,pending,still life
+assets/anatomy/T03-tag-take1.jpg,gpt-image-2.6-sunburst,T03,2026-11-28,rejected,tag shape or eyelet inconsistent with T01; redone as text-only edit of T01
+assets/anatomy/T02-tag-take1.jpg,gpt-image-2.6-sunburst,T02,2026-11-28,rejected,tag shape or eyelet inconsistent with T01; redone as text-only edit of T01
+assets/anatomy/T01-tag.png,gpt-image-2.6-sunburst,T01,2026-11-28,pending,section tag sign
+assets/anatomy/C2-hand.png,gpt-image-2.6-sunburst,C2-hand,2026-11-28,pending,close-up
+assets/anatomy/C7-carelabel.png,gpt-image-2.6-sunburst,C7-carelabel,2026-11-28,pending,close-up
+assets/anatomy/C9-hems.png,gpt-image-2.6-sunburst,C9-hems,2026-11-28,pending,close-up
+assets/anatomy/C8-wallet.png,gpt-image-2.6-sunburst,C8-wallet,2026-11-28,pending,close-up
+assets/anatomy/C4-tag.png,gpt-image-2.6-sunburst,C4-tag,2026-11-28,pending,close-up with exact text
+assets/anatomy/L-madein.png,gpt-image-2.6-sunburst,L-madein,2026-11-28,pending,label sign
+assets/anatomy/T04-tag.png,gpt-image-2.6-sunburst,T04,2026-11-28,pending,section tag sign
+assets/anatomy/T05-tag.png,gpt-image-2.6-sunburst,T05,2026-11-28,pending,section tag sign
+assets/anatomy/T04-tag.png,gpt-image-2.6-sunburst,T04,2026-11-28,pending,1792x2048 max 90s
+assets/anatomy/T02-tag.png,gpt-image-2.6-sunburst,T02,2026-11-28,pending,1792x2048 max 93s
+assets/anatomy/T05-tag.png,gpt-image-2.6-sunburst,T05,2026-11-28,pending,1792x2048 max 93s
+assets/anatomy/T03-tag.png,gpt-image-2.6-sunburst,T03,2026-11-28,pending,1792x2048 max 96s

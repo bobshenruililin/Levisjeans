@@ -1,0 +1,6 @@
+[
+ {"id": "hero", "out": "assets/hero.png", "prompt": "…", "size": "2048x1808", "quality": "max", "complexity": "high",
+  "refs": ["assets/master.png", "assets/refs/paper-swatch.png"]},
+ {"id": "detail-1", "out": "assets/detail-1.png", "prompt": "Edit ONLY inside the transparent area…", "size": "2048x3072",
+  "quality": "high", "refs": ["assets/master.png"], "mask": "assets/refs/masks/detail-1.png"}
+]
