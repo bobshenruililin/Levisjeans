@@ -55,7 +55,7 @@ Evidence: illustration (GENERATED). The five questions are the course's flow fra
                                    ("A litre from a rain-fed field is not a litre taken from a shrinking river.", {})]],
          size=BODYPT, color=INK2, spacing=1.1)
     notes(s, """NETANYA · 3:05–3:35 · slide · about 65 words
-In Levi's own life-cycle study, one modelled 501 used about three thousand seven hundred litres of water over its life. Two thirds of that, two and a half thousand litres, was used growing the cotton. That is about four weeks of one Hong Kong resident's household water. But litres alone mislead. A litre of rain in a wet field is not a litre taken from a river that a town also drinks from. What matters is local scarcity.
+In Levi's own life-cycle study, one modelled 501 used about three thousand seven hundred litres of water. Two thirds of it was used growing the cotton: about four weeks of a Hong Kong resident's household water. But litres mislead. A litre of rain in a wet field is not a litre taken from a river a town drinks from. What matters is local scarcity.
 
 Evidence: LCA 2015 (Levi Strauss & Co. with Industrial Ecology Consultants; ISO 14040/44): fibre 2,565 of 3,781 L (68%); consumer care 23%; other stages about 9%. Modelled medium-stonewash 501 with historical sourcing assumptions, not our code. HK household fresh water ≈ 133 L per person per day (WSD 2024/25): 3,781 / 133 ≈ 28 days. Company-reported (FY2021): 95% of Levi's cotton was Better Cotton, organic or recycled; that is a sourcing programme, not a measured outcome for water. Scale: THIS BRAND.""")
 

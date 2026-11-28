@@ -17,7 +17,7 @@ def build(prs):
     notes(s, """BOB · 0:00–0:25 · slide 1 · about 60 words
 [Hold up the demonstration pair: torn knees facing the room.]
 
-You can order a hole by number. These nine digits, zero-zero-five-zero-one, three-five-nine-nine, pick out a pair of Levi's 501s with both knees torn in the factory. The pair in my hand is a demonstration pair, not our code. For the next twenty minutes we follow our pair from cotton to checkout, into a wardrobe and out again.
+You can order a hole by number. These nine digits pick out a pair of Levi's 501s torn in the factory. This pair in my hand is only a demonstration pair. For twenty minutes we follow ours from cotton to checkout, into a wardrobe and out again.
 
 [CUT ON: "out again."]
 
@@ -67,7 +67,7 @@ Most of us found a size, a fibre and a country. Keep that answer. We will come b
     notes(s, """BOB · 0:40–1:05 · slide 3 · about 60 words
 [Bring out the oversized receipt.]
 
-Picture the receipt in the pocket. Our pair listed at eleven hundred and ninety-nine Hong Kong dollars and sold out at one hundred and ninety-nine, eighty-three per cent off. The receipt has room for that price. It has no line for the water the cotton drank, the dust a finisher breathed, or the drain a city has to clear. Economists call costs moved onto people outside the sale externalities. Keep this receipt. We will turn it over at the end.
+Our pair listed at eleven hundred and ninety-nine Hong Kong dollars and sold out at one hundred and ninety-nine. The receipt has room for that price. It has no line for the water, the dust a finisher breathed, or the drain a city has to clear. Those are externalities: costs moved onto people outside the sale. We will turn this receipt over at the end.
 
 [Pass the receipt to the side of the room; it comes back to Hanson.]
 
@@ -94,7 +94,7 @@ Evidence: the receipt is an illustration, not a transaction. Prices are from the
     evidence_frame(s, A("assets", "authentic", "productinfo-00501-0162.png"), 9.55, 1.55, 3.15, 4.4,
                    caption="productinfo.levi.com · PO 1000568530 · 28 Nov 2026", fit="cover")
     notes(s, """BOB · 1:05–1:40 · slide 4 · about 85 words
-So we looked for the record. For jeans sold in France, Levi's publishes a page for every purchase order, with the country of each stage. A sister 501, code 0162: fabric, weaving, dyeing, sewing, finishing and laundry, all in Türkiye. Our code has no page. The US listing says "Made in China", and no listing names a factory. The difference is a law: France has required this record since 2023. Hong Kong shoppers get "Made in" and a blank. One honest limit: our pair sold out on the tenth of November. We never held it.
+So we looked for the record. For jeans sold in France, Levi's publishes the country of every stage. A sister 501: fabric, weaving, dyeing, sewing and laundry, all in Türkiye. Our code has no record, and no listing names a factory. The difference is a law: France has required this since 2023. Hong Kong shoppers get "Made in" and a blank. Our own limit: the pair sold out on the tenth of November. We never held it.
 
 [Point to the red "no record" column, then to the screenshot.]
 
@@ -102,7 +102,7 @@ Evidence: productinfo.levi.com/products/00501-0162 lists 7 stages, all "Turkiye"
 
     # 5a · The map: our table of contents -----------------------------------------
     map_slide(prs, "m-overview", lit="all", upto=0, labels="sections", note="""BOB · 1:40–2:05 · slide 5 · about 60 words
-So the pair itself is our map. [Touch each part of the demonstration pair as you name it.] The swing tag is the record. The left side, the cotton, the worn knee and a worker's hand, is before consumption. The right side, the rivet, the look, the care label and the wallet, is usage. The hems are after. The red thread joins them in the order we speak.
+So the pair is our map. [Touch each part of the demonstration pair as you name it.] The tag is the record. The left side, cotton, the worn knee and a worker's hand, is before consumption. The right side, the rivet, the look, the care label and the wallet, is usage. The hems are after. The red thread joins them in the order we speak.
 
 [The thread starts at the tag. Every map that returns shows it a little longer.]""")
 
@@ -124,6 +124,6 @@ So the pair itself is our map. [Touch each part of the demonstration pair as you
     text(s, 7.9, 5.95, 4.9, 0.6, "Sector evidence shows what can happen, not what happened to our pair.", size=18,
          color=INK2, spacing=1.1)
     notes(s, """BOB · 2:05–2:30 · slide 6 · about 70 words
-Our argument in one sentence: the jeans travel easily, as a price, a look and an idea, and the wear is paid for in lungs, wages and drains, exactly where the record stops. Our test at every stage: does the person who bears the health cost have a record of, or a say in, the decision that caused it? Each slide tells you whether we are talking about this pair, this brand or the whole sector. Netanya starts where the blue cloth was still a crop.
+Our argument: the jeans travel easily, as a price, a look and an idea; the wear is paid for in lungs, wages and drains, where the record stops. Our test at every stage: does the person who bears the health cost have a record of, or a say in, the decision? Each slide says whether it is about this pair, this brand or the sector. Netanya starts where the cloth was a crop.
 
 [Silent handoff: Netanya steps forward as the opener appears.]""")
