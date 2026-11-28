@@ -12,12 +12,13 @@ QUESTIONS = ["Is the pair resold, recycled or thrown away?",
 
 
 def build(prs):
-    opener(prs, "after", "04", "After consumption", QUESTIONS, "YEWON", note="""YEWON · 14:40–14:48 · opener · about 15 words
-After consumption: where the pair goes when we are done with it, and who lives with it.""")
-    map_slide(prs, "m-after-hems", lit="after", upto=10, current="hems", labels="part", section="after", speaker=Y,
-              question="Does circularity remove harm, or move it?", note="""YEWON · 14:48–14:56 · map · about 15 words
-[Touch both hems of the demonstration pair.]
-The thread drops to the hems. Does circularity remove harm, or move it?""")
+    opener(prs, "after", "04", "After consumption", QUESTIONS, "Yewon",
+           question="Where did your last pair go: the bin, a donation box, or the back of your wardrobe?",
+           mapargs=dict(name="m-after-hems", lit="after", upto=10),
+           note="""YEWON · 14:40–14:55 · opener · about 35 words
+After consumption: where the pair goes when we are done with it, and who lives with it. Think of your last pair of jeans. Where did it go: the bin, a donation box, or the back of your wardrobe?
+
+[Two seconds. Then the hems.]""")
     closeup(prs, "hems", "Two hems, two futures.", "04 · THE HEMS · YEWON",
             sub="One repaired for a second wearer. One fraying into waste.", note="""YEWON · 14:56–15:06 · close-up · about 20 words
 Two hems, two futures. One is repaired and ready for a second wearer. The other is fraying into waste.
@@ -27,8 +28,8 @@ Evidence: GENERATED close-up.""")
     # ---------------------------------------------------------------- the bin
     s = blank(prs, PAPER)
     frame(s, "after", Y, ["sector", "pair"], part="hems",
-          sources="HK EPD, Monitoring of Solid Waste in Hong Kong: Waste Statistics for 2024 (Dec 2025), Tables 2.x, Plates 3.3 and 3.6")
-    headline(s, "Hong Kong buries 400 tonnes of textiles a day and exports most of what it recovers.", w=11.6, h=1.3)
+          sources="HK EPD, Monitoring of Solid Waste in Hong Kong: Waste Statistics for 2024 (Dec 2025), Plates 3.3 and 3.6 · C&SD trade statistics")
+    headline(s, "Every day, Hong Kong landfills textiles weighing as much as 600,000 pairs of jeans.", w=11.6, h=1.3, size=34)
     genimg(s, "S-bag", MX, 1.95, 4.3, 4.4)
     x = 5.3
     bignum(s, x, 1.85, 3.6, "400", "", size=96)
@@ -44,15 +45,15 @@ Evidence: GENERATED close-up.""")
                                 ("only a receiving facility's records show what happened next.", {})]],
          size=20, color=INK, spacing=1.1)
     notes(s, """YEWON · 15:06–15:40 · slide · about 75 words
-Putting jeans in a collection bin takes seconds. In 2024 Hong Kong sent four hundred tonnes of textiles to landfill every day. It recovered about twenty-five thousand tonnes in the whole year, and two thirds of that was recorded as "delivered outside Hong Kong for recycling". Those exports were declared at fourteen hundred and fifty-eight dollars a tonne. Our pair listed at eleven hundred and ninety-nine; it would leave Hong Kong worth less than a dollar. And a declaration is not proof of processing.
+Putting jeans in a collection bin takes seconds. In 2024 Hong Kong sent four hundred tonnes of textiles to landfill every day: the weight of about six hundred thousand pairs of jeans. Two thirds of what it recovered was "delivered outside Hong Kong", declared at under a dollar a pair. And a declaration is not proof that anything was recycled.
 
-Evidence: EPD (2024 statistics, published 22 Dec 2025): textiles disposed 400 tpd (3.8% of MSW; domestic 236, C&I 164). Recovered textiles 25.1 kt: 16.6 kt delivered outside HK for recycling (66%), 8.5 kt recycled locally. Plate 3.6: textiles exported for recycling, 16.6 kt valued HK$24.166m = HK$1,458/tonne (C&SD trade statistics). A men's 501 weighs roughly 0.6–0.7 kg → ≈ HK$0.9–1.0 (our estimate). Figures cover all textiles, not only clothing. Scale: SECTOR (city data), PAIR (price comparison).""")
+Evidence: EPD (2024 statistics, published 22 Dec 2025): textiles disposed 400 tpd (3.8% of MSW; domestic 236, C&I 164). Recovered textiles 25.1 kt: 16.6 kt delivered outside HK for recycling (66%), 8.5 kt recycled locally. Plate 3.6: textiles exported for recycling, 16.6 kt valued HK$24.166m = HK$1,458/tonne (C&SD trade statistics). A men's 501 weighs roughly 0.6–0.7 kg → ≈ HK$0.9–1.0 (our estimate); 400 t ÷ 0.65 kg ≈ 615,000 pairs a day (range 570,000–670,000; headline rounds to 600,000). Figures cover all textiles, not only clothing. Scale: SECTOR (city data), PAIR (price comparison).""")
 
     # ---------------------------------------------------------------- the first border
     s = blank(prs, PAPER)
     frame(s, "after", Y, "sector", part="hems",
           sources="European Environment Agency, Circularity Metrics Lab: EU export of used textiles (modified 14 Apr 2026), data to 2025")
-    headline(s, "An export records the first border a bale crosses, not whether anyone wears it.", w=11.6, h=1.3)
+    headline(s, "The EU exported 1.44 million tonnes of used textiles in 2025. Nobody counts how many are worn again.", w=11.6, h=1.3, size=34)
     for i in range(100):
         sx = MX + (i % 10) * 0.36
         sy = 2.25 + (i // 10) * 0.36
@@ -79,44 +80,46 @@ Evidence: EEA Circularity Metrics Lab (published 27 Feb 2025, modified 14 Apr 20
     # ---------------------------------------------------------------- Accra
     s = blank(prs, PAPER)
     frame(s, "after", Y, "sector", part="hems",
-          sources="The Or Foundation (advocacy) Kantamanto estimates · Atmos (2022) · Accra Metropolitan Assembly · WHO solid waste and health · Brooks (2015) Clothing Poverty")
+          sources="Photos: Bella Webb; Julius Tornyi / Vogue Business (4 Dec 2025) · The Or Foundation (advocacy) estimates · Atmos (2022) · Accra Metropolitan Assembly · WHO · Brooks (2015)")
     headline(s, "In Accra, about four in ten second-hand garments leave the market as waste.", w=11.6, h=1.3)
-    if os.path.exists(A("assets", "authentic", "kantamanto-photo.jpg")):
-        ev(s, "kantamanto-photo", MX, 2.2, 5.2, 3.9, caption="KANTAMANTO MARKET, ACCRA")
-    else:
-        genimg(s, "S-bale", MX, 2.0, 5.2, 4.3)
-        mono(s, MX, 6.42, 4.2, 0.25, "A BALE LIKE THOSE SOLD AT KANTAMANTO", size=9, color=INK2, track=0.6)
-    mono(s, 6.35, 2.2, 6.3, 0.3, "THE OR FOUNDATION (ADVOCACY GROUP) ESTIMATES", size=11, color=INK2, bold=True, track=0.6)
-    text(s, 6.35, 2.55, 6.4, 0.9, "≈ 15 million garments a week arrive; ≈ 40% leave as waste.", size=22, color=INK,
+    VB = lambda f: A("assets", "authentic", "vogue-kantamanto", f)
+    cover(s, VB("gloria-stall.jpg"), MX, 2.15, 2.75, 3.75)
+    cover(s, VB("jamestown-beach.jpg"), MX + 2.87, 2.15, 2.75, 3.75)
+    mono(s, MX, 5.98, 2.75, 0.5, "Gloria Asiamah, Kantamanto Upcyclers Association", size=10, color=INK2)
+    mono(s, MX + 2.87, 5.98, 2.75, 0.5, "Jamestown beach, Accra", size=10, color=INK2)
+    mono(s, 6.6, 2.2, 6.1, 0.3, "THE OR FOUNDATION (ADVOCACY GROUP) ESTIMATES", size=11, color=INK2, bold=True, track=0.6)
+    text(s, 6.6, 2.52, 6.1, 0.9, "≈ 15 million garments a week arrive; ≈ 40% leave as waste.", size=21, color=INK,
          spacing=1.08)
-    for i, (k, v) in enumerate([("MONTHS", "Cloth in drains → floods → contaminated water, cholera risk."),
+    for i, (k, v) in enumerate([("DAILY", "Porters, mostly young women, carry the bales on their heads."),
+                                ("MONTHS", "Cloth in drains → floods → contaminated water, cholera risk."),
                                 ("MONTHS", "Open burning → fine particles and fumes."),
-                                ("DAILY", "Porters, mostly young women, carry the bales on their heads."),
                                 ("YEARS", "Dyes and fibres in dumps and on the shore.")]):
-        y = 3.6 + i * 0.62
-        mono(s, 6.35, y + 0.04, 1.2, 0.3, k, size=11, color=RED, bold=True)
-        text(s, 7.55, y, 5.2, 0.6, v, size=18, color=INK, spacing=1.05)
+        y = 3.45 + i * 0.6
+        mono(s, 6.6, y + 0.04, 1.2, 0.3, k, size=11, color=RED, bold=True)
+        text(s, 7.75, y, 4.95, 0.6, v, size=17, color=INK, spacing=1.05)
+    text(s, 6.6, 5.95, 5.4, 0.6, "The same market gives thousands a living and Accra affordable clothes.", size=16, color=INK2,
+         spacing=1.08)
     notes(s, """YEWON · 16:05–16:45 · slide · about 85 words
-In Accra, Kantamanto market employs thousands of traders who repair and resell Europe's and Asia's clothes; they make a living from it. But The Or Foundation, an advocacy group, estimates that about fifteen million garments arrive each week, and four in ten leave as waste. Within months, cloth blocks drains, floods spread contaminated water and cholera risk, and burning releases fine particles. Every day, young women porters carry the bales on their heads. Over years, dyes and fibres stay in dumps and on the shore. Brooks calls this the hidden world of second-hand clothing.
+In Accra, Kantamanto market gives thousands a living repairing and reselling the world's clothes. This is Gloria Asiamah, who leads its upcyclers. But The Or Foundation, an advocacy group, estimates that four in ten garments leave as waste. Every day, young women porters carry the bales on their heads. Within months, cloth blocks drains and floods spread cholera risk; burning fills the air. Over years, the waste stays on the shore.
 
-Evidence: The Or Foundation estimates (~15 million items/week; ~40% leave as waste) are local advocacy estimates, not a global waste rate. Atmos (2022) on kayayei porters; peer-reviewed: Frontiers in Public Health (2024) on female head porters' work conditions. Accra Metropolitan Assembly on textiles in drains. WHO compendium on solid waste and health (flooding, vector breeding, open burning). Brooks, A. (2015) Clothing Poverty: The Hidden World of Fast Fashion and Second-Hand Clothes. These are exposure pathways, not diagnosed illness per bale. Scale: SECTOR.""")
+Evidence: The Or Foundation estimates (~15 million items/week; ~40% leave as waste) are local advocacy estimates, not a global waste rate. Atmos (2022) on kayayei porters; peer-reviewed: Frontiers in Public Health (2024) on female head porters' work conditions. Accra Metropolitan Assembly on textiles in drains. WHO compendium on solid waste and health (flooding, vector breeding, open burning). Brooks, A. (2015) Clothing Poverty: The Hidden World of Fast Fashion and Second-Hand Clothes. Photos: Vogue Business, Bella Webb, "Meet the Innovators of Kantamanto Market" (4 Dec 2025): Gloria Asiamah at her stall (photo Julius Tornyi); Jamestown beach (photo Bella Webb). Credited, used for educational presentation. These are exposure pathways, not diagnosed illness per bale. Scale: SECTOR.""")
 
     # ---------------------------------------------------------------- sorting table
     s = blank(prs, PAPER)
     frame(s, "after", Y, ["sector", "brand"], part="hems",
           sources="Directive (EU) 2025/1892, Art. 22a–22d (in force 16 Oct 2025) · Circle Economy / Apparel Recovery Coalition, 29 Sept 2026 · LS&Co. 2025 metrics")
-    headline(s, "Europe's producer fees stop at Europe's border; Accra's costs do not.", w=11.6, h=1.0)
-    genimg(s, "S-sorting", MX, 1.85, 12.13, 2.75)
+    headline(s, "From 2028, EU brands pay fees for textile waste. The fees stay in Europe; the waste doesn't.", w=11.6, h=1.3, size=34)
+    genimg(s, "S-sorting", MX, 2.0, 12.13, 2.3)
     for i, (k, v) in enumerate([("REUSE", "Needs another wearer and local demand."), ("FIBRE", "Needs a suitable textile and a processor."),
                                 ("SAFE DISPOSAL", "Needs someone to pay for the residue.")]):
         x = MX + 0.9 + i * 3.95
-        mono(s, x, 4.78, 3.6, 0.3, k, size=12, color=(RED if i == 2 else INK), bold=True, track=1.0)
-        text(s, x, 5.08, 3.6, 0.6, v, size=16, color=INK2, spacing=1.05)
+        mono(s, x, 4.45, 3.6, 0.3, k, size=12, color=(RED if i == 2 else INK), bold=True, track=1.0)
+        text(s, x, 4.75, 3.6, 0.6, v, size=16, color=INK2, spacing=1.05)
     for i, (k, v, col) in enumerate([("EU · BY 17 APRIL 2028", "Every member state must run a textile producer-responsibility scheme. Fees stay in Europe.", INK),
-                                      ("ACCRA · 29 SEPT 2026", "Four brands launch a voluntary Apparel Recovery Coalition with The Or Foundation. Levi's is not one of them.", INK)]):
+                                      ("ACCRA · 29 SEPT 2026", "Four brands start a voluntary coalition with The Or Foundation. Levi's is not one of them.", INK)]):
         x = MX + i * 6.15
-        mono(s, x, 5.72, 5.9, 0.3, k, size=11, color=INK2, bold=True, track=0.8)
-        text(s, x, 6.0, 5.8, 0.9, v, size=16, color=col, spacing=1.08)
+        mono(s, x, 5.45, 5.9, 0.3, k, size=11, color=INK2, bold=True, track=0.8)
+        text(s, x, 5.75, 5.3 if i else 5.8, 0.9, v, size=15, color=col, spacing=1.06)
     notes(s, """YEWON · 16:45–17:20 · slide · about 75 words
 At the sorting table a garment has three futures: another wearer, usable fibre, or disposal that somebody has to pay for. Europe now makes producers pay for textile collection: every member state must run a scheme by April 2028. But those fees stay in Europe. In September, four brands launched a voluntary coalition in Accra to test paying across the border. Levi's is not one of them. Hanson brings the thread home.
 

@@ -158,3 +158,28 @@ The same test runs on all 54 main slides; anything a classmate can't paraphrase 
 2. **Hook:** live "stand up" + HK search + the inversion line? (Recommended) Do we want the optional 6-second laser film?
 3. **AI disclosure:** no tags on slides, one line on the credits slide and in the methodology report? (Recommended, for academic integrity)
 4. **Type direction:** editorial serif like Vogue Business (Recommended), clean sans like Apple, or Anthropic's mix?
+
+## 10. Gemini review (28 Nov): what we checked and did
+
+Each factual point was checked against our sources before it changed a slide. Slide numbers below are v2's; v3 renumbers.
+
+| Gemini point | Checked against | Result in v3 |
+| --- | --- | --- |
+| Water: "2,565 L … about 28 days" mixes two quantities | WSD 133.8 L/day; LCA 2015 | **Correct.** Cotton alone = 19 days; whole life = 28 days. Slide, notes and ledger fixed |
+| Levi's joined the Accord for Pakistan, not Bangladesh | CCC and Just Style, Oct 2024 | **Correct.** Headline now says "only for Pakistan"; notes mention Nirapon |
+| Insurance slide used unscaled bars | Ahmed et al. 2020 abstract | **Correct.** Replaced with +26 points (p<0.01) vs −Tk 3,700 (not significant) |
+| "Silica" listed as a pathogen | — | **Correct.** Now "TB raised by silica; cholera" |
+| Decisions slide doesn't cover the river line on the receipt | Slides 55–56 | **Correct.** Decision 1 adds wastewater treatment; measure adds effluent readings |
+| Duplicate closing question (receipt back + last slide) | Slides 56–57 | **Fixed.** Receipt back now ends "Balance due: not yet accounted for" |
+| Price anchor unclear on the pay-packet slide | Slides 43–44 | **Fixed.** Kicker "At full list price · HK$1,199"; notes say "before the clearance sale" |
+| CDoH loop not closed | Slide 37 | **Fixed.** One line: the ripped look sets finishing orders upstream; turnover feeds waste downstream |
+| Accra slide: time order, and no livelihoods balance | Slides 50, 62 | **Fixed.** Daily → months → years; one line on livelihoods; real Vogue Business photos of Gloria Asiamah and Jamestown |
+| "Tables 2.x" placeholder | EPD 2024 | **Fixed.** Cites Plates 3.3 and 3.6 only |
+| Logistics slide lacks scale tag and sources | Slide 27 | **Fixed** |
+| Bibliography: R/N codes shown, ~15 sources missing | Slide footers | **Fixed.** Codes removed, alphabetical, missing sources added; AI disclosure on the first credits page |
+| GENERATED labels collide with the minimap; opener cut-outs broken | Slides 3, 7, 8, 11, 26, 28, 40, 43, 45, 51, 52 | **Gone by design:** no on-slide tags (Q3); openers rebuilt on the paper ground with the classic 501 and the thread, no cut-outs |
+| 57 slides is too many for 20 minutes | Rehearsal maths | **Done.** Each opener now merges with its map (−4 bumpers); the receipt and tag close-up left the intro; notes trimmed by ~250 words: **18:43 spoken + ~50 s of live beats ≈ 19:35** |
+| Script handoffs; one clicker; Q&A backup map | — | **Done** in `presentation/rehearsal.md` (bridge lines, live beats, backup slide numbers) |
+| Bob not named in Section I | — | **Fixed.** All seven names on the title slide |
+| Contrast of grey secondary text on projectors | — | **Open:** test slides 8 and 36 on the room projector on Monday morning; darken INK2 if faint |
+| HK minimum wage (2026) vs Bangladesh wage (Dec 2023) asymmetry | Slide 44 notes | **Kept, explained in notes:** Dec 2023 is Bangladesh's last statutory revision; at late-2026 exchange rates the ratio is worse (≈1.5 months) |

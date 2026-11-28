@@ -1,80 +1,88 @@
 # Bob: speaker notes
 
-Target window **0:00–2:30** (150 s). Script: **351 words ≈ 2:36** at 135 wpm.
+Target window **0:00–3:00** (180 s). Script: **378 words ≈ 2:48** at 135 wpm.
 
 Read the spoken part aloud with a stopwatch. Keep the content; change the wording to your own voice. Square brackets are actions, not words to say. The *Evidence* paragraph is for Q&A and is not read out.
 
 ## Slide 1
 
-> BOB · 0:00–0:25 · slide 1 · about 60 words
+> BOB · 0:00–0:12 · the film · about 10 words
 
-[Hold up the demonstration pair: torn knees facing the room.]
+[The film starts by itself. Eight seconds. Say nothing while it plays.]
 
-You can order a hole by number. These nine digits pick out a pair of Levi's 501s torn in the factory. This pair in my hand is only a demonstration pair. For twenty minutes we follow ours from cotton to checkout, into a wardrobe and out again.
-
-[CUT ON: "out again."]
+[As the knees tear:] This is one pair of jeans. Watch what we paid for.
 
 
-*Evidence:* Levi's Hong Kong listing for PC9 005013599, "Teach Me Destructed", men's 501 Original, distressed finish (checked 10 Nov 2026: sold out). The close-up is a GENERATED illustration of the pair, not a photograph of our item.
+*Evidence:* an 8-second film generated with Higgsfield (Seedance 2.5): its first frame is our studio image of a classic 501, its last frame is our image of "Teach Me Destructed". It shows a finish, not a real process or a real time-lapse. Disclosed on the credits slide.
 
 ## Slide 2
 
-> BOB · 0:25–0:40 · slide 2 · about 35 words
+> BOB · 0:12–0:30 · title · about 45 words
 
-If you're wearing jeans, find the label. What does it say?
+We wear clothes to cover ourselves. So why do we pay for holes?
 
-[Hold three full seconds. Let people look.]
+I'm Bob, and this is Group 4. For twenty minutes we follow one pair of Levi's 501s, our pair, from a cotton field to a landfill, and ask who really paid for that hole.
 
-Most of us found a size, a fibre and a country. Keep that answer. We will come back to it at the end.
 
-[This beat returns on slide 40.]
+*Evidence:* the pair is "Teach Me Destructed", PC9 005013599, levi.com.hk. The image is our studio illustration of it (disclosed on the credits slide).
 
 ## Slide 3
 
-> BOB · 0:40–1:05 · slide 3 · about 60 words
+> BOB · 0:30–0:50 · stand up · about 40 words
 
-[Bring out the oversized receipt.]
+Stand up if you're wearing jeans.
 
-Our pair listed at eleven hundred and ninety-nine Hong Kong dollars and sold out at one hundred and ninety-nine. The receipt has room for that price. It has no line for the water, the dust a finisher breathed, or the drain a city has to clear. Those are externalities: costs moved onto people outside the sale. We will turn this receipt over at the end.
+[Wait. About half the room stands.]
 
-[Pass the receipt to the side of the room; it comes back to Hanson.]
+Stay standing if you know which country made them. You can check the label.
+
+[Three seconds. Most people sit.]
+
+Remember who is still standing. We'll come back to you at the end. Please sit down.
 
 
-*Evidence:* the receipt is an illustration, not a transaction. Prices are from the levi.com.hk page for PC9 005013599, read 28 Nov 2026: list HK$1,199, sale HK$199 ("83% OFF"), every size sold out. Screenshot: assets/authentic/levi-hk-005013599-listing.png.
+*Evidence:* participation beat; the result is whatever happens in the room. The woven label is a studio illustration (disclosed on the credits slide).
 
 ## Slide 4
 
-> BOB · 1:05–1:10 · close-up · no new words
+> BOB · 0:50–1:20 · live search · about 70 words
 
-[Silent beat while the record slide is set up; or say: "Every pair carries a code."]
+Here is Levi's Hong Kong this week. Search "destructed". The top result is a 501 with both knees torn open: one hundred and ninety-nine dollars, eighty-two per cent off. Our pair, "Teach Me Destructed", listed at eleven hundred and ninety-nine and sold out at one hundred and ninety-nine. We pay for the holes, then the holes go on sale. So who paid for the rest?
 
 
-*Evidence:* GENERATED close-up of a swing tag printed with our product code.
+*Evidence:* screenshot of levi.com.hk search results for "destructed", 28 Nov 2026: Levi's Men's 501 '54 Jeans, HK$199, was HK$1,099, "82% Off Sale". Our pair: levi.com.hk listing for PC9 005013599, list HK$1,199, sale HK$199 ("83% OFF"), every size sold out (read 28 Nov 2026). Clearance prices show a markdown, not a typical price paid. Scale: THIS PAIR.
 
 ## Slide 5
 
-> BOB · 1:05–1:40 · slide 4 · about 85 words
+> BOB · 1:20–1:45 · the classic 501 · about 60 words
 
-So we looked for the record. For jeans sold in France, Levi's publishes the country of every stage. A sister 501: fabric, weaving, dyeing, sewing and laundry, all in Türkiye. Our code has no record, and no listing names a factory. The difference is a law: France has required this since 2023. Hong Kong shoppers get "Made in" and a blank. Our own limit: the pair sold out on the tenth of November. We never held it.
+This is what a Levi's 501 is: copper rivets, a button fly, a leather patch with two horses, the Red Tab and the curved stitching on the pocket. In 1873 Levi's patented a rivet so that work trousers would not tear. Today we pay extra for the tear. None of these five parts is a hole.
+
+
+*Evidence:* back view is Levi's own product photograph of the Levi's Vintage Clothing 1954 501 (style 501540110), levi.com.hk, credited. The front waist is our studio image of a classic 501 (disclosed on the credits slide). Rivet: US Patent 139,121, J. W. Davis and Levi Strauss & Co., 20 May 1873. Scale: THIS BRAND.
+
+## Slide 6
+
+> BOB · 1:45–2:15 · the record · about 75 words
+
+So where was ours made? For jeans sold in France, Levi's publishes the country of every stage. A sister 501: all in Türkiye. Our code has no record, and no Hong Kong listing names a country. The difference is a law: France has required this since 2023. Our own limit: the pair sold out on the tenth of November, so we never held it.
 
 [Point to the red "no record" column, then to the screenshot.]
 
 
-*Evidence:* productinfo.levi.com/products/00501-0162 lists 7 stages, all "Turkiye", for each purchase order (we counted about 246 PO records on 28 Nov 2026). productinfo.levi.com/products/00501-3599 returns "No product information found". The France record names countries, not factories. Legal basis: France's anti-waste and circular economy law (AGEC, 2020), art. 13-I, decree no. 2022-748: country of weaving, dyeing/printing and making-up, for textiles placed on the French market from 1 Jan 2023. The EU's textile Digital Product Passport is still being drafted (target 2027).
-
-## Slide 6
-
-> BOB · 1:40–2:05 · slide 5 · about 60 words
-
-So the pair is our map. [Touch each part of the demonstration pair as you name it.] The tag is the record. The left side, cotton, the worn knee and a worker's hand, is before consumption. The right side, the rivet, the look, the care label and the wallet, is usage. The hems are after. The red thread joins them in the order we speak.
-
-[The thread starts at the tag. Every map that returns shows it a little longer.]
+*Evidence:* productinfo.levi.com/products/00501-0162 lists 7 stages, all "Turkiye", for each purchase order (about 246 PO records on 28 Nov 2026). productinfo.levi.com/products/00501-3599 returns "No product information found". The France record names countries, not factories. Legal basis: France's AGEC law (2020), art. 13-I, decree no. 2022-748: country of weaving, dyeing/printing and making-up, for textiles placed on the French market from 1 Jan 2023. The group's 10 Nov record of the US listing said "Made in China". The EU's textile Digital Product Passport is still being drafted (target 2027).
 
 ## Slide 7
 
-> BOB · 2:05–2:30 · slide 6 · about 70 words
+> BOB · 2:15–2:30 · the map · about 45 words
 
-Our argument: the jeans travel easily, as a price, a look and an idea; the wear is paid for in lungs, wages and drains, where the record stops. Our test at every stage: does the person who bears the health cost have a record of, or a say in, the decision? Each slide says whether it is about this pair, this brand or the sector. Netanya starts where the cloth was a crop.
+So the pair is our map. [Touch each part of the demonstration pair.] The left leg is before we buy it: cotton, the worn knee, a worker's hand. The right side is while we own it. The hems are after. The red thread joins them in the order we speak.
 
-[Silent handoff: Netanya steps forward as the opener appears.]
+## Slide 8
+
+> BOB · 2:30–2:50 · argument · about 55 words
+
+Our argument: the jeans cross borders easily, as a price, a look and an idea; the harm is paid in lungs, wages and drains, where the record stops. Our test at every stage: does the person who pays the health cost have a record, or a say? Netanya starts where the cloth was a crop.
+
+[Netanya steps forward as the next slide appears.]
 

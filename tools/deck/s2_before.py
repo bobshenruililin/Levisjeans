@@ -12,16 +12,13 @@ QUESTIONS = ["What is the pair made from, and where do its parts come from?",
 
 def build(prs):
     # ---------------------------------------------------------------- opener
-    opener(prs, "before", "02", "Before consumption", QUESTIONS, "NETANYA  ·  MEGAN", note="""NETANYA · 2:30–2:38 · opener · about 15 words
-Before consumption: what the pair is made from, where, how, and who pays for it.
+    opener(prs, "before", "02", "Before consumption", QUESTIONS, "Netanya  ·  Megan",
+           question="How much water does one pair of jeans use: 100, 1,000 or 3,700 litres?",
+           mapargs=dict(name="m-before-cotton", lit="cotton", dim_soft="before", upto=1, current="cotton"),
+           note="""NETANYA · 2:50–3:05 · opener · about 35 words
+Before consumption: what the pair is made from, where, and who pays for it. The red thread leaves the tag for the cotton. Hands up: how much water does one pair use? A hundred litres? A thousand? Three thousand seven hundred?
 
-[No pause. Cut to the map.]""")
-
-    # ---------------------------------------------------------------- cotton
-    map_slide(prs, "m-before-cotton", lit="cotton", dim_soft="before", upto=1, current="cotton", labels="part",
-              section="before", speaker=N, question="Where do environmental costs start?", note="""NETANYA · 2:38–2:48 · map · about 20 words
-[Touch the waistband of the demonstration pair.]
-The red thread leaves the tag and goes to the cotton. Where do the environmental costs of a pair of jeans start?""")
+[Three seconds for hands. The answer is on the next-but-one slide.]""")
 
     s = closeup(prs, "cotton", "A pair of jeans begins as a crop.", "02 · COTTON · NETANYA", note="""NETANYA · 2:48–3:05 · close-up · about 40 words
 A pair of jeans begins as a crop. At each stage we ask five questions: what moves, by which route, who controls it, what conditions shape it, and who bears the harm. For cotton, what moves is water.
@@ -38,9 +35,9 @@ Evidence: illustration (GENERATED). The five questions are the course's flow fra
           sources="Levi Strauss & Co. (2015) The Life Cycle of a Jean, modelled 501 · HK Water Supplies Dept, Annual Report 2024/25")
     headline(s, "Most of a pair's water is used in the cotton field, before anyone sees the jeans.")
     bignum(s, MX, 2.1, 6.5, "2,565", " litres", size=110)
-    text(s, MX, 3.75, 6.3, 1.0, "of 3,781 litres over one modelled pair's life (68%): about 28 days of a Hong Kong resident's household water.", size=20,
-         color=INK, spacing=1.1)
-    bx, by, bw, bh = MX, 4.7, 6.3, 0.5
+    text(s, MX, 3.72, 6.3, 0.75, "of the 3,781 litres one modelled pair uses in its life. The cotton alone is 19 days of a Hong Kong resident's household water.", size=18,
+         color=INK, spacing=1.08)
+    bx, by, bw, bh = MX, 4.72, 6.3, 0.5
     for f, c in [(0.68, DENIM), (0.23, FADED), (0.09, (190, 196, 206))]:
         rect(s, bx, by, bw * f, bh, fill=c)
         bx += bw * f
@@ -50,10 +47,10 @@ Evidence: illustration (GENERATED). The five questions are the course's flow fra
                                   ("a rain-fed litre is not a litre taken from a shrinking river.", {})]],
          size=20, color=INK2, spacing=1.1)
     genimg(s, "S-water", 7.35, 1.95, 5.38, 4.4)
-    notes(s, """NETANYA · 3:05–3:35 · slide · about 65 words
-In Levi's own life-cycle study, one modelled 501 used about three thousand seven hundred litres of water. Two thirds of it was used growing the cotton: about four weeks of a Hong Kong resident's household water. But litres mislead. A litre of rain in a wet field is not a litre taken from a river a town drinks from. What matters is local scarcity.
+    notes(s, """NETANYA · 3:20–3:50 · slide · about 65 words
+The answer: about three thousand seven hundred and eighty litres, in Levi's own life-cycle study of one modelled 501. Two thirds of it is used growing the cotton: nineteen days of a Hong Kong resident's household water. But litres mislead. A litre of rain in a wet field is not a litre taken from a river a town drinks from. What matters is local scarcity.
 
-Evidence: LCA 2015 (Levi Strauss & Co. with Industrial Ecology Consultants; ISO 14040/44): fibre 2,565 of 3,781 L (68%); consumer care 23%; other stages about 9%. Modelled medium-stonewash 501 with historical sourcing assumptions, not our code. HK household fresh water ≈ 133 L per person per day (WSD 2024/25): 3,781 / 133 ≈ 28 days. Company-reported (FY2021): 95% of Levi's cotton was Better Cotton, organic or recycled; that is a sourcing programme, not a measured outcome for water. Scale: THIS BRAND.""")
+Evidence: LCA 2015 (Levi Strauss & Co. with Industrial Ecology Consultants; ISO 14040/44): fibre 2,565 of 3,781 L (68%); consumer care 23%; other stages about 9%. Modelled medium-stonewash 501 with historical sourcing assumptions, not our code. HK household fresh water ≈ 133.8 L per person per day (WSD 2024/25): cotton 2,565 / 133.8 ≈ 19 days; whole life 3,781 / 133.8 ≈ 28 days. Company-reported (FY2021): 95% of Levi's cotton was Better Cotton, organic or recycled; that is a sourcing programme, not a measured outcome for water. Scale: THIS BRAND.""")
 
     # ---------------------------------------------------------------- Aral
     s = blank(prs, PAPER)
@@ -78,7 +75,7 @@ Evidence: Crighton, Barwin, Small & Upshur (2011), systematic review: 26 peer-re
     s = blank(prs, PAPER)
     frame(s, "before", N, "brand", part="cotton",
           sources="Levi Strauss & Co. (2015) The Life Cycle of a Jean: indicators reported · ISO 14040/14044")
-    headline(s, "Levi's own life-cycle study has no row for lungs.", w=9.5, h=1.0)
+    headline(s, "Levi's measured the water and carbon in a pair of jeans, but not the workers' health.", w=11.6, h=1.3, size=34)
     rows = [("Climate change", "33.4 kg CO₂e", INK), ("Water consumption", "3,781 litres", INK),
             ("Eutrophication", "reported", INK), ("Land use", "reported", INK), ("Human health", "no indicator", RED)]
     for i, (k, v, c) in enumerate(rows):
@@ -119,12 +116,12 @@ Evidence: "Made in China" is the group's record of the US listing for 005013599 
 
     # ---------------------------------------------------------------- knee
     map_slide(prs, "m-before-knee", lit="knee", dim_soft="before", upto=2, current="knee", labels="part",
-              section="before", speaker=N, question="How does a shopper's taste become a worker's exposure?", note="""NETANYA · 4:40–4:46 · map · about 15 words
+              section="before", speaker=N, question="Our pair is the special version: the same 501, ripped at the factory.", note="""NETANYA · 4:40–4:48 · map · about 20 words
 [Touch the torn knee of the demonstration pair.]
-The thread drops to the knee. How does a shopper's taste become a worker's exposure?""")
-    closeup(prs, "knee", "The worn look is made in a factory.", "02 · THE WORN KNEE · NETANYA",
-            sub="Someone scraped, sprayed or burned this tear before anyone wore the jeans.", note="""NETANYA · 4:46–4:58 · close-up · about 30 words
-The worn look is made in a factory. Before anyone wore these jeans, someone scraped, sprayed or burned this tear into them. The cheapest way was sandblasting.
+The thread drops to the knee. Our pair is the special version: the same 501, ripped at the factory.""")
+    closeup(prs, "knee", "Every rip on a new pair was made by a worker, not by wear.", "02 · THE WORN KNEE · NETANYA",
+            sub="Scraped, sprayed or burned in before anyone wore it.", note="""NETANYA · 4:48–5:00 · close-up · about 30 words
+Every rip on a new pair was made by a worker, not by wear. Before anyone wore these jeans, someone scraped, sprayed or burned this tear into them. The cheapest way was sandblasting.
 
 Evidence: GENERATED close-up. The finishing method for our code is not disclosed.""")
 
@@ -151,7 +148,7 @@ Evidence: Akgun et al. (2015), 4-year follow-up: 74 of an original 145 former sa
     s = blank(prs, PAPER)
     frame(s, "before", N, ["brand", "sector"], part="knee",
           sources="Clean Clothes Campaign (2012) Deadly Denim; (2019) Bleached Denim · LS&Co. (2010) ban; (2018) Project F.L.X. · OSHA laser hazards")
-    headline(s, "Each fix moved the hazard: to another country, another chemical, another machine.", w=10.5, h=1.5)
+    headline(s, "Banning sandblasting didn't remove the danger. It moved it to other countries and chemicals.", w=11.6, h=1.5, size=34)
     cols = [("S-sand", "2009 · TÜRKIYE BANS IT", "Sandblasting moves to less regulated workshops abroad."),
             ("S-spray", "2010 · LEVI'S BANS IT", "Hand-sanding and permanganate spray take its place."),
             ("S-laser", "2018 · LEVI'S LASERS", "≈ 90 seconds a pair. New risks: fumes, beams, maintenance.")]
@@ -174,8 +171,8 @@ Evidence: Türkiye ban 2009; Clean Clothes Campaign (2012) documented sandblasti
     s = blank(prs, PAPER)
     frame(s, "before", N, "sector", part="knee",
           sources="Greenpeace East Asia (2010) Dirty Laundry / Xintang & Gurao sampling · Shen et al. (2019) on pollution relocation in Guangdong")
-    headline(s, "Up the river from Hong Kong, metals turned up in 17 of 21 water and sediment samples.", w=11.0, h=1.5,
-             size=36)
+    headline(s, "Near Hong Kong, in China's \u201cjeans capital\u201d, heavy metals were found in 17 of 21 river samples.", w=11.6, h=1.5,
+             size=34)
     ev(s, "greenpeace-2010-photo", MX, 2.35, 3.3, 1.6, desc="Greenpeace photo", fit="cover")
     ev(s, "greenpeace-2010-title", MX, 4.15, 3.3, 0.3, fit="contain")
     ev(s, "greenpeace-2010-keyline", MX, 4.6, 3.3, 0.35, fit="contain",
@@ -206,19 +203,19 @@ Evidence: GENERATED illustration; no face, no real person. Not a photograph of a
     s = blank(prs, PAPER)
     frame(s, "before", M, ["sector", "brand"], part="hand",
           sources="ILO, Rana Plaza Arrangement (1,134 deaths) · Clean Clothes Campaign, 16 Oct 2024 · just-style, Oct 2024")
-    headline(s, "Rana Plaza produced a binding safety accord; Levi's joined its successor eleven years later.",
-             w=11.6, h=1.5, size=36)
+    headline(s, "After Rana Plaza, brands signed a binding safety accord. Levi's joined in 2024, and only for Pakistan.",
+             w=11.6, h=1.5, size=34)
     bignum(s, MX, 2.15, 5.0, "1,134", "", size=120, color=RED)
     text(s, MX, 3.95, 5.2, 1.0, "people killed at Rana Plaza, Bangladesh, 24 April 2013.", size=BODYPT, color=INK,
          spacing=1.1)
     ev(s, "rana-plaza-news", 6.35, 2.2, 6.38, 3.75, caption="BBC NEWS · 10 MAY 2013 · HEADER, UNALTERED", desc="Rana Plaza news page (real)", fit="cover")
     mono(s, MX, 5.0, 5.4, 0.3, "OCTOBER 2024", size=12, color=INK, bold=True, track=1.0)
-    text(s, MX, 5.32, 5.6, 1.3, "Levi's signs the International Accord and its Pakistan programme, after almost 70,000 petition signatures.",
+    text(s, MX, 5.32, 5.6, 1.3, "Levi's signs the International Accord and its Pakistan programme (not Bangladesh's), after almost 70,000 petition signatures.",
          size=19, color=INK, spacing=1.1)
     notes(s, """MEGAN · 6:26–6:55 · slide · about 60 words
-In 2013 the Rana Plaza building in Bangladesh collapsed on garment workers. One thousand one hundred and thirty-four people died. Brands then signed a binding accord: independent inspections, and unions able to demand repairs. Levi's stayed outside it for eleven years. It signed the International Accord, for Pakistan, in October 2024, after almost seventy thousand people signed a petition.
+In 2013 the Rana Plaza building in Bangladesh collapsed on garment workers. One thousand one hundred and thirty-four people died. Brands then signed a binding accord: independent inspections, and unions able to demand repairs. Levi's stayed outside it for eleven years. It signed the International Accord in October 2024, after almost seventy thousand people signed a petition, but only its Pakistan programme. Not Bangladesh.
 
-Evidence: ILO compensation arrangement uses 1,134 deaths. Clean Clothes Campaign (Oct 2024): Levi's signed the International Accord and the Pakistan Accord after years of campaigning; petition almost 70,000 signatures. Reports describe a fatal explosion at Combined Fabrics, a Levi's supplier in Pakistan, days before the announcement (one worker killed, four injured: just-style/CCC). The draft's "four deaths" is NOT supported; do not say it. Levi's has not joined the Bangladesh programme. Scale: SECTOR (collapse), BRAND (signing).""")
+Evidence: ILO compensation arrangement uses 1,134 deaths. Clean Clothes Campaign (Oct 2024): Levi's signed the International Accord and the Pakistan Accord after years of campaigning; petition almost 70,000 signatures. Reports describe a fatal explosion at Combined Fabrics, a Levi's supplier in Pakistan, days before the announcement (one worker killed, four injured: just-style/CCC). The draft's "four deaths" is NOT supported; do not say it. CCC and partners continued to urge Levi's to sign the Bangladesh programme (reports to late 2024); Levi's points to the non-binding Nirapon initiative instead. Scale: SECTOR (collapse), BRAND (signing).""")
 
     # ---------------------------------------------------------------- Fahim
     s = blank(prs, PAPER)
@@ -246,30 +243,27 @@ Evidence: ILO (2026) feature; photo © EIS Pilot Special Unit, used with credit 
     s = blank(prs, PAPER)
     frame(s, "before", M, "sector", part="hand",
           sources="Ahmed et al. (2020) BMJ Open 10:e030298 · case–control, seven garment factories, Bangladesh · WHO SDG 3.8.2")
-    headline(s, "Insurance got workers to trained doctors. It did not cut what they paid.", w=10.5, h=1.0)
-    for i, (lab, verdict, col, w) in enumerate([("VISITS TO TRAINED PROVIDERS", "increased", INK, 5.2),
-                                                 ("OUT-OF-POCKET SPENDING", "no significant reduction", RED, 5.2)]):
-        y = 2.3 + i * 1.55
-        mono(s, MX, y, 6, 0.3, lab, size=12, color=INK2, bold=True, track=0.8)
-        rect(s, MX, y + 0.4, (5.8 if i == 0 else 4.2), 0.55, fill=(DENIM if i == 0 else FADED))
-        if i == 0:
-            arrow(s, MX + 5.9, y + 0.67, MX + 6.6, y + 0.67, color=INK, lw=1.5)
-        else:
-            text(s, MX + 4.35, y + 0.42, 1.2, 0.5, "≈", size=30, font=HEAD, color=RED)
-        text(s, MX + 6.9, y + 0.42, 5, 0.5, verdict, size=BODYPT, color=col)
+    headline(s, "Insurance got workers to trained doctors. It did not significantly cut what they paid.", w=11.6, h=1.3, size=34)
+    for i, (num, lab, verdict, col) in enumerate([("+26", "percentage points: use of medically trained providers, insured vs uninsured", "p < 0.01", INK),
+                                                   ("\u2212Tk 3,700", "out-of-pocket spending at trained providers", "not statistically significant", RED)]):
+        x = MX + i * 6.2
+        kicker(s, x, 2.3, 5.6, "Trained-provider use" if i == 0 else "Out-of-pocket spending", color=INK2)
+        text(s, x, 2.62, 5.8, 1.2, num, size=72, font=HEAD, color=col)
+        text(s, x, 3.82, 5.4, 0.8, lab, size=18, color=INK2, spacing=1.1)
+        kicker(s, x, 4.55, 5.6, verdict, color=col, size=11)
     text(s, MX, 5.4, 12, 0.8, [[("Access is not financial protection. ", {"color": RED}),
                                 ("A household still decides whether it can pay for the medicine.", {})]],
          size=BODYPT, color=INK)
     notes(s, """MEGAN · 7:25–7:50 · slide · about 50 words
 But one scheme is not protection. A study in seven Bangladeshi garment factories found that insured workers went to trained doctors more often. What they paid out of pocket did not fall significantly. Seeing a doctor is access. Being able to pay for the medicine afterwards is financial protection.
 
-Evidence: Ahmed et al. (2020), case–control comparison of insured vs uninsured workers across seven factories. Trained-provider use rose; out-of-pocket difference not statistically significant. Non-randomised, so "no significant reduction" is not proof of no effect. WHO SDG 3.8.2 defines financial hardship from health spending. Scale: SECTOR (the axes are illustrative, not plotted values).""")
+Evidence: Ahmed et al. (2020) BMJ Open 10:e030298, case–control with pre/post surveys, 1,924 workers in seven factories (Gazipur), one-year employer-sponsored pilot. Difference-in-differences: utilisation of medically trained providers +26.1 points (p<0.01; smaller, about 18 points, once covariates are adjusted); out-of-pocket spending −Tk 3,700 at trained providers and −Tk 1,100 at any provider, neither statistically significant. Non-randomised, so "not significant" is not proof of no effect. WHO SDG 3.8.2 defines financial hardship from health spending. Scale: SECTOR.""")
 
     # ---------------------------------------------------------------- why not boycott
     s = blank(prs, PAPER)
     frame(s, "before", M, "sector", part="hand",
           sources="WTO, Agreement on Textiles and Clothing / MFA (1974) · World Bank, Desh–Daewoo (1979) · Heath & Mobarak (2015) J Dev Econ 115:1–15")
-    headline(s, "Why not boycott? The same order that risks a lung kept girls in school.", w=10.6, h=1.0)
+    headline(s, "Why not boycott? Because the same factory jobs kept girls in school.", w=11.6, h=1.0)
     flow(s, [("1974 · QUOTAS", "Import quotas cap exports from Hong Kong and Korea."),
              ("1979 · DESH–DAEWOO", "130 Bangladeshi trainees learn the trade in Busan."),
              ("1980s ON · VILLAGES", "Near factories, girls stay in school and marry later.")],
@@ -278,7 +272,7 @@ Evidence: Ahmed et al. (2020), case–control comparison of insured vs uninsured
                                  ("income and schooling up, occupational risk up. The answer is safer work, not less work.", {})]],
          size=BODYPT, color=INK, spacing=1.1)
     notes(s, """MEGAN · 7:50–8:25 · slide · about 70 words
-So why not just boycott? Trade quotas from 1974 capped exports from Hong Kong and Korea. In 1979, the Korean firm Daewoo trained a hundred and thirty Bangladeshis in Busan, and they went on to build an industry. Heath and Mobarak found that near garment factories, girls stayed in school and married later. The job is a double-edged determinant of health. A boycott takes away the school fees as well as the dust.
+So why not just boycott? Quotas from 1974 capped exports from Hong Kong and Korea. In 1979, Daewoo trained a hundred and thirty Bangladeshis in Busan, and they built an industry. Heath and Mobarak found that near garment factories, girls stayed in school and married later. A boycott takes away the school fees as well as the dust. The answer is safer work, not less work.
 
 Evidence: Multi-Fibre Arrangement (1974) bilateral quotas; Spinanger (1998): Hong Kong supplied nearly 80% of developing-country clothing exports in the early 1960s. Desh–Daewoo partnership: ~130 trainees in Busan (Pusan), 1979 (World Bank). Heath & Mobarak (2015): village-level variation in access to garment jobs → younger girls' schooling up, older girls' paid work up, marriage and first births delayed. They estimate life events, not mortality. Scale: SECTOR.""")
 
@@ -286,20 +280,20 @@ Evidence: Multi-Fibre Arrangement (1974) bilateral quotas; Spinanger (1998): Hon
     s = blank(prs, PAPER)
     frame(s, "before", M, "brand", part="hand",
           sources="IFC (2021) IFC and Levi Strauss & Co. deepen partnership · International Accord (2026) · OECD (2018) due diligence guidance, garment sector")
-    headline(s, "Who pays for the extraction fan?", w=10, h=1.0)
+    headline(s, "Making a factory safe costs money. Today the supplier borrows it.", w=11.6, h=1.0, size=34)
     for i, (k, v, col) in enumerate([("BUYER TERMS", "Price and deadline.", INK), ("FACTORY CONTROLS", "Ventilation, safe hours.", INK),
                                       ("WORKER EXPOSURE", "What a worker breathes.", RED)]):
-        y = 1.95 + i * 0.62
+        y = 2.25 + i * 0.62
         mono(s, MX, y + 0.06, 2.6, 0.3, k, size=12, color=(RED if col == RED else INK2), bold=True, track=0.8)
         text(s, MX + 2.7, y, 4.0, 0.5, v, size=21, color=col)
         if i < 2:
             arrow(s, MX + 0.2, y + 0.36, MX + 0.2, y + 0.6, color=INK2)
     for i, (k, v) in enumerate([("SUPPLIER FINANCE · IFC–LEVI'S 2021", "Cheaper loans for suppliers that improve. The supplier still carries the debt."),
                                 ("BINDING WORKER VOICE · THE ACCORD", "Complaints, independent inspection, verified repairs. Workers can trigger it.")]):
-        y = 4.0 + i * 1.25
+        y = 4.3 + i * 1.15
         mono(s, MX, y, 6.6, 0.3, k, size=12, color=INK2, bold=True, track=0.8)
         text(s, MX, y + 0.33, 6.6, 0.9, v, size=20, color=INK, spacing=1.08)
-    genimg(s, "S-fan", 7.75, 1.95, 4.98, 4.45)
+    genimg(s, "S-fan", 7.75, 2.2, 4.98, 4.25)
     notes(s, """MEGAN · 8:25–8:55 · slide · about 60 words
 Prevention costs money. A buyer's price and deadline set what a factory can spend on ventilation, and that sets what a worker breathes. Levi's answer includes cheaper loans with the World Bank's private-sector arm; the supplier still carries the debt. The Accord gives workers a binding voice: complaints, inspections and repairs that are checked. Which one passes our test? The one that gives the worker a say.
 
@@ -320,9 +314,14 @@ Evidence: IFC (2021) performance-linked supplier finance with LS&Co. (lower inte
             y = 1.15 + i * 1.42
             mono(s, x2, y, 3.6, 0.3, k, size=12, color=INK2, bold=True, track=0.8)
             text(s, x2, y + 0.32, 3.6, 1.1, v, size=18, color=INK, spacing=1.08)
-    map_slide(prs, "m-harbour", lit="intro", upto=4, current="tag", labels=None, extra=harbour_extra, note="""MEGAN · 8:55–9:40 · map · about 85 words
+    def harbour_all(s):
+        harbour_extra(s)
+        scale_tag(s, "sector")
+        mono(s, MX, 6.9, 12, 0.3, "Crystal International (HKEX) · HK EPD Fuel at Berth Regulation (2015) · IMO 0.50% sulphur cap (2020) · LCA 2015",
+             size=10, color=INK2, track=0.2)
+    map_slide(prs, "m-harbour", lit="intro", upto=4, current="tag", labels=None, extra=harbour_all, note="""MEGAN · 8:55–9:40 · map · about 85 words
 [Touch the swing tag again.]
-The thread comes back to the tag, because shipping is organised from here. Hong Kong firms such as Crystal International, founded here in 1970, coordinate production across Asia. Jeans travel in ocean containers to regional hubs and then to a doorstep. Ship fuel releases sulphur dioxide, nitrogen oxides and fine particles that harm lungs and hearts in port cities. Hong Kong made ships switch fuel at berth in 2015, and the world capped sulphur in 2020. A city can clean its harbour; the sea lane needs a global rule. We could not trace our pair's own shipment. Ian takes it from the shop window.
+The thread comes back to the tag, because shipping is organised from here: Hong Kong firms such as Crystal International coordinate production across Asia. Ship fuel releases sulphur and fine particles that harm lungs in port cities. Hong Kong made ships switch fuel at berth in 2015; the world capped sulphur in 2020. A city can clean its harbour; the sea lane needs a global rule. Ian takes it from the shop window.
 
 [Handoff: Ian steps forward as the usage opener appears.]
 

@@ -1,6 +1,6 @@
 # Megan: speaker notes
 
-Target window **6:10–9:40** (210 s). Script: **447 words ≈ 3:18** at 135 wpm.
+Target window **6:50–10:00** (190 s). Script: **414 words ≈ 3:04** at 135 wpm.
 
 Read the spoken part aloud with a stopwatch. Keep the content; change the wording to your own voice. Square brackets are actions, not words to say. The *Evidence* paragraph is for Q&A and is not read out.
 
@@ -24,10 +24,10 @@ Every pocket on this pair was guided under a needle by someone's hand.
 
 > MEGAN · 6:26–6:55 · slide · about 60 words
 
-In 2013 the Rana Plaza building in Bangladesh collapsed on garment workers. One thousand one hundred and thirty-four people died. Brands then signed a binding accord: independent inspections, and unions able to demand repairs. Levi's stayed outside it for eleven years. It signed the International Accord, for Pakistan, in October 2024, after almost seventy thousand people signed a petition.
+In 2013 the Rana Plaza building in Bangladesh collapsed on garment workers. One thousand one hundred and thirty-four people died. Brands then signed a binding accord: independent inspections, and unions able to demand repairs. Levi's stayed outside it for eleven years. It signed the International Accord in October 2024, after almost seventy thousand people signed a petition, but only its Pakistan programme. Not Bangladesh.
 
 
-*Evidence:* ILO compensation arrangement uses 1,134 deaths. Clean Clothes Campaign (Oct 2024): Levi's signed the International Accord and the Pakistan Accord after years of campaigning; petition almost 70,000 signatures. Reports describe a fatal explosion at Combined Fabrics, a Levi's supplier in Pakistan, days before the announcement (one worker killed, four injured: just-style/CCC). The draft's "four deaths" is NOT supported; do not say it. Levi's has not joined the Bangladesh programme. Scale: SECTOR (collapse), BRAND (signing).
+*Evidence:* ILO compensation arrangement uses 1,134 deaths. Clean Clothes Campaign (Oct 2024): Levi's signed the International Accord and the Pakistan Accord after years of campaigning; petition almost 70,000 signatures. Reports describe a fatal explosion at Combined Fabrics, a Levi's supplier in Pakistan, days before the announcement (one worker killed, four injured: just-style/CCC). The draft's "four deaths" is NOT supported; do not say it. CCC and partners continued to urge Levi's to sign the Bangladesh programme (reports to late 2024); Levi's points to the non-binding Nirapon initiative instead. Scale: SECTOR (collapse), BRAND (signing).
 
 ## Slide 23
 
@@ -45,13 +45,13 @@ This is Fahim. In February 2024 he lost his leg above the knee in a road acciden
 But one scheme is not protection. A study in seven Bangladeshi garment factories found that insured workers went to trained doctors more often. What they paid out of pocket did not fall significantly. Seeing a doctor is access. Being able to pay for the medicine afterwards is financial protection.
 
 
-*Evidence:* Ahmed et al. (2020), case–control comparison of insured vs uninsured workers across seven factories. Trained-provider use rose; out-of-pocket difference not statistically significant. Non-randomised, so "no significant reduction" is not proof of no effect. WHO SDG 3.8.2 defines financial hardship from health spending. Scale: SECTOR (the axes are illustrative, not plotted values).
+*Evidence:* Ahmed et al. (2020) BMJ Open 10:e030298, case–control with pre/post surveys, 1,924 workers in seven factories (Gazipur), one-year employer-sponsored pilot. Difference-in-differences: utilisation of medically trained providers +26.1 points (p<0.01; smaller, about 18 points, once covariates are adjusted); out-of-pocket spending −Tk 3,700 at trained providers and −Tk 1,100 at any provider, neither statistically significant. Non-randomised, so "not significant" is not proof of no effect. WHO SDG 3.8.2 defines financial hardship from health spending. Scale: SECTOR.
 
 ## Slide 25
 
 > MEGAN · 7:50–8:25 · slide · about 70 words
 
-So why not just boycott? Trade quotas from 1974 capped exports from Hong Kong and Korea. In 1979, the Korean firm Daewoo trained a hundred and thirty Bangladeshis in Busan, and they went on to build an industry. Heath and Mobarak found that near garment factories, girls stayed in school and married later. The job is a double-edged determinant of health. A boycott takes away the school fees as well as the dust.
+So why not just boycott? Quotas from 1974 capped exports from Hong Kong and Korea. In 1979, Daewoo trained a hundred and thirty Bangladeshis in Busan, and they built an industry. Heath and Mobarak found that near garment factories, girls stayed in school and married later. A boycott takes away the school fees as well as the dust. The answer is safer work, not less work.
 
 
 *Evidence:* Multi-Fibre Arrangement (1974) bilateral quotas; Spinanger (1998): Hong Kong supplied nearly 80% of developing-country clothing exports in the early 1960s. Desh–Daewoo partnership: ~130 trainees in Busan (Pusan), 1979 (World Bank). Heath & Mobarak (2015): village-level variation in access to garment jobs → younger girls' schooling up, older girls' paid work up, marriage and first births delayed. They estimate life events, not mortality. Scale: SECTOR.
@@ -70,7 +70,7 @@ Prevention costs money. A buyer's price and deadline set what a factory can spen
 > MEGAN · 8:55–9:40 · map · about 85 words
 
 [Touch the swing tag again.]
-The thread comes back to the tag, because shipping is organised from here. Hong Kong firms such as Crystal International, founded here in 1970, coordinate production across Asia. Jeans travel in ocean containers to regional hubs and then to a doorstep. Ship fuel releases sulphur dioxide, nitrogen oxides and fine particles that harm lungs and hearts in port cities. Hong Kong made ships switch fuel at berth in 2015, and the world capped sulphur in 2020. A city can clean its harbour; the sea lane needs a global rule. We could not trace our pair's own shipment. Ian takes it from the shop window.
+The thread comes back to the tag, because shipping is organised from here: Hong Kong firms such as Crystal International coordinate production across Asia. Ship fuel releases sulphur and fine particles that harm lungs in port cities. Hong Kong made ships switch fuel at berth in 2015; the world capped sulphur in 2020. A city can clean its harbour; the sea lane needs a global rule. Ian takes it from the shop window.
 
 [Handoff: Ian steps forward as the usage opener appears.]
 

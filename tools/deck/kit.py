@@ -111,9 +111,22 @@ def headline(slide, s, x=MX, y=0.78, w=11.6, h=1.3, size=H1, color=INK):
     return text(slide, x, y, w, h, s, size=size, font=HEAD, color=color, spacing=0.98)
 
 
-def mono(slide, x, y, w, h, s, size=META, color=INK2, align="l", bold=False, track=0.5, anchor="t"):
+def mono(slide, x, y, w, h, s, size=META, color=INK2, align="l", bold=False, track=0.5, anchor="t", font=BODY):
+    """Labels, credits and kickers. v3: set in the text face (Inter); the mono face is kept only
+    for product codes, via code()."""
+    return text(slide, x, y, w, h, s, size=size, font=font, color=color, align=align,
+                bold=bold, track=track, anchor=anchor)
+
+
+def code(slide, x, y, w, h, s, size=META, color=INK2, align="l", bold=False, track=0.3, anchor="t"):
     return text(slide, x, y, w, h, s, size=size, font=MONO, color=color, align=align,
                 bold=bold, track=track, anchor=anchor)
+
+
+def kicker(slide, x, y, w, s, color=INK2, size=12, align="l"):
+    """Small-caps section kicker (Vogue Business style): Inter bold, tracked caps."""
+    return text(slide, x, y, w, 0.32, s, size=size, font=BODY, color=color, bold=True, track=2.0, caps=True,
+                align=align)
 
 
 # ---------------------------------------------------------------- shapes
@@ -205,7 +218,7 @@ def cover(slide, path, x=0, y=0, w=SW, h=SH):
 def tag(slide, x, y, s, size=META, fill=WHITE, color=INK, border=HAIR, w=None, h=None,
         hole=True, align="l", bold=True):
     """A white tag: hairline border, punched hole, mono caps. Returns (x, y, w, h)."""
-    cw = size / 72 * 0.62                      # mono advance in inches (approx.)
+    cw = size / 72 * 0.74                      # Inter bold caps + tracking, advance in inches (approx.)
     tw = w or (len(s) * cw * 1.05 + (0.42 if hole else 0.24))
     th = h or (size / 72 * 1.95)
     rect(slide, x, y, tw, th, fill=fill, line=border, lw=0.6)
@@ -220,11 +233,10 @@ def tag(slide, x, y, s, size=META, fill=WHITE, color=INK, border=HAIR, w=None, h
 SCALE_TAGS = {"pair": "THIS PAIR", "brand": "THIS BRAND", "sector": "THIS SECTOR"}
 
 
-def scale_tag(slide, scale, generated=False, x_right=SW - MX, y=0.36):
-    """One tag only: the scale of the slide's main claim."""
+def scale_tag(slide, scale, generated=False, x_right=SW - MX, y=0.4):
+    """v3: one quiet small-caps line, top right: the scale of the slide's main claim."""
     lab = SCALE_TAGS[scale if isinstance(scale, str) else scale[0]]
-    w = len(lab) * (META / 72 * 0.62) * 1.05 + 0.42
-    tag(slide, x_right - w, y, lab, color=INK)
+    kicker(slide, x_right - 3.2, y, 3.2, lab, color=INK, size=11, align="r")
 
 
 # ---------------------------------------------------------------- frames
@@ -255,15 +267,14 @@ def frame(slide, section, speaker, scale, part=None, sources="", generated=False
     minimap(slide, part)
 
 
-def genimg(slide, key, x, y, w, h, label=True):
+def genimg(slide, key, x, y, w, h, label=False):
     """A generated image (assets/anatomy/<key>.png), cover-cropped, with a small GENERATED tag."""
     p = A("assets", "anatomy", key + ".png")
     if not os.path.exists(p):
         rect(slide, x, y, w, h, fill=(200, 200, 202))
         return
     cover(slide, p, x, y, w, h)
-    if label:
-        mono(slide, x + w - 1.3, y + h + 0.06, 1.3, 0.22, "GENERATED", size=8, color=RED, align="r", bold=True, track=0.8)
+    # v3: no on-slide tags; provenance is on the credits slide and in the methodology report
 
 
 def evidence_frame(slide, path, x, y, w, h, caption=None, fit="cover"):

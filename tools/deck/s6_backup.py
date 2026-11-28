@@ -6,15 +6,21 @@ from sources import SOURCES
 
 def build(prs):
     # ---------------------------------------------------------------- sources
-    per = 22
-    chunks = [SOURCES[i:i + per] for i in range(0, len(SOURCES), per)]
+    from sources import AI_DISCLOSURE
+    srcs = sorted(SOURCES, key=lambda r: r[1].lstrip("'\"").lower())
+    per = 24
+    chunks = [srcs[i:i + per] for i in range(0, len(srcs), per)]
     for n, ch in enumerate(chunks, 1):
         s = blank(prs, PAPER)
-        mono(s, MX, 0.4, 8, 0.3, f"SOURCES · {n} / {len(chunks)}", size=12, color=INK2, bold=True, track=1.0)
+        kicker(s, MX, 0.4, 8, f"Sources and credits  ·  {n} / {len(chunks)}")
+        top = 0.85
+        if n == 1:
+            text(s, MX, top, 12.1, 0.8, AI_DISCLOSURE, size=10.5, color=INK, spacing=1.08)
+            top = 1.75
         half = (len(ch) + 1) // 2
         for c, col in enumerate([ch[:half], ch[half:]]):
-            paras = [[(code + "  ", {"font": MONO, "size": 9, "color": RED}), (cit, {})] for code, cit, *_ in col]
-            text(s, MX + c * 6.15, 0.85, 5.95, 6.3, paras, size=10.5, color=INK, spacing=1.05, para_space=4)
+            paras = [[(cit, {})] for code, cit, *_ in col]
+            text(s, MX + c * 6.15, top, 5.95, 7.2 - top, paras, size=10, color=INK, spacing=1.04, para_space=3)
         notes(s, "Sources. Full bibliography with URLs and access dates: research/bibliography.md. Every on-slide number: research/claim-ledger.csv.")
 
     # ---------------------------------------------------------------- backup

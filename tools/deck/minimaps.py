@@ -11,7 +11,7 @@ SIDE = {"intro": ["tag"], "before": ["cotton", "knee", "hand"], "usage": ["rivet
 
 
 def _src():
-    for c in ("composite.png", "M0.png"):
+    for c in ("H1-map.png", "composite.png", "M0.png"):
         p = A("assets", "anatomy", c)
         if os.path.exists(p):
             return Image.open(p).convert("RGB")

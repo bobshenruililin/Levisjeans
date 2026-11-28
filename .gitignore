@@ -9,3 +9,4 @@ build/minimap/
 build/opener/
 build/props-src/
 build/props-preview/
+__pycache__/

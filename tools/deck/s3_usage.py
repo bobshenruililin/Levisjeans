@@ -33,14 +33,11 @@ def still(prs, key, credit, note, year):
 
 
 def build(prs):
-    opener(prs, "usage", "03", "Usage & consumption", QUESTIONS, "IAN  ·  SYLVIA", note="""IAN · 9:40–9:48 · opener · about 15 words
-Usage and consumption: how the pair is sold, to whom, and what it does once it is ours.""")
-
-    # ---------------------------------------------------------------- the rivet
-    map_slide(prs, "m-usage-rivet", lit="rivet", dim_soft="usage", upto=5, current="rivet", labels="part",
-              section="usage", speaker=I, question="Feel the corner of your front pocket.", note="""IAN · 9:48–9:58 · map · about 20 words
-[Touch the rivet on the demonstration pair.]
-If you have jeans on, feel the corner of your front pocket. That small piece of copper is where an idea begins.
+    opener(prs, "usage", "03", "Usage & consumption", QUESTIONS, "Ian  ·  Sylvia",
+           question="Feel the corner of your front pocket.",
+           mapargs=dict(name="m-usage-rivet", lit="rivet", dim_soft="usage", upto=5, current="rivet"),
+           note="""IAN · 9:40–9:55 · opener · about 35 words
+Usage and consumption: how the pair is sold, to whom, and what it does once it is ours. If you have jeans on, feel the corner of your front pocket. That small piece of copper is where an idea begins.
 
 [Pause two seconds while people find it.]""")
     closeup(prs, "rivet", "How does an idea become a global commodity?", "03 · THE RIVET · IAN",
@@ -74,14 +71,14 @@ Evidence: GENERATED close-up. Patent: US 139,121, J. W. Davis and Levi Strauss &
                 mono(s, x + 0.2, 2.98 + j * 0.72, pw - 0.3, 0.3, o, size=10, color=INK2)
         text(s, x, 5.0, pw, 1.6, cap, size=18, color=INK, spacing=1.1)
     notes(s, """IAN · 10:08–10:53 · slide · about 95 words
-In 1871 a Reno tailor, Jacob Davis, riveted the pockets of a labourer who, in his account, was "sick with dropsy" and kept tearing them. Levi Strauss helped pay for the 1873 patent. When it expired in 1890, the rivet became everyone's. Even the words travelled: jean from Genoa, denim from Nîmes, indigo from India, then a German synthetic. Japanese craftsmen, K-pop and Bollywood each gave the garment new meanings. Then the inversion: a garment made to resist wear now sells its own damage, at eleven hundred and ninety-nine dollars.
+In 1871 a Reno tailor, Jacob Davis, riveted the pockets of a labourer who kept tearing them. Levi Strauss helped pay for the 1873 patent; when it expired, the rivet became everyone's. Even the words travelled: jean from Genoa, denim from Nîmes, indigo from India. Japan, K-pop and Bollywood each gave the jeans new meanings. Then the inversion: a garment made to resist wear now sells its own damage.
 
 Evidence: US National Archives (2010) Prologue blog, "Forever in Blue Jeans… and in Court": Davis's account of the Reno customer "sick with dropsy"; patent 139,121 granted 20 May 1873 to Davis and Levi Strauss & Co.; it expired in 1890 (17-year term). We do NOT claim expiry alone spread denim worldwide. Etymologies are conventional accounts (Europeana). BASF launched synthetic indigo in 1897. Okayama/Kojima selvedge as an example of reinterpretation. Price: levi.com.hk, 28 Nov 2026.""")
 
     # ---------------------------------------------------------------- the health link
     s = blank(prs, PAPER)
     frame(s, "usage", I, "sector", part="knee", sources="Callback to slide 'Former sandblasters…': Akgun et al. (2015) Chest")
-    text(s, MX, 1.6, 7.4, 3.0, "A preference you cannot touch has a consequence someone else breathes.", size=50,
+    text(s, MX, 1.6, 7.4, 3.0, "A look we like can cost someone else their lungs.", size=50,
          font=HEAD, color=INK, spacing=0.98)
     dotgrid(s, 8.75, 1.75, 10, 74, 71, d=0.3, gap=0.1)
     mono(s, 8.75, 5.0, 4, 0.3, "71 OF 74 · FORMER SANDBLASTERS", size=12, color=RED, bold=True)
@@ -121,17 +118,17 @@ Evidence: Levi's brand release (PR Newswire APAC, 2025): Alia Bhatt as global br
             ("AGE", "Gen Z fits and fan networks, sold through phones.")]
     for i, (k, v) in enumerate(quad):
         x = MX + (i % 2) * 4.0
-        y = 2.3 + (i // 2) * 1.45
+        y = 2.3 + (i // 2) * 1.6
         mono(s, x, y, 3.7, 0.3, k, size=12, color=INK2, bold=True, track=1.0)
         text(s, x, y + 0.33, 3.7, 1.2, v, size=20, color=INK, spacing=1.1)
     mono(s, 8.9, 2.3, 3.8, 0.3, "COMMERCIAL DETERMINANT OF HEALTH", size=12, color=RED, bold=True, track=0.8)
     text(s, 8.9, 2.67, 3.8, 2.2, "Business decisions that shape what people buy, use and throw away.", size=22,
          color=INK, spacing=1.1)
-    text(s, 8.9, 4.1, 3.8, 1.4, "A stated target market is not a measured effect on anyone's health.", size=18,
+    text(s, 8.9, 4.05, 3.8, 1.4, "Here: selling the ripped look sets the finishing orders upstream, and faster turnover feeds the waste downstream.", size=17,
          color=INK2, spacing=1.1)
-    text(s, MX, 5.45, 12.1, 0.7, "The jeans travelled. So did the desire to wear them.", size=H2, font=HEAD, color=INK)
+    text(s, MX, 5.65, 12.1, 0.7, "The jeans travelled. So did the desire to wear them.", size=H2, font=HEAD, color=INK)
     notes(s, """IAN · 11:24–12:10 · slide · about 95 words
-Each campaign invites a different audience into the same pair. Beyoncé turned a men's advert into a women's one. In Hong Kong, a Red Tab sign-up earned a Rosé photocard, so a fan who came for a card might leave with a fit she had never looked for. In India, Alia Bhatt sells looser silhouettes. The World Health Organization calls this a commercial determinant of health: business decisions that shape what we buy, use and throw away. A target market in a press release is not a measured effect on health; we can't show that. But the jeans travelled, and so did the desire to wear them. Sylvia follows the pair home.
+Each campaign invites a different audience into the same pair. Beyoncé turned a men's advert into a women's one. In Hong Kong, a Red Tab sign-up earned a Rosé photocard. In India, Alia Bhatt sells looser fits. The WHO calls this a commercial determinant of health: business decisions that shape what we buy, use and throw away. Here it works twice: selling the ripped look creates the finishing orders Netanya showed, and faster turnover feeds the waste Yewon will show. Sylvia follows the pair home.
 
 [Handoff: Sylvia steps forward on the map.]
 
@@ -157,19 +154,19 @@ Evidence: levi.com.hk listing for PC9 005013599, Composition & Care, read 28 Nov
     s = blank(prs, PAPER)
     frame(s, "usage", SY, ["brand", "sector"], part="care",
           sources="LS&Co. (2015) Life Cycle of a Jean, consumer survey · HK Observatory normals 1991–2020 · 2021 Census · WHO (2009) Dampness and mould")
-    headline(s, "Green care advice assumes a balcony.", w=11.6, h=1.0)
-    mono(s, MX, 2.0, 6.0, 0.3, "LINE-DRYING, LEVI'S CONSUMER SURVEY", size=12, color=INK2, bold=True, track=0.8)
+    headline(s, "Levi's says \u201cwash less, line-dry\u201d. A small, humid Hong Kong flat makes that hard.", w=11.6, h=1.3, size=34)
+    mono(s, MX, 2.15, 6.0, 0.3, "LINE-DRYING, LEVI'S CONSUMER SURVEY", size=12, color=INK2, bold=True, track=0.8)
     for i, (c, lab, col) in enumerate([("United States", "fewer than 1 in 5", INK), ("UK and France", "most people", INK),
                                        ("China", "most people", INK)]):
-        y = 2.45 + i * 0.66
+        y = 2.55 + i * 0.6
         line(s, MX, y - 0.06, 6.6, y - 0.06, color=HAIR, lw=0.5)
         text(s, MX, y, 3.0, 0.5, c, size=22, color=INK)
         text(s, 3.7, y, 2.9, 0.5, lab, size=22, color=col, align="r")
     text(s, MX, 4.4, 6.4, 0.6, "Hong Kong was not surveyed:", size=BODYPT, color=RED)
     for i, (n, d) in enumerate([("78%", "mean relative humidity"), ("16 m²", "median living space per person")]):
         x = MX + i * 3.3
-        text(s, x, 5.0, 1.9, 0.8, n, size=36, font=HEAD, color=INK)
-        text(s, x, 5.65, 3.1, 0.6, d, size=16, color=INK2, spacing=1.05)
+        text(s, x, 4.9, 1.9, 0.8, n, size=36, font=HEAD, color=INK)
+        text(s, x, 5.55, 3.1, 0.6, d, size=16, color=INK2, spacing=1.05)
     genimg(s, "S-drying", 7.35, 1.95, 5.38, 4.4)
     text(s, MX, 6.3, 6.4, 0.4, "Indoors → damp → mould → wheeze (WHO 2009).", size=16, color=RED)
     notes(s, """SYLVIA · 12:35–13:10 · slide · about 70 words
@@ -181,16 +178,16 @@ Evidence: LCA 2015 consumer survey (US, UK/France, China). The draft lists US 18
     s = blank(prs, PAPER)
     frame(s, "usage", SY, "sector", part="care",
           sources="Suneja, Flanagan & Glaser (2007) Dermatitis 18(4):208–211 · Athey et al. (2020) Environ Sci Technol Lett 7(11):840–847")
-    headline(s, "Closest to the body: a button on the skin, fibres down the drain.", w=11.6, h=1.0)
+    headline(s, "Jeans touch your skin and your drains: some buttons release nickel; every wash sheds fibres.", w=11.6, h=1.3, size=34)
     for i, (n, unit, d, lim, col) in enumerate([
             ("16%", "of 62", "had buttons releasing nickel, the commonest cause of contact rash.", "ESTABLISHED: contact dermatitis in sensitised skin", INK),
             ("50,000", "fibres", "shed per wash (about); indigo denim was about a fifth of microfibres in Arctic sediment.", "NOT ESTABLISHED: any effect on human health", RED)]):
         x = MX + i * 8.3
-        text(s, x, 2.25, 4.1, 1.1, [[(n, {}), (" " + unit, {"size": 22, "font": BODY, "color": INK2})]], size=50,
+        text(s, x, 2.35, 4.1, 1.1, [[(n, {}), (" " + unit, {"size": 22, "font": BODY, "color": INK2})]], size=50,
              font=HEAD, color=INK)
         text(s, x, 3.45, 3.85, 1.9, d, size=20, color=INK, spacing=1.1)
         mono(s, x, 5.45, 3.85, 0.6, lim, size=11, color=col, bold=True, track=0.4)
-    genimg(s, "S-button", 4.75, 1.95, 3.85, 4.4)
+    genimg(s, "S-button", 4.75, 2.2, 3.85, 4.2)
     notes(s, """SYLVIA · 13:10–13:35 · slide · about 50 words
 The most immediate health effect sits against the skin. In one study, buttons on sixteen per cent of jeans released nickel, the commonest cause of allergic rash. Each wash also sheds tens of thousands of fibres. Indigo denim made up a fifth of the microfibres found in Arctic sediment. Whether that harms anyone's health is not established.
 
@@ -203,18 +200,18 @@ Evidence: Suneja et al. (2007): 16% of 62 pairs (10 of 62) nickel-positive by di
 The thread ends this side at the wallet. Who can afford to consume sustainably?""")
     s = blank(prs, PAPER)
     frame(s, "usage", SY, "pair", part="wallet", sources="levi.com.hk listing for PC9 005013599, read 28 Nov 2026 · cost per wear = list price ÷ wears")
-    headline(s, "Wearing jeans longer makes each wear cheap, but the full price is due at the till.", w=11.6, h=1.3)
+    headline(s, f"A pair worn 100 times costs HK${F.cpw100:.0f} a wear, but you pay all HK${F.PRICE_LIST:,} on day one.", w=11.6, h=1.3, size=34)
     for i, (n, lab) in enumerate([(f"HK${F.cpw30:.0f}", "per wear after 30 wears"), (f"HK${F.cpw100:.0f}", "per wear after 100 wears")]):
         x = MX + i * 3.4
         text(s, x, 2.35, 3.2, 1.0, n, size=60, font=HEAD, color=INK)
         mono(s, x, 3.4, 3.2, 0.3, lab.upper(), size=11, color=INK2, bold=True)
-    text(s, MX, 4.0, 6.8, 1.0, [[(f"HK${F.PRICE_LIST:,}", {"color": RED, "font": HEAD, "size": 44}), ("  due today", {"color": INK2})]],
+    text(s, MX, 4.0, 6.8, 1.0, [[(f"HK${F.PRICE_LIST:,}", {"color": RED, "font": HEAD, "size": 44}), ("  list price, due today", {"color": INK2})]],
          size=24, color=INK)
     text(s, MX, 5.1, 6.6, 1.5, "For a student juggling fares, lunch and rent, durability is a saving only if you can pay up front. Repair, swaps and second-hand lower the entry price.",
          size=19, color=INK2, spacing=1.12)
     genimg(s, "C8-wallet", 7.6, 1.95, 5.13, 4.45)
     notes(s, """SYLVIA · 13:42–14:05 · slide · about 50 words
-Our pair listed at eleven hundred and ninety-nine dollars. Wear it a hundred times and each wear costs twelve dollars. But the till wants all of it today. For a student juggling fares, lunch and rent, a durable pair is a saving only if you can pay up front. When friends keep posting new looks, the next purchase comes sooner.
+Take the full list price, before the clearance sale: eleven hundred and ninety-nine dollars. Wear it a hundred times and each wear costs twelve dollars. But the till wants all of it today. For a student juggling fares, lunch and rent, a durable pair is a saving only if you can pay up front. When friends keep posting new looks, the next purchase comes sooner.
 
 Evidence: list price HK$1,199 (levi.com.hk, 28 Nov 2026; cleared at HK$199, 83% off, sold out). HK$1,199/30 ≈ HK$40; /100 ≈ HK$12. Excludes laundering, repair and resale value. Scale: THIS PAIR.""")
 
@@ -222,7 +219,8 @@ Evidence: list price HK$1,199 (levi.com.hk, 28 Nov 2026; cleared at HK$199, 83% 
     s = blank(prs, PAPER)
     frame(s, "usage", SY, "sector", part="wallet",
           sources="HK Labour Dept: SMW HK$43.1/h from 1 May 2026 · Bangladesh garment minimum Tk12,500/month (Dec 2023) at Dec 2023 exchange rate · WHO SDG 3.8.2")
-    headline(s, "One price, two pay packets.", w=11.6, h=1.0)
+    headline(s, "One pair at full price: 28 hours of work in Hong Kong, over a month in a Bangladeshi factory.", w=11.6, h=1.3, size=32)
+    kicker(s, MX, 0.42, 6, f"At full list price · HK${F.PRICE_LIST:,}", color=INK)
     mono(s, MX, 1.95, 5.8, 0.3, "HONG KONG · MINIMUM WAGE HK$43.1/H", size=12, color=INK2, bold=True, track=0.8)
     squares(s, MX, 2.35, 10, 28, 28, s=0.3, gap=0.07, on=DENIM)
     text(s, MX, 3.6, 5.8, 1.0, [[(f"{F.hours_hk:.0f} hours", {"font": HEAD, "size": 40}), ("  ≈ 3½ shifts", {"color": INK2})]],

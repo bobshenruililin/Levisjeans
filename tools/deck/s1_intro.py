@@ -1,119 +1,203 @@
-"""I · Introduction · Bob · 0:00-2:30"""
+"""I · Introduction · Bob · 0:00-2:40 (v3: film, hook, live search, the classic 501)"""
+import os
+from pptx.util import Inches
 from kit import *
 from stypes import *
 import mapviz as mv
 import facts as F
 
 SPK = "Bob"
+FILM = A("assets", "film", "hook-film.mp4")
+POSTER = A("assets", "film", "hook-poster.jpg")
+CLASSIC = A("assets", "authentic", "levi-501-classic")
+
+
+def _crop(src, box, out):
+    from PIL import Image
+    p = A("build", "deriv", out)
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    if not os.path.exists(p) or os.path.getmtime(p) < os.path.getmtime(src):
+        im = Image.open(src).convert("RGB")
+        W, H = im.size
+        im.crop((int(box[0] * W), int(box[1] * H), int(box[2] * W), int(box[3] * H))).save(p, quality=92)
+    return p
+
+
+AUTOPLAY = """<p:timing xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main"><p:tnLst><p:par><p:cTn id="1" dur="indefinite" restart="never" nodeType="tmRoot"><p:childTnLst>
+<p:seq concurrent="1" nextAc="seek"><p:cTn id="2" dur="indefinite" nodeType="mainSeq"><p:childTnLst>
+<p:par><p:cTn id="3" fill="hold"><p:stCondLst><p:cond delay="indefinite"/><p:cond evt="onBegin" delay="0"><p:tn val="2"/></p:cond></p:stCondLst><p:childTnLst>
+<p:par><p:cTn id="4" fill="hold"><p:stCondLst><p:cond delay="0"/></p:stCondLst><p:childTnLst>
+<p:par><p:cTn id="5" presetID="1" presetClass="mediacall" presetSubtype="0" fill="hold" nodeType="afterEffect"><p:stCondLst><p:cond delay="0"/></p:stCondLst><p:childTnLst>
+<p:cmd type="call" cmd="playFrom(0.0)"><p:cBhvr><p:cTn id="6" dur="8042" fill="hold"/><p:tgtEl><p:spTgt spid="SPID"/></p:tgtEl></p:cBhvr></p:cmd>
+</p:childTnLst></p:cTn></p:par></p:childTnLst></p:cTn></p:par></p:childTnLst></p:cTn></p:par>
+</p:childTnLst></p:cTn><p:prevCondLst><p:cond evt="onPrev" delay="0"><p:tgtEl><p:sldTgt/></p:tgtEl></p:cond></p:prevCondLst><p:nextCondLst><p:cond evt="onNext" delay="0"><p:tgtEl><p:sldTgt/></p:tgtEl></p:cond></p:nextCondLst></p:seq>
+<p:video><p:cMediaNode vol="80000"><p:cTn id="7" fill="hold" display="0"><p:stCondLst><p:cond delay="indefinite"/></p:stCondLst></p:cTn><p:tgtEl><p:spTgt spid="SPID"/></p:tgtEl></p:cMediaNode></p:video>
+</p:childTnLst></p:cTn></p:par></p:tnLst></p:timing>"""
+
+
+def _autoplay(slide, spid):
+    """Start the film automatically when the slide appears (PowerPoint 'Start: Automatically')."""
+    from lxml import etree
+    sld = slide._element
+    old = sld.find(qn("p:timing"))
+    if old is not None:
+        sld.remove(old)
+    new = etree.fromstring(AUTOPLAY.replace("SPID", str(spid)).replace("\n", ""))
+    ext = sld.find(qn("p:extLst"))
+    if ext is not None:
+        ext.addprevious(new)
+    else:
+        sld.append(new)
 
 
 def build(prs):
-    # 1 · Cold open -------------------------------------------------------------
-    s = closeup(prs, "knee", "", "", note="", ground=INDIGO)
-    text(s, MX, 1.9, 4.25, 2.0, ["Teach Me", "Destructed"], size=56, font=HEAD, color=WHITE, spacing=0.92)
-    text(s, MX, 3.75, 3.9, 1.2, "The global life of one pair of Levi's 501s", size=BODYPT, color=FADED, spacing=1.1)
-    mono(s, MX, 6.35, 4.2, 0.6, "PC9 005013599 · GROUP 4", size=12, color=FADED,
-         track=1.0)
-    notes(s, """BOB · 0:00–0:25 · slide 1 · about 60 words
-[Hold up the demonstration pair: torn knees facing the room.]
+    # 1 · The film ----------------------------------------------------------------
+    s = blank(prs, (205, 205, 207))
+    if os.path.exists(FILM):
+        mv_ = s.shapes.add_movie(FILM, 0, 0, Inches(SW), Inches(SH), poster_frame_image=POSTER, mime_type="video/mp4")
+        _autoplay(s, mv_.shape_id)
+    else:
+        cover(s, POSTER, 0, 0, SW, SH)
+    notes(s, """BOB · 0:00–0:12 · the film · about 10 words
+[The film starts by itself. Eight seconds. Say nothing while it plays.]
 
-You can order a hole by number. These nine digits pick out a pair of Levi's 501s torn in the factory. This pair in my hand is only a demonstration pair. For twenty minutes we follow ours from cotton to checkout, into a wardrobe and out again.
+[As the knees tear:] This is one pair of jeans. Watch what we paid for.
 
-[CUT ON: "out again."]
+Evidence: an 8-second film generated with Higgsfield (Seedance 2.5): its first frame is our studio image of a classic 501, its last frame is our image of "Teach Me Destructed". It shows a finish, not a real process or a real time-lapse. Disclosed on the credits slide.""")
 
-Evidence: Levi's Hong Kong listing for PC9 005013599, "Teach Me Destructed", men's 501 Original, distressed finish (checked 10 Nov 2026: sold out). The close-up is a GENERATED illustration of the pair, not a photograph of our item.""")
-
-    # 2 · Label check ----------------------------------------------------------
+    # 2 · Title + the hook question -------------------------------------------------
     s = blank(prs, PAPER)
-    frame(s, "intro", SPK, None, part="tag")
-    text(s, MX, 1.55, 6.4, 2.6, "If you're wearing jeans, find the label.", size=54, font=HEAD, color=INK, spacing=0.95)
-    text(s, MX, 4.25, 6.5, 0.8, "What does it say?", size=H2, font=HEAD, color=RED)
-    # the woven label (generated photograph): returns on the last slide
-    genimg(s, "L-madein", 7.35, 1.6, 5.38, 3.58)
-    notes(s, """BOB · 0:25–0:40 · slide 2 · about 35 words
-If you're wearing jeans, find the label. What does it say?
+    image(s, _crop(A("assets", "film", "frames", "last-M0-16x9.jpg"), (0.27, 0, 0.73, 1), "hook-m0.jpg"), 0.15, 0, h=SH)
+    x = 6.75
+    kicker(s, x, 0.95, 6.0, "Teach Me Destructed  ·  GHAD2001 Group 4")
+    text(s, x, 1.45, 6.0, 3.2, [[("We wear clothes to cover ourselves.", {})], [("So why do we pay for holes?", {"color": RED})]],
+         size=46, font=HEAD, color=INK, spacing=0.98)
+    text(s, x, 4.85, 5.6, 1.0, "The global life of one pair of Levi's 501s, from cotton field to landfill.", size=20, color=INK2,
+         spacing=1.15)
+    text(s, x, 6.6, 6.2, 0.3, "Bob · Netanya · Megan · Ian · Sylvia · Yewon · Hanson", size=13, color=INK, bold=True)
+    notes(s, """BOB · 0:12–0:30 · title · about 45 words
+We wear clothes to cover ourselves. So why do we pay for holes?
 
-[Hold three full seconds. Let people look.]
+I'm Bob, and this is Group 4. For twenty minutes we follow one pair of Levi's 501s, our pair, from a cotton field to a landfill, and ask who really paid for that hole.
 
-Most of us found a size, a fibre and a country. Keep that answer. We will come back to it at the end.
+Evidence: the pair is "Teach Me Destructed", PC9 005013599, levi.com.hk. The image is our studio illustration of it (disclosed on the credits slide).""")
 
-[This beat returns on slide 40.]""")
-
-    # 3 · The receipt ----------------------------------------------------------
+    # 3 · Stand up ------------------------------------------------------------------
     s = blank(prs, PAPER)
-    frame(s, "intro", SPK, "pair", part="wallet", sources="Illustrative receipt. Prices: levi.com.hk listing for PC9 005013599, read 28 Nov 2026.")
-    headline(s, "A receipt prices the jeans, not the water, the lungs or the drains.", w=6.9, h=1.6, size=H1)
-    text(s, MX, 2.6, 6.4, 1.6, [[("Costs moved onto people outside the sale are ", {}), ("externalities", {"color": RED}),
-                                 (". This talk is about who pays them.", {})]], size=BODYPT, color=INK2, spacing=1.15)
-    import receipt
-    receipt.draw(s, "front", 8.35, 0.95, 4.38, 5.7)
-    notes(s, """BOB · 0:40–1:05 · slide 3 · about 60 words
-[Bring out the oversized receipt.]
+    frame(s, "intro", SPK, None, part="none")
+    text(s, MX, 1.55, 6.6, 1.8, "Stand up if you're wearing jeans.", size=54, font=HEAD, color=INK, spacing=0.95)
+    text(s, MX, 3.75, 6.4, 1.8, "Stay standing if you know which country made them.", size=36, font=HEAD, color=RED, spacing=1.0)
+    genimg(s, "L-madein", 7.55, 1.6, 5.18, 3.45)
+    notes(s, """BOB · 0:30–0:50 · stand up · about 40 words
+Stand up if you're wearing jeans.
 
-Our pair listed at eleven hundred and ninety-nine Hong Kong dollars and sold out at one hundred and ninety-nine. The receipt has room for that price. It has no line for the water, the dust a finisher breathed, or the drain a city has to clear. Those are externalities: costs moved onto people outside the sale. We will turn this receipt over at the end.
+[Wait. About half the room stands.]
 
-[Pass the receipt to the side of the room; it comes back to Hanson.]
+Stay standing if you know which country made them. You can check the label.
 
-Evidence: the receipt is an illustration, not a transaction. Prices are from the levi.com.hk page for PC9 005013599, read 28 Nov 2026: list HK$1,199, sale HK$199 ("83% OFF"), every size sold out. Screenshot: assets/authentic/levi-hk-005013599-listing.png.""")
+[Three seconds. Most people sit.]
 
-    # 4a · The tag: our code ------------------------------------------------------
-    closeup(prs, "tag", "Every pair carries a code. Ours leads to a price, not a place.", "",
-            sub="PC9 005013599: style 00501, finish 3599.", note="""BOB · 1:05–1:10 · close-up · no new words
-[Silent beat while the record slide is set up; or say: "Every pair carries a code."]
+Remember who is still standing. We'll come back to you at the end. Please sit down.
 
-Evidence: GENERATED close-up of a swing tag printed with our product code.""")
+Evidence: participation beat; the result is whatever happens in the room. The woven label is a studio illustration (disclosed on the credits slide).""")
 
-    # 4 · The record -----------------------------------------------------------
+    # 4 · Levi's Hong Kong, live: "destructed" ----------------------------------------
+    s = blank(prs, PAPER)
+    frame(s, "intro", SPK, "pair", part="none",
+          sources="levi.com.hk: search \"destructed\", 28 Nov 2026 · our pair: PC9 005013599 listing, read 28 Nov 2026")
+    kicker(s, MX, 0.62, 6.3, "Levi's HK · search “destructed” · 28 Nov")
+    headline(s, "The holes are the product. And they don't hold their price.", y=0.98, w=6.2, h=1.6, size=36)
+    for i, (big, small) in enumerate([("HK$199", "a ripped 501 '54 today: 82% off HK$1,099"),
+                                       (f"HK${F.PRICE_SALE}", f"our pair, “Teach Me Destructed”: 83% off HK${F.PRICE_LIST:,}, sold out")]):
+        y = 3.05 + i * 1.45
+        text(s, MX, y, 2.9, 1.0, big, size=50, font=HEAD, color=INK)
+        text(s, MX + 2.95, y + 0.18, 3.1, 1.0, small, size=17, color=INK2, spacing=1.12)
+    evidence_frame(s, A("assets", "authentic", "levi-hk-destructed-search-2026-11-28.png"), 7.05, 0.62, 5.68, 4.16, fit="cover")
+    notes(s, """BOB · 0:50–1:20 · live search · about 70 words
+Here is Levi's Hong Kong this week. Search "destructed". The top result is a 501 with both knees torn open: one hundred and ninety-nine dollars, eighty-two per cent off. Our pair, "Teach Me Destructed", listed at eleven hundred and ninety-nine and sold out at one hundred and ninety-nine. We pay for the holes, then the holes go on sale. So who paid for the rest?
+
+Evidence: screenshot of levi.com.hk search results for "destructed", 28 Nov 2026: Levi's Men's 501 '54 Jeans, HK$199, was HK$1,099, "82% Off Sale". Our pair: levi.com.hk listing for PC9 005013599, list HK$1,199, sale HK$199 ("83% OFF"), every size sold out (read 28 Nov 2026). Clearance prices show a markdown, not a typical price paid. Scale: THIS PAIR.""")
+
+    # 5 · What a 501 is ------------------------------------------------------------
+    s = blank(prs, PAPER)
+    frame(s, "intro", SPK, "brand", part="none",
+          sources="Levi's Vintage Clothing 1954 501 (style 501540110), product photograph, levi.com.hk · US Patent 139,121 (1873)")
+    headline(s, "Five parts make a 501 a 501. None of them is a hole.", y=0.62, w=10.5, h=0.7, size=32)
+    front = _crop(A("assets", "anatomy", "H1-map.png"), (0.17, 0.075, 0.83, 0.38), "classic-front.jpg")
+    back = _crop(A(CLASSIC, "lvc1954-501-D1.jpg"), (0.12, 0.04, 0.92, 0.61), "classic-back.jpg")
+    fx, fy, fw, fh = MX, 1.55, 6.05, 6.05 * 0.693
+    bx, by, bw, bh = 6.85, 1.55, 5.88, 5.88 * 0.57 / 0.8
+    image(s, front, fx, fy, w=fw, h=fh)
+    image(s, back, bx, by, w=bw, h=bh)
+    pf = lambda u, v: (fx + u * fw, fy + v * fh)
+    pb = lambda u, v: (bx + (u - 0.12) / 0.8 * bw, by + (v - 0.04) / 0.57 * bh)
+    parts = [(pf(0.282, 0.212), "Copper rivets, patented 1873"), (pf(0.505, 0.094), "Button fly"),
+             (pb(0.60, 0.13), "Leather patch: two horses"), (pb(0.41, 0.345), "Red Tab"),
+             (pb(0.665, 0.405), "Arcuate stitching")]
+    lx = [MX, 3.85, 5.55, 8.6, 10.05]
+    for k, ((ax, ay), lab) in enumerate(parts):
+        n = str(k + 1)
+        dot(s, ax, ay, 0.34, fill=COPPER, line=WHITE, lw=1.25)
+        text(s, ax - 0.17, ay - 0.17, 0.34, 0.34, n, size=13, color=WHITE, bold=True, align="c", anchor="m")
+        dot(s, lx[k] + 0.13, 6.32, 0.26, fill=COPPER)
+        text(s, lx[k], 6.19, 0.26, 0.26, n, size=10, color=WHITE, bold=True, align="c", anchor="m")
+        text(s, lx[k] + 0.36, 6.17, 3.2, 0.32, lab, size=14, color=INK)
+    notes(s, """BOB · 1:20–1:45 · the classic 501 · about 60 words
+This is what a Levi's 501 is: copper rivets, a button fly, a leather patch with two horses, the Red Tab and the curved stitching on the pocket. In 1873 Levi's patented a rivet so that work trousers would not tear. Today we pay extra for the tear. None of these five parts is a hole.
+
+Evidence: back view is Levi's own product photograph of the Levi's Vintage Clothing 1954 501 (style 501540110), levi.com.hk, credited. The front waist is our studio image of a classic 501 (disclosed on the credits slide). Rivet: US Patent 139,121, J. W. Davis and Levi Strauss & Co., 20 May 1873. Scale: THIS BRAND.""")
+
+    # 6 · The record -----------------------------------------------------------
     s = blank(prs, PAPER)
     frame(s, "intro", SPK, ["pair", "brand"], part="tag",
           sources="productinfo.levi.com, read 28 Nov 2026 · Levi's HK and US listings · France, AGEC law art. 13 (decree 2022-748)")
-    headline(s, "A stage-by-stage record exists only where a law demands one.", w=8.8, h=1.3)
+    headline(s, "In France, shoppers can see where each stage of a 501 was made. In Hong Kong, they can't.", w=8.8, h=1.3,
+             size=32)
     stages = ["Fabric", "Weaving", "Dyeing", "Printing", "Cut & sew", "Processing", "Wash / laundry"]
     x0, y0 = MX, 2.3
     cw = [2.2, 2.75, 3.6]
-    mono(s, x0 + cw[0], y0, cw[1], 0.3, "OUR PAIR · HONG KONG", size=12, color=INK, bold=True)
-    mono(s, x0 + cw[0], y0 + 0.24, cw[1], 0.3, "PC9 00501-3599", size=12, color=INK2)
-    mono(s, x0 + cw[0] + cw[1], y0, cw[2], 0.3, "SISTER CODE · SOLD IN FRANCE", size=12, color=INK, bold=True)
-    mono(s, x0 + cw[0] + cw[1], y0 + 0.24, cw[2], 0.3, "PC9 00501-0162", size=12, color=INK2)
+    kicker(s, x0 + cw[0], y0, cw[1], "Our pair · Hong Kong", color=INK, size=11)
+    code(s, x0 + cw[0], y0 + 0.26, cw[1], 0.3, "PC9 00501-3599", size=12, color=INK2)
+    kicker(s, x0 + cw[0] + cw[1], y0, cw[2], "Sister code · France", color=INK, size=11)
+    code(s, x0 + cw[0] + cw[1], y0 + 0.26, cw[2], 0.3, "PC9 00501-0162", size=12, color=INK2)
     for i, st in enumerate(stages):
         y = y0 + 0.66 + i * 0.47
         line(s, x0, y - 0.04, x0 + sum(cw), y - 0.04, color=HAIR, lw=0.5)
         text(s, x0, y + 0.02, cw[0], 0.4, st, size=20, color=INK2)
-        mono(s, x0 + cw[0], y + 0.03, cw[1], 0.4, "no record", size=16, color=RED)
-        mono(s, x0 + cw[0] + cw[1], y + 0.03, cw[2], 0.4, "Türkiye", size=16, color=INK, bold=True)
-    evidence_frame(s, A("assets", "authentic", "productinfo-00501-0162.png"), 9.55, 1.55, 3.15, 4.4,
+        text(s, x0 + cw[0], y + 0.03, cw[1], 0.4, "no record", size=18, color=RED)
+        text(s, x0 + cw[0] + cw[1], y + 0.03, cw[2], 0.4, "Türkiye", size=18, color=INK, bold=True)
+    evidence_frame(s, A("assets", "authentic", "productinfo-00501-0162.png"), 9.55, 1.75, 3.15, 4.2,
                    caption="productinfo.levi.com · PO 1000568530 · 28 Nov 2026", fit="cover")
-    notes(s, """BOB · 1:05–1:40 · slide 4 · about 85 words
-So we looked for the record. For jeans sold in France, Levi's publishes the country of every stage. A sister 501: fabric, weaving, dyeing, sewing and laundry, all in Türkiye. Our code has no record, and no listing names a factory. The difference is a law: France has required this since 2023. Hong Kong shoppers get "Made in" and a blank. Our own limit: the pair sold out on the tenth of November. We never held it.
+    notes(s, """BOB · 1:45–2:15 · the record · about 75 words
+So where was ours made? For jeans sold in France, Levi's publishes the country of every stage. A sister 501: all in Türkiye. Our code has no record, and no Hong Kong listing names a country. The difference is a law: France has required this since 2023. Our own limit: the pair sold out on the tenth of November, so we never held it.
 
 [Point to the red "no record" column, then to the screenshot.]
 
-Evidence: productinfo.levi.com/products/00501-0162 lists 7 stages, all "Turkiye", for each purchase order (we counted about 246 PO records on 28 Nov 2026). productinfo.levi.com/products/00501-3599 returns "No product information found". The France record names countries, not factories. Legal basis: France's anti-waste and circular economy law (AGEC, 2020), art. 13-I, decree no. 2022-748: country of weaving, dyeing/printing and making-up, for textiles placed on the French market from 1 Jan 2023. The EU's textile Digital Product Passport is still being drafted (target 2027).""")
+Evidence: productinfo.levi.com/products/00501-0162 lists 7 stages, all "Turkiye", for each purchase order (about 246 PO records on 28 Nov 2026). productinfo.levi.com/products/00501-3599 returns "No product information found". The France record names countries, not factories. Legal basis: France's AGEC law (2020), art. 13-I, decree no. 2022-748: country of weaving, dyeing/printing and making-up, for textiles placed on the French market from 1 Jan 2023. The group's 10 Nov record of the US listing said "Made in China". The EU's textile Digital Product Passport is still being drafted (target 2027).""")
 
-    # 5a · The map: our table of contents -----------------------------------------
-    map_slide(prs, "m-overview", lit="all", upto=0, labels="sections", note="""BOB · 1:40–2:05 · slide 5 · about 60 words
-So the pair is our map. [Touch each part of the demonstration pair as you name it.] The tag is the record. The left side, cotton, the worn knee and a worker's hand, is before consumption. The right side, the rivet, the look, the care label and the wallet, is usage. The hems are after. The red thread joins them in the order we speak.
+    # 7 · The map: our table of contents -----------------------------------------
+    map_slide(prs, "m-overview", lit="all", upto=0, labels="sections", note="""BOB · 2:15–2:30 · the map · about 45 words
+So the pair is our map. [Touch each part of the demonstration pair.] The left leg is before we buy it: cotton, the worn knee, a worker's hand. The right side is while we own it. The hems are after. The red thread joins them in the order we speak.""")
 
-[The thread starts at the tag. Every map that returns shows it a little longer.]""")
-
-    # 5b · Thesis, test and scale ---------------------------------------------------
+    # 8 · Argument and test ---------------------------------------------------
     s = blank(prs, PAPER)
     frame(s, "intro", SPK, None, part="none")
-    headline(s, "The jeans travel easily, as a price, a look and an idea. The wear is paid for in lungs, wages and drains, where the record stops.",
-             w=11.6, h=2.0, size=H1)
-    mono(s, MX, 3.35, 4, 0.3, "OUR TEST, AT EVERY STAGE", size=12, color=RED, bold=True, track=1.0)
-    text(s, MX, 3.7, 6.6, 1.8, "Does the person who bears the health cost have a record of, or a say in, the decision that caused it?",
-         size=28, font=HEAD, color=INK, spacing=1.05)
-    mono(s, 7.9, 3.35, 4.8, 0.3, "EVERY SLIDE SAYS WHOSE EVIDENCE IT IS", size=12, color=INK2, bold=True, track=1.0)
-    for i, (t, d) in enumerate([("THIS PAIR", "our code, its listings, its record"),
-                                ("THIS BRAND", "Levi Strauss & Co. documents"),
-                                ("THIS SECTOR", "denim and garment studies elsewhere")]):
-        y = 3.75 + i * 0.72
-        tag(s, 7.9, y, t, color=INK)
-        text(s, 9.95, y + 0.02, 3.0, 0.5, d, size=18, color=INK2)
-    text(s, 7.9, 5.95, 4.9, 0.6, "Sector evidence shows what can happen, not what happened to our pair.", size=18,
+    kicker(s, MX, 0.85, 8, "Our argument")
+    headline(s, "The jeans cross borders easily, as a price, a look and an idea. The harm is paid in lungs, wages and drains, where the record stops.",
+             y=1.25, w=11.6, h=2.0, size=34)
+    kicker(s, MX, 3.6, 6, "Our test, at every stage", color=RED)
+    text(s, MX, 3.98, 6.6, 1.8, "Does the person who bears the health cost have a record of, or a say in, the decision that caused it?",
+         size=26, font=HEAD, color=INK, spacing=1.05)
+    kicker(s, 7.9, 3.6, 4.8, "Every slide says whose evidence it is")
+    for i, (t, d) in enumerate([("This pair", "our code, listings, record"),
+                                ("This brand", "Levi Strauss & Co. documents"),
+                                ("This sector", "garment studies elsewhere")]):
+        y = 4.0 + i * 0.52
+        kicker(s, 7.9, y + 0.04, 1.9, t, color=INK, size=11)
+        text(s, 9.65, y, 3.1, 0.5, d, size=16, color=INK2)
+    text(s, 7.9, 5.7, 4.0, 0.7, "Sector evidence shows what can happen, not what happened to our pair.", size=16,
          color=INK2, spacing=1.1)
-    notes(s, """BOB · 2:05–2:30 · slide 6 · about 70 words
-Our argument: the jeans travel easily, as a price, a look and an idea; the wear is paid for in lungs, wages and drains, where the record stops. Our test at every stage: does the person who bears the health cost have a record of, or a say in, the decision? Each slide says whether it is about this pair, this brand or the sector. Netanya starts where the cloth was a crop.
+    notes(s, """BOB · 2:30–2:50 · argument · about 55 words
+Our argument: the jeans cross borders easily, as a price, a look and an idea; the harm is paid in lungs, wages and drains, where the record stops. Our test at every stage: does the person who pays the health cost have a record, or a say? Netanya starts where the cloth was a crop.
 
-[Silent handoff: Netanya steps forward as the opener appears.]""")
+[Netanya steps forward as the next slide appears.]""")

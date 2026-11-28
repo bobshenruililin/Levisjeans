@@ -4,28 +4,53 @@ Estimated at 135 words per minute. Handoffs are silent (the next speaker steps f
 
 | Speaker | Slides | Words | Estimate | Window | Budget |
 | --- | --- | --- | --- | --- | --- |
-| Bob | 7 | 351 | 2:36 | 0:00–2:30 | 2:30 |
-| Netanya | 12 | 493 | 3:39 | 2:30–6:10 | 3:40 |
-| Megan | 8 | 447 | 3:18 | 6:10–9:40 | 3:30 |
-| Ian | 10 | 334 | 2:28 | 9:40–12:10 | 2:30 |
-| Sylvia | 7 | 335 | 2:28 | 12:10–14:40 | 2:30 |
-| Yewon | 7 | 359 | 2:39 | 14:40–17:20 | 2:40 |
-| Hanson | 6 | 350 | 2:35 | 17:20–20:00 | 2:40 |
-| **Total** | | | **19:46** | | 20:00 (±2:00) |
+| Bob | 8 | 378 | 2:48 | 0:00–3:00 | 3:00 |
+| Netanya | 11 | 508 | 3:45 | 3:00–6:50 | 3:50 |
+| Megan | 8 | 414 | 3:04 | 6:50–10:00 | 3:10 |
+| Ian | 9 | 286 | 2:07 | 10:00–12:15 | 2:15 |
+| Sylvia | 7 | 340 | 2:31 | 12:15–14:50 | 2:35 |
+| Yewon | 6 | 321 | 2:22 | 14:50–17:20 | 2:30 |
+| Hanson | 5 | 280 | 2:04 | 17:20–19:30 | 2:10 |
+| **Total** | | | **18:43** | | 20:00 (±2:00) |
 
 ## Run-throughs
 
-1. **Sunday morning, run 1.** Use a stopwatch per speaker and write the real times in the table above. Anyone more than 15 s over cuts from their *Evidence* sentence first, never the qualification.
-2. **Sunday evening, run 2 (target 19:30–20:30).** Full run with the props: the demonstration pair, the receipt and the patent.
-3. **If the talk runs long, cut in this order:** the mills slide (Netanya) → the detail on the harbour slide (Megan) → the text on "Who gets invited in" (Ian) → the first-border slide (Yewon). Never cut a whole section.
-4. **Handoffs.** Each speaker's last sentence names the next speaker. The next speaker is already standing by the demonstration pair.
+1. **Sunday morning, run 1.** One stopwatch per speaker; write the real split next to each window above. Anyone more than 15 s over cuts from their own slide notes, never the qualification ("not shown", "not established").
+2. **Sunday evening, run 2 (target 19:30, never above 21:00).** Full run with the film, the stand-up beat and the demonstration pair.
+3. **Bumpers are 5 seconds.** Openers, maps, close-ups and campaign stills get one sentence each. Ian's four campaign stills: about 5 seconds each, talking straight across the clicks, then land on the audience slide.
+4. **If the talk runs long, cut in this order:** the mills slide (Netanya), the detail on the harbour slide (Megan), the "invited in" slide text (Ian), the first-border slide (Yewon). Never cut a whole section.
+5. **One clicker.** Bob runs the clicker throughout and follows each speaker's cue word, so nobody passes a device.
 
-## Props cues
+## Handoff bridges (say the next name; the next speaker is already standing)
 
-| Cue | Who | Prop |
+| From → to | Bridge line (last sentence) |
+| --- | --- |
+| Bob → Netanya | "Netanya starts where the cloth was a crop." |
+| Netanya → Megan | "Megan follows the hands that sew." |
+| Megan → Ian | "Ian takes it from the shop window." |
+| Ian → Sylvia | "Sylvia follows the pair home." |
+| Sylvia → Yewon | "Yewon follows the pair out of the wardrobe." |
+| Yewon → Hanson | "Hanson brings the thread home." |
+
+## Live beats
+
+| Slide | Who | Beat |
 | --- | --- | --- |
-| Slide 1 | Bob | Holds up the demonstration pair, both knees torn |
-| Slide 3 | Bob | Shows the oversized receipt (front), then passes it along |
-| Every map | Each speaker | Touches their part of the demonstration pair |
-| Rivet close-up | Ian | Unfolds the printed patent 139,121 |
-| "Turn the receipt over" | Hanson | Flips the receipt; the room flips the seat copies |
+| 1 | Bob | Click once to play the 8-second film. Silence until the knees tear |
+| 3 | Bob | "Stand up if you're wearing jeans. Stay standing if you know which country made them." Three seconds, then sit |
+| Before opener | Netanya | Hands up: 100, 1,000 or 3,700 litres? |
+| Usage opener | Ian | "Feel the corner of your front pocket." Two seconds |
+| After opener | Yewon | "Where did your last pair go?" Two seconds |
+| Last slide | Hanson | Callback to who stayed standing; two seconds of silence; "Thank you." |
+
+## Q&A: jump straight to a backup slide
+
+Type the slide number and press Enter (PowerPoint and Google Slides both support this).
+
+| Likely question | Slide |
+| --- | --- |
+| Why levi's? | **58** |
+| Is second-hand trade good for ghana? | **59** |
+| Where was our pair made? | **60** |
+| Cotton and forced labour | **61** |
+| Life-cycle detail | **62** |

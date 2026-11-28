@@ -9,8 +9,9 @@ from pptx import Presentation
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 WPM = 135
 ORDER = ["Bob", "Netanya", "Megan", "Ian", "Sylvia", "Yewon", "Hanson"]
-WINDOWS = {"Bob": (0, 150), "Netanya": (150, 370), "Megan": (370, 580), "Ian": (580, 730), "Sylvia": (730, 880),
-           "Yewon": (880, 1040), "Hanson": (1040, 1200)}
+# v3 run-of-show (target 19:30 including ~50 s of live pauses: film, stand-up, hands-up beats)
+WINDOWS = {"Bob": (0, 180), "Netanya": (180, 410), "Megan": (410, 600), "Ian": (600, 735), "Sylvia": (735, 890),
+           "Yewon": (890, 1040), "Hanson": (1040, 1170)}
 
 
 def mmss(s):
@@ -77,21 +78,51 @@ def main():
         f.write(f"| **Total** | | | **{mmss(tot)}** | | 20:00 (±2:00) |\n\n")
         f.write("""## Run-throughs
 
-1. **Sunday morning, run 1.** Use a stopwatch per speaker and write the real times in the table above. Anyone more than 15 s over cuts from their *Evidence* sentence first, never the qualification.
-2. **Sunday evening, run 2 (target 19:30–20:30).** Full run with the props: the demonstration pair, the receipt and the patent.
-3. **If the talk runs long, cut in this order:** the mills slide (Netanya) → the detail on the harbour slide (Megan) → the text on "Who gets invited in" (Ian) → the first-border slide (Yewon). Never cut a whole section.
-4. **Handoffs.** Each speaker's last sentence names the next speaker. The next speaker is already standing by the demonstration pair.
+1. **Sunday morning, run 1.** One stopwatch per speaker; write the real split next to each window above. Anyone more than 15 s over cuts from their own slide notes, never the qualification ("not shown", "not established").
+2. **Sunday evening, run 2 (target 19:30, never above 21:00).** Full run with the film, the stand-up beat and the demonstration pair.
+3. **Bumpers are 5 seconds.** Openers, maps, close-ups and campaign stills get one sentence each. Ian's four campaign stills: about 5 seconds each, talking straight across the clicks, then land on the audience slide.
+4. **If the talk runs long, cut in this order:** the mills slide (Netanya), the detail on the harbour slide (Megan), the "invited in" slide text (Ian), the first-border slide (Yewon). Never cut a whole section.
+5. **One clicker.** Bob runs the clicker throughout and follows each speaker's cue word, so nobody passes a device.
 
-## Props cues
+## Handoff bridges (say the next name; the next speaker is already standing)
 
-| Cue | Who | Prop |
+| From → to | Bridge line (last sentence) |
+| --- | --- |
+| Bob → Netanya | "Netanya starts where the cloth was a crop." |
+| Netanya → Megan | "Megan follows the hands that sew." |
+| Megan → Ian | "Ian takes it from the shop window." |
+| Ian → Sylvia | "Sylvia follows the pair home." |
+| Sylvia → Yewon | "Yewon follows the pair out of the wardrobe." |
+| Yewon → Hanson | "Hanson brings the thread home." |
+
+## Live beats
+
+| Slide | Who | Beat |
 | --- | --- | --- |
-| Slide 1 | Bob | Holds up the demonstration pair, both knees torn |
-| Slide 3 | Bob | Shows the oversized receipt (front), then passes it along |
-| Every map | Each speaker | Touches their part of the demonstration pair |
-| Rivet close-up | Ian | Unfolds the printed patent 139,121 |
-| "Turn the receipt over" | Hanson | Flips the receipt; the room flips the seat copies |
+| 1 | Bob | Click once to play the 8-second film. Silence until the knees tear |
+| 3 | Bob | "Stand up if you're wearing jeans. Stay standing if you know which country made them." Three seconds, then sit |
+| Before opener | Netanya | Hands up: 100, 1,000 or 3,700 litres? |
+| Usage opener | Ian | "Feel the corner of your front pocket." Two seconds |
+| After opener | Yewon | "Where did your last pair go?" Two seconds |
+| Last slide | Hanson | Callback to who stayed standing; two seconds of silence; "Thank you." |
+
+## Q&A: jump straight to a backup slide
+
+Type the slide number and press Enter (PowerPoint and Google Slides both support this).
+
+| Likely question | Slide |
+| --- | --- |
+BACKUP_ROWS
 """)
+    # backup map for Q&A
+    rp = os.path.join(ROOT, "presentation", "rehearsal.md")
+    txt = open(rp).read()
+    rows_b = []
+    for n, sl in enumerate(prs.slides, 1):
+        for sh in sl.shapes:
+            if sh.has_text_frame and sh.text_frame.text.upper().startswith("BACKUP · "):
+                rows_b.append(f"| {sh.text_frame.text.split('·', 1)[1].strip().capitalize()} | **{n}** |")
+    open(rp, "w").write(txt.replace("BACKUP_ROWS", "\n".join(rows_b)))
     for sp, n, w, secs, budget, a, b in summary:
         print(f"{sp:8s} slides {n:2d} words {w:4d} est {mmss(secs)} budget {mmss(budget)}")
     print("total", mmss(sum(x[3] for x in summary)))

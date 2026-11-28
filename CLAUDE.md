@@ -8,13 +8,13 @@ The bar is **exceptional, human-directed visual design, not generic AI aesthetic
 2. **Art direction:** a design system (tokens, type scale, grid, light and ground), a moodboard, and a storyboard or asset inventory in which **every image has a written narrative purpose**, before any final generation.
 3. **Generation:** the OpenAI Images API through the network secret (never handle or commit keys). The model is `gpt-image-2.6-sunburst`, with `quality=max` + `complexity=high` for finals and lower quality for drafts. Pass **real reference images** to `/v1/images/edits`, edit inside masked windows, and composite components in code.
 4. **QA:** inspect every image at full size and in 100% crops. Reject generic AI looks, wrong anatomy, inaccurate objects, inconsistent style and artifacts. Compare against the references, fix one weakness at a time with targeted edits, and log every take and its cost.
-5. **Implementation:** images support the document; typography, navigation, labels and charts stay native and editable. Keep masters at full resolution and export optimised derivatives. Credit real images, tag generated ones, and protect client material.
+5. **Implementation:** images support the document; typography, navigation, labels and charts stay native and editable. Keep masters at full resolution and export optimised derivatives. Credit real images, disclose generated ones (in this project: one statement on the credits slide and in the methodology report, decided by Bob on 28 Nov), and protect client material.
 
 **Portability:** the skill folder is self-contained. Copy `.claude/skills/premium-visual-production/` into another repository's `.claude/skills/`, or into `~/.claude/skills/` to use it everywhere.
 
 ## This repository: *Teach Me Destructed* (GHAD2001 Group 4, HKU)
 
-A 20-minute talk (Monday 30 Nov 2026) and a 1,500-word methodology report (due 4 Dec) on one product: Levi's 501 Original "Teach Me Destructed", **PC9 005013599**. The concept is **the anatomy of one pair**: one master photograph of the pair is the table of contents. Left = Before, right = Usage, bottom = After, the whole pair = Conclusion. A code-drawn red thread joins the parts in talk order.
+A 20-minute talk (Monday 30 Nov 2026) and a 1,500-word methodology report (due 4 Dec) on one product: Levi's 501 Original "Teach Me Destructed", **PC9 005013599**. The concept is **the anatomy of one pair**: one master photograph of the classic 501 (`assets/anatomy/H1-map.png`) is the table of contents, and our pair, "Teach Me Destructed" (`M0.png`), is the special version. An 8-second film (`assets/film/hook-film.mp4`) turns one into the other in the cold open. Left = Before, right = Usage, bottom = After, the whole pair = Conclusion. A code-drawn red thread joins the parts in talk order.
 
 **Rebuild everything:**
 ```bash
@@ -36,7 +36,7 @@ python3 tools/props.py            # print props (receipt, seat copies, care labe
 | `research/claim-ledger.csv` | Every number on a slide, with its source, scale, method, limits and counterpoint |
 
 **Non-negotiables:**
-- Every evidence slide carries a scale tag (THIS PAIR / THIS BRAND / THIS SECTOR). A generated image carries GENERATED.
+- Every evidence slide carries a scale tag (THIS PAIR / THIS BRAND / THIS SECTOR), set as a quiet small-caps line. Generated images are disclosed once, on the credits slide and in the methodology report, not tagged on each slide.
 - Real places, people, news and documents are never generated.
 - Headlines state findings.
 - Red is reserved for the thread, open questions and harms.

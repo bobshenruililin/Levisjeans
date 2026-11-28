@@ -21,11 +21,11 @@ FRONT = [
 BACK_TITLE = "WHO PAID FOR THE REST?"
 BACK = [  # (key, what it cost, who should pay)
     ("LUNGS", "71 of 74 sandblasters sick", "Brands pay for dust extraction"),
-    ("RIVER", "Metals in 17 of 21 samples", "Dye houses clean their water"),
+    ("RIVER", "Metals in 17 of 21 samples", "Brands fund wastewater treatment"),
     ("WAGES", "This pair = 1⅓ months' pay", "Injury insurance for every worker"),
     ("DRAINS", "4 in 10 garments become waste", "Fees follow the clothes"),
 ]
-BACK_LINE = "If value can travel across borders, why shouldn't responsibility?"
+BACK_LINE = "BALANCE DUE: NOT YET ACCOUNTED FOR"
 BACK_SOURCES = "Akgun 2015 · Greenpeace 2010 · ILO 2024, HK Labour Dept 2026 · The Or Foundation (advocacy)"
 
 

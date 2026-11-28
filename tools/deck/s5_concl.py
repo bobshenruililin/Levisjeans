@@ -11,13 +11,11 @@ QUESTIONS = ["What role does globalisation play in this pair?",
 
 
 def build(prs):
-    opener(prs, "concl", "05", "Conclusion & suggestions", QUESTIONS, "HANSON", note="""HANSON · 17:20–17:27 · opener · about 15 words
-To conclude: what globalisation does to this pair, and what should change.""")
-
-    # ---------------------------------------------------------------- the whole pair returns
-    map_slide(prs, "m-concl-all", lit="all", upto=11, labels="sections", note="""HANSON · 17:27–17:40 · map · about 30 words
-[Hold up the whole demonstration pair.]
-Here is the whole pair again. The red thread has joined every part, and it ends where it began: at the tag, the record, with the people who make decisions.""")
+    opener(prs, "concl", "05", "Conclusion & suggestions", QUESTIONS, "Hanson",
+           question="The thread has joined every part. It ends where it began: at the record.",
+           mapargs=dict(name="m-concl-all", lit="all", upto=11),
+           note="""HANSON · 17:20–17:35 · opener · about 35 words
+To conclude: what globalisation does to this pair, and what should change. [Hold up the whole demonstration pair.] The red thread has joined every part, and it ends where it began: at the tag, the record, with the people who make decisions.""")
 
     # ---------------------------------------------------------------- the paradox
     s = blank(prs, PAPER)
@@ -30,16 +28,16 @@ Here is the whole pair again. The red thread has joined every part, and it ends 
         for j, it in enumerate(items):
             text(s, x, 2.65 + j * 0.58, 3.3, 0.55, it, size=28, font=HEAD, color=col)
     mono(s, 8.05, 2.25, 4.7, 0.3, "THE COURSE'S FLOWS THIS PAIR CROSSES", size=12, color=INK2, bold=True, track=0.8)
-    flows = [("PATHOGENS", "silica and TB; cholera from blocked drains"), ("IDEAS", "the rivet, the look, the campaigns"),
+    flows = [("PATHOGENS", "TB raised by silica; cholera"), ("IDEAS", "the rivet, the look, the ads"),
              ("HEALTH KNOWLEDGE", "a study with no row for lungs"), ("ACCOUNTABILITY", "records, accords, signatures"),
-             ("POLLUTION", "river metals, ship fuel, waste"), ("MIGRATION", "trainees to Busan; porters in Accra")]
+             ("POLLUTION", "river metals, ship fuel, waste"), ("MIGRATION", "Busan trainees; Accra porters")]
     for j, (k, v) in enumerate(flows):
         y = 2.62 + j * 0.5
         tag(s, 8.05, y, k, size=10, color=INK)
-        text(s, 10.35, y + 0.02, 2.5, 0.5, v, size=13, color=INK2, spacing=1.0)
+        text(s, 10.3, y + 0.03, 2.5, 0.5, v, size=12, color=INK2, spacing=1.0)
     text(s, 8.05, 5.68, 4.7, 0.4, "Food: not crossed. We did not force it.", size=13, color=MUTE)
     notes(s, """HANSON · 17:40–18:25 · slide · about 90 words
-Think of two people whose lives changed because a company could place an order abroad. A girl near Dhaka stayed in school because literacy got her a factory job. A buyer in Hong Kong built a career organising production far beyond the harbour. Those gains are real. The same order drew water from dry places, put dust in someone's lungs and left cloth in Accra's drains. That is the paradox in these jeans. The price, the look, the jobs and the ideas travel easily. The record, the say and the fees do not. The pair crosses six of the course's seven flows. It does not cross food, and we did not force it.
+Think of two people whose lives changed because a company could order abroad: a girl near Dhaka who stayed in school, and a Hong Kong buyer who built a career organising production. Those gains are real. The same order drew water from dry places, put dust in lungs and left cloth in Accra's drains. The price, the look, the jobs and the ideas travel easily. The record, the say and the fees do not.
 
 Evidence: synthesis of the case studies above; locations explain mechanisms and do not reconstruct one itinerary for style 005013599.""")
 
@@ -50,9 +48,9 @@ Evidence: synthesis of the case studies above; locations explain mechanisms and 
     headline(s, "Three decisions, each with someone who pays, someone who checks and a number.", w=11.6, h=1.3)
     cols = ["DECISION", "WHO PAYS", "WHO CHECKS", "THE MEASURE"]
     cw = [4.1, 2.35, 2.6, 3.05]
-    rows = [["Link every style code to its production sites, and fund dust and fume extraction.", "Brand buyers",
-             "EU product passport; workers who can see the air readings", "Share of styles with a site record; exposure readings published"],
-            ["Make injury insurance a national right in Bangladesh, with binding inspections.", "Employers and brands, by contribution",
+    rows = [["Link each style code to its sites; fund extraction and wastewater treatment.", "Brand buyers",
+             "EU product passport; workers who can see the readings", "Styles with a site record; air and effluent readings published"],
+            ["Make injury insurance a national right in Bangladesh, with binding inspections.", "Employers and brands",
              "The Accord's inspectors; the ILO", "What households still pay out of pocket"],
             ["Make producer schemes pay the cities that receive used clothes.", "Producers, through EPR fees",
              "Receiving cities with traders' associations", "Tonnes reaching a second wearer; residue safely handled"]]
@@ -61,31 +59,30 @@ Evidence: synthesis of the case studies above; locations explain mechanisms and 
         mono(s, x, 2.1, cw[j] - 0.15, 0.3, c, size=11, color=(RED if j == 3 else INK2), bold=True, track=0.8)
         x += cw[j]
     for i, r in enumerate(rows):
-        y = 2.5 + i * 1.22
+        y = 2.5 + i * 1.3
         line(s, MX, y - 0.06, MX + sum(cw), y - 0.06, color=HAIR, lw=0.5)
         x = MX
         for j, cell in enumerate(r):
-            text(s, x, y + 0.04, cw[j] - 0.2, 1.15, cell, size=(18 if j == 0 else 15), color=(INK if j in (0, 3) else INK2),
+            text(s, x, y + 0.04, cw[j] - 0.2, 1.2, cell, size=(17 if j == 0 else 14), color=(INK if j in (0, 3) else INK2),
                  spacing=1.05, font=(HEAD if j == 0 else BODY))
             x += cw[j]
     notes(s, """HANSON · 18:25–19:20 · slide · about 115 words
-So, three decisions, and for each one somebody who pays, somebody who checks and a number. First: brands should pay to link every style code to the sites that made it, and pay for extraction on finishing machines. Europe's planned product passports can carry that record, and workers should see the air readings after the installer leaves. Second: Bangladesh can make injury insurance a national right, alongside binding inspections. Measure what households still pay for care. Third: producer fees should reach the cities that receive our clothes. Count how many pairs actually reach a second wearer, and what happens to the rest. A sorter in Accra should be able to trace a payment as easily as we trace a parcel.
+So, three decisions, each with somebody who pays, somebody who checks and a number. First: brands pay to link every style code to its factories, and pay for extraction and wastewater treatment; Europe's product passport can carry the record, and workers should see the readings. Second: Bangladesh makes injury insurance a national right, with binding inspections; measure what households still pay. Third: producer fees reach the cities that receive our clothes; count the pairs that reach a second wearer.
 
 Evidence: EC indicative timetable for the textile Digital Product Passport delegated act (target 2027); dates of application depend on the rule. ILO technical brief: national Employment Injury Scheme planned July 2027. Directive (EU) 2025/1892 EPR by 17 Apr 2028 with no destination-country transfer. ARC (Sept 2026) shows a voluntary pilot exists. These are recommendations; costs not estimated.""")
 
     # ---------------------------------------------------------------- turn it over
     s = blank(prs, PAPER)
-    frame(s, "concl", H, "sector", part="all", sources="Back of the illustrative receipt: Akgun et al. 2015 · Greenpeace 2010 · ILO 2024 / HK Labour Dept 2026 · The Or Foundation (advocacy) estimate")
-    headline(s, "Turn the receipt over.", w=6.5, h=1.0, size=44)
-    text(s, MX, 1.95, 6.3, 2.0, "Each person in this talk now has a record they could question, and someone who should answer.",
+    frame(s, "concl", H, "sector", part="all", sources="Akgun et al. 2015 · Greenpeace 2010 · ILO 2024 / HK Labour Dept 2026 · The Or Foundation (advocacy) estimate")
+    headline(s, "The price tag paid for the jeans. Who paid for the rest?", w=6.3, h=2.0, size=40)
+    text(s, MX, 2.75, 6.1, 2.0, "Each harm in this talk now has a record someone could question, and someone who should answer it.",
          size=BODYPT, color=INK2, spacing=1.12)
     import receipt
     receipt.draw(s, "back", 7.15, 0.75, 5.6, 6.0)
     notes(s, """HANSON · 19:20–19:45 · slide · about 55 words
-[Take Bob's receipt and turn it over to the room.]
-Turn the receipt over. On the back is everything the front could not price: the lungs, the river, the wage and the drains, and next to each, who should fix it. Each person in this talk now has a record they could question, and someone who should answer.
+The price tag paid for the jeans. Who paid for the rest? The lungs, the river, the wage and the drains, and next to each, who should fix it: the three decisions you just heard. Each harm now has a record someone could question, and someone who should answer it.
 
-[If seat receipts were handed out: "Turn yours over too."]""")
+[Optional prop: hold up the printed receipt and turn it over.]""")
 
     # ---------------------------------------------------------------- the last line
     s = blank(prs, INDIGO)
@@ -95,6 +92,6 @@ Turn the receipt over. On the back is everything the front could not price: the 
     mono(s, MX, 6.7, 8, 0.3, "GHAD2001 · GROUP 4 · BOB · NETANYA · MEGAN · IAN · SYLVIA · YEWON · HANSON", size=11,
          color=FADED, track=0.8)
     notes(s, """HANSON · 19:45–20:00 · close · about 30 words
-At the start Bob asked you to read your label. It said "Made in", and almost nothing else. If value can travel across borders, why shouldn't responsibility?
+At the start, Bob asked who knew which country made their jeans. Almost nobody stayed standing. That is the problem in one room: the label says "Made in", and almost nothing else. If value can travel across borders, why shouldn't responsibility?
 
 [Stop. Hold the silence. Then: "Thank you."]""")

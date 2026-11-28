@@ -20,7 +20,7 @@ CROP = (0, -PY0 / PH, 0, (PY0 + PH - SH) / PH)
 
 
 def photo_path():
-    for c in ("composite.png", "M0.png"):
+    for c in ("H1-map.png", "composite.png", "M0.png"):
         p = A("assets", "anatomy", c)
         if os.path.exists(p):
             return p
@@ -82,7 +82,7 @@ def region_mask(lit):
     return m.filter(ImageFilter.GaussianBlur(int(g.cm(1.6) * OS)))
 
 
-def render_overlay(name, lit="all", upto=None, current=None, frame_part=None, dim=0.74, dim_soft=None):
+def render_overlay(name, lit="all", upto=None, current=None, frame_part=None, dim=0.0, dim_soft=None):
     """Transparent PNG matching the photo frame.
     lit: region key(s) or 'all'; upto: index in g.THREAD the red thread reaches;
     current: part id ringed in red; frame_part: draw a hairline crop frame for the cut-zoom."""
@@ -90,12 +90,12 @@ def render_overlay(name, lit="all", upto=None, current=None, frame_part=None, di
     ov = Image.new("RGBA", (w * 2, h * 2), (0, 0, 0, 0))          # supersample x2
     S2 = OS * 2
     # dimming
-    if lit != "all":
-        m = region_mask(lit).resize((w * 2, h * 2))
+    if lit != "all" and dim > 0:          # v3: off; the dark classic pair reads as faded when dimmed
+        m = region_mask(lit).resize((w * 2, h * 2)).filter(ImageFilter.GaussianBlur(70))
         a = int(255 * dim)
         inv = Image.eval(m, lambda v: int(a * (1 - v / 255)))
         if dim_soft:                                               # partially lit side
-            m2 = region_mask(dim_soft).resize((w * 2, h * 2))
+            m2 = region_mask(dim_soft).resize((w * 2, h * 2)).filter(ImageFilter.GaussianBlur(70))
             inv = Image.composite(Image.eval(m, lambda v: int(a * 0.55 * (1 - v / 255))), inv, m2)
         paper = Image.new("RGBA", (w * 2, h * 2), PAPER + (255,))
         paper.putalpha(inv)
@@ -105,7 +105,8 @@ def render_overlay(name, lit="all", upto=None, current=None, frame_part=None, di
     if upto is not None and upto >= 1:
         pts = [g.point(k) for k in g.THREAD[: upto + 1]]
         curve = [(x * S2, y * S2) for x, y in pts]          # taut thread between pins
-        d.line(curve, fill=RED + (255,), width=int(9 * S2 / OS * 0.5), joint="curve")
+        d.line(curve, fill=WHITE + (235,), width=int(17 * S2 / OS * 0.5), joint="curve")   # halo: visible on indigo
+        d.line(curve, fill=RED + (255,), width=int(10 * S2 / OS * 0.5), joint="curve")
     # rivet dots on visited anchors
     if upto is not None:
         seen = []
@@ -115,10 +116,11 @@ def render_overlay(name, lit="all", upto=None, current=None, frame_part=None, di
                 continue
             seen.append((x, y))
             r = 34 * S2
-            d.ellipse([x * S2 - r, y * S2 - r, x * S2 + r, y * S2 + r], fill=COPPER + (255,), outline=(90, 50, 22, 255), width=int(6 * S2))
+            d.ellipse([x * S2 - r, y * S2 - r, x * S2 + r, y * S2 + r], fill=COPPER + (255,), outline=WHITE + (255,), width=int(7 * S2))
     if current:
         x, y = g.PART[current]["anchor"]
         r = 78 * S2
+        d.ellipse([x * S2 - r - 6 * S2, y * S2 - r - 6 * S2, x * S2 + r + 6 * S2, y * S2 + r + 6 * S2], outline=WHITE + (235,), width=int(8 * S2))
         d.ellipse([x * S2 - r, y * S2 - r, x * S2 + r, y * S2 + r], outline=RED + (255,), width=int(10 * S2))
     if frame_part:
         x0, y0, x1, y1 = g.PART[frame_part]["region"]
@@ -133,9 +135,9 @@ def render_overlay(name, lit="all", upto=None, current=None, frame_part=None, di
 LABEL_POS = {   # section labels on the overview map: (x, y) of tag, anchor key
     "intro":  ((0.6, 0.62), "tag"),
     "before": ((0.6, 3.05), "knee"),
-    "usage":  ((10.05, 2.25), "culture"),
+    "usage":  ((9.55, 2.25), "culture"),
     "after":  ((0.6, 6.45), "hemL"),
-    "concl":  ((10.05, 6.45), "hemR"),
+    "concl":  ((9.55, 6.45), "hemR"),
 }
 SEC_LABEL = {"intro": "01 INTRODUCTION", "before": "02 BEFORE CONSUMPTION", "usage": "03 USAGE & CONSUMPTION",
              "after": "04 AFTER CONSUMPTION", "concl": "05 CONCLUSION"}
@@ -147,13 +149,10 @@ PART_LABEL = {
 }
 
 
-def place_photo(slide, overlay):
-    image(slide, photo_path(), PX0, 0, w=PW, h=SH, crop=CROP)
-    image(slide, overlay, PX0, 0, w=PW, h=SH, crop=CROP)
-    if is_placeholder():
-        mono(slide, PX0 + 0.1, 7.18, PW, 0.25, "PLACEHOLDER DRAWING · REPLACED BY M0 COMPOSITE", size=9, color=MUTE)
-    else:
-        mono(slide, PX0 + PW - 1.6, 7.18, 1.45, 0.22, "GENERATED", size=8, color=RED, align="r", bold=True, track=0.8)
+def place_photo(slide, overlay, px0=None):
+    x = PX0 if px0 is None else px0
+    image(slide, photo_path(), x, 0, w=PW, h=SH, crop=CROP)
+    image(slide, overlay, x, 0, w=PW, h=SH, crop=CROP)
 
 
 def leader(slide, tag_box, anchor_key, active=True):
@@ -179,7 +178,7 @@ def section_labels(slide, lit=None, which=None):
 def part_label(slide, part, side=None):
     ax, ay = to_slide(*g.PART[part]["anchor"])
     lab = PART_LABEL[part]
-    w = len(lab) * (13 / 72 * 0.62) * 1.05 + 0.42
+    w = len(lab) * (13 / 72 * 0.74) * 1.05 + 0.42
     if side is None:
         side = "l" if ax < SW / 2 else "r"
     x = (PX0 - 0.25 - w) if side == "l" else (PX0 + PW + 0.25)

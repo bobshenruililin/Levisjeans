@@ -1,10 +1,10 @@
 # Sylvia: speaker notes
 
-Target window **12:10–14:40** (150 s). Script: **335 words ≈ 2:28** at 135 wpm.
+Target window **12:15–14:50** (155 s). Script: **340 words ≈ 2:31** at 135 wpm.
 
 Read the spoken part aloud with a stopwatch. Keep the content; change the wording to your own voice. Square brackets are actions, not words to say. The *Evidence* paragraph is for Q&A and is not read out.
 
-## Slide 38
+## Slide 37
 
 > SYLVIA · 12:10–12:20 · map · about 20 words
 
@@ -13,7 +13,7 @@ The thread runs past the look to the care label. Where could you dry a soaking p
 
 [Pause two seconds.]
 
-## Slide 39
+## Slide 38
 
 > SYLVIA · 12:20–12:35 · close-up · about 35 words
 
@@ -22,7 +22,7 @@ The Hong Kong page for our pair says two things. "Wash your jeans once every ten
 
 *Evidence:* levi.com.hk listing for PC9 005013599, Composition & Care, read 28 Nov 2026: "Wash your jeans once every 10 wears at most; this increases their lifespan and saves natural resources. Machine wash cold, Do not bleach, Tumble dry medium, Hot iron if needed…". Close-up is GENERATED.
 
-## Slide 40
+## Slide 39
 
 > SYLVIA · 12:35–13:10 · slide · about 70 words
 
@@ -31,7 +31,7 @@ In Levi's own survey, fewer than one in five Americans line-dried their jeans; i
 
 *Evidence:* LCA 2015 consumer survey (US, UK/France, China). The draft lists US 18%; UK/France and China 68% and 88% (VERIFY which is which in the PDF before stating exact figures; slide says "most"). HKO 1991–2020 normal: annual mean RH ≈ 78%. 2021 Census: median per-capita floor area ≈ 16 m². WHO (2009) Guidelines for indoor air quality: dampness and mould → respiratory symptoms, asthma. Scale: BRAND (survey), SECTOR (housing and health).
 
-## Slide 41
+## Slide 40
 
 > SYLVIA · 13:10–13:35 · slide · about 50 words
 
@@ -40,23 +40,23 @@ The most immediate health effect sits against the skin. In one study, buttons on
 
 *Evidence:* Suneja et al. (2007): 16% of 62 pairs (10 of 62) nickel-positive by dimethylglyoxime test (some studies report ~10%). Athey et al. (2020): ~50,000 microfibres per wash of a new pair; indigo denim ≈ 20% of microfibres in sediments from the Great Lakes region and up to the Canadian Arctic Archipelago (Arctic samples). No health effect measured. Scale: SECTOR.
 
-## Slide 42
+## Slide 41
 
 > SYLVIA · 13:35–13:42 · map · about 15 words
 
 [Touch the front pocket where a wallet sits.]
 The thread ends this side at the wallet. Who can afford to consume sustainably?
 
-## Slide 43
+## Slide 42
 
 > SYLVIA · 13:42–14:05 · slide · about 50 words
 
-Our pair listed at eleven hundred and ninety-nine dollars. Wear it a hundred times and each wear costs twelve dollars. But the till wants all of it today. For a student juggling fares, lunch and rent, a durable pair is a saving only if you can pay up front. When friends keep posting new looks, the next purchase comes sooner.
+Take the full list price, before the clearance sale: eleven hundred and ninety-nine dollars. Wear it a hundred times and each wear costs twelve dollars. But the till wants all of it today. For a student juggling fares, lunch and rent, a durable pair is a saving only if you can pay up front. When friends keep posting new looks, the next purchase comes sooner.
 
 
 *Evidence:* list price HK$1,199 (levi.com.hk, 28 Nov 2026; cleared at HK$199, 83% off, sold out). HK$1,199/30 ≈ HK$40; /100 ≈ HK$12. Excludes laundering, repair and resale value. Scale: THIS PAIR.
 
-## Slide 44
+## Slide 43
 
 > SYLVIA · 14:05–14:40 · slide · about 70 words
 

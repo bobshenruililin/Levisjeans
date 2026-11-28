@@ -1,23 +1,16 @@
 # Netanya: speaker notes
 
-Target window **2:30–6:10** (220 s). Script: **493 words ≈ 3:39** at 135 wpm.
+Target window **3:00–6:50** (230 s). Script: **508 words ≈ 3:45** at 135 wpm.
 
 Read the spoken part aloud with a stopwatch. Keep the content; change the wording to your own voice. Square brackets are actions, not words to say. The *Evidence* paragraph is for Q&A and is not read out.
 
-## Slide 8
-
-> NETANYA · 2:30–2:38 · opener · about 15 words
-
-Before consumption: what the pair is made from, where, how, and who pays for it.
-
-[No pause. Cut to the map.]
-
 ## Slide 9
 
-> NETANYA · 2:38–2:48 · map · about 20 words
+> NETANYA · 2:50–3:05 · opener · about 35 words
 
-[Touch the waistband of the demonstration pair.]
-The red thread leaves the tag and goes to the cotton. Where do the environmental costs of a pair of jeans start?
+Before consumption: what the pair is made from, where, and who pays for it. The red thread leaves the tag for the cotton. Hands up: how much water does one pair use? A hundred litres? A thousand? Three thousand seven hundred?
+
+[Three seconds for hands. The answer is on the next-but-one slide.]
 
 ## Slide 10
 
@@ -30,12 +23,12 @@ A pair of jeans begins as a crop. At each stage we ask five questions: what move
 
 ## Slide 11
 
-> NETANYA · 3:05–3:35 · slide · about 65 words
+> NETANYA · 3:20–3:50 · slide · about 65 words
 
-In Levi's own life-cycle study, one modelled 501 used about three thousand seven hundred litres of water. Two thirds of it was used growing the cotton: about four weeks of a Hong Kong resident's household water. But litres mislead. A litre of rain in a wet field is not a litre taken from a river a town drinks from. What matters is local scarcity.
+The answer: about three thousand seven hundred and eighty litres, in Levi's own life-cycle study of one modelled 501. Two thirds of it is used growing the cotton: nineteen days of a Hong Kong resident's household water. But litres mislead. A litre of rain in a wet field is not a litre taken from a river a town drinks from. What matters is local scarcity.
 
 
-*Evidence:* LCA 2015 (Levi Strauss & Co. with Industrial Ecology Consultants; ISO 14040/44): fibre 2,565 of 3,781 L (68%); consumer care 23%; other stages about 9%. Modelled medium-stonewash 501 with historical sourcing assumptions, not our code. HK household fresh water ≈ 133 L per person per day (WSD 2024/25): 3,781 / 133 ≈ 28 days. Company-reported (FY2021): 95% of Levi's cotton was Better Cotton, organic or recycled; that is a sourcing programme, not a measured outcome for water. Scale: THIS BRAND.
+*Evidence:* LCA 2015 (Levi Strauss & Co. with Industrial Ecology Consultants; ISO 14040/44): fibre 2,565 of 3,781 L (68%); consumer care 23%; other stages about 9%. Modelled medium-stonewash 501 with historical sourcing assumptions, not our code. HK household fresh water ≈ 133.8 L per person per day (WSD 2024/25): cotton 2,565 / 133.8 ≈ 19 days; whole life 3,781 / 133.8 ≈ 28 days. Company-reported (FY2021): 95% of Levi's cotton was Better Cotton, organic or recycled; that is a sourcing programme, not a measured outcome for water. Scale: THIS BRAND.
 
 ## Slide 12
 
@@ -66,16 +59,16 @@ The fibre label says one hundred per cent cotton. It leaves out copper and zinc 
 
 ## Slide 15
 
-> NETANYA · 4:40–4:46 · map · about 15 words
+> NETANYA · 4:40–4:48 · map · about 20 words
 
 [Touch the torn knee of the demonstration pair.]
-The thread drops to the knee. How does a shopper's taste become a worker's exposure?
+The thread drops to the knee. Our pair is the special version: the same 501, ripped at the factory.
 
 ## Slide 16
 
-> NETANYA · 4:46–4:58 · close-up · about 30 words
+> NETANYA · 4:48–5:00 · close-up · about 30 words
 
-The worn look is made in a factory. Before anyone wore these jeans, someone scraped, sprayed or burned this tear into them. The cheapest way was sandblasting.
+Every rip on a new pair was made by a worker, not by wear. Before anyone wore these jeans, someone scraped, sprayed or burned this tear into them. The cheapest way was sandblasting.
 
 
 *Evidence:* GENERATED close-up. The finishing method for our code is not disclosed.
