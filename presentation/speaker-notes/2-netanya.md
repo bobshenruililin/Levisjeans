@@ -1,6 +1,6 @@
 # Netanya: speaker notes
 
-Target window **3:00–6:50** (230 s). Script: **508 words ≈ 3:45** at 135 wpm.
+Target window **3:10–7:00** (230 s). Script: **508 words ≈ 3:45** at 135 wpm.
 
 Read the spoken part aloud with a stopwatch. Keep the content; change the wording to your own voice. Square brackets are actions, not words to say. The *Evidence* paragraph is for Q&A and is not read out.
 

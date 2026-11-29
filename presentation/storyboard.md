@@ -2,7 +2,7 @@
 
 | # | Speaker | Words | On screen (longest text) |
 | --- | --- | --- | --- |
-| 1 | Bob | 11 |  |
+| 1 | Bob |  |  |
 | 2 | Bob | 47 | The global life of one pair of Levi's 501s, from cotton field to landfill. |
 | 3 | Bob | 36 | Stay standing if you know which country made them. |
 | 4 | Bob | 65 | levi.com.hk: search "destructed", 28 Nov 2026 · our pair: PC9 005013599 listing, read 28 Nov 2026 |
@@ -37,7 +37,7 @@
 | 33 | Ian | 9 | 2024 · LEVI'S 'REIIMAGINE' · BEYONCÉ · LEVI STRAUSS & CO. VIA HYPEBEAST |
 | 34 | Ian | 9 | 2026 · ROSÉ × LEVI'S · LEVI STRAUSS & CO. VIA ELLE SINGAPORE |
 | 35 | Ian | 8 | 2025 · ALIA BHATT · LEVI STRAUSS & CO. VIA PR NEWSWIRE |
-| 36 | Ian | 85 | LS&Co. campaign releases 2024–26 · POPBEE (2026) · WHO (2023) Commercial determinants of health · Gilmore et a |
+| 36 | Ian | 85 | LS&Co. campaign releases 2024–26 · Marketing-Interactive (2026) · WHO (2023) Commercial determinants of health |
 | 37 | Sylvia | 20 | Where could you dry a soaking pair tonight? |
 | 38 | Sylvia | 38 | “Wash your jeans once every 10 wears at most.” |
 | 39 | Sylvia | 74 | LS&Co. (2015) Life Cycle of a Jean, consumer survey · HK Observatory normals 1991–2020 · 2021 Census · WHO (20 |
@@ -50,17 +50,18 @@
 | 46 | Yewon | 60 | HK EPD, Monitoring of Solid Waste in Hong Kong: Waste Statistics for 2024 (Dec 2025), Plates 3.3 and 3.6 · C&S |
 | 47 | Yewon | 60 | European Environment Agency, Circularity Metrics Lab: EU export of used textiles (modified 14 Apr 2026), data  |
 | 48 | Yewon | 71 | Photos: Bella Webb; Julius Tornyi / Vogue Business (4 Dec 2025) · The Or Foundation (advocacy) estimates · Atm |
-| 49 | Yewon | 72 | Directive (EU) 2025/1892, Art. 22a–22d (in force 16 Oct 2025) · Circle Economy / Apparel Recovery Coalition, 2 |
+| 49 | Yewon | 72 | Directive (EU) 2025/1892, Art. 22a–22d (in force 16 Oct 2025) · Ghana News Agency / B&FT, Apparel Recovery Coa |
 | 50 | Hanson | 36 | What role does globalisation play in this pair? What is its global impact on health and society? What should c |
 | 51 | Hanson | 74 | Globalisation moved the value of this pair easily, and its costs almost without a record. |
-| 52 | Hanson | 79 | EC textile Digital Product Passport (target 2027) · ILO technical brief, national EIS (July 2027) · Directive  |
+| 52 | Hanson | 79 | EC textile Digital Product Passport (target 2027) · ILO guidance note (2025): national EIS by 2027 · Directive |
 | 53 | Hanson | 50 | Akgun et al. 2015 · Greenpeace 2010 · ILO 2024 / HK Labour Dept 2026 · The Or Foundation (advocacy) estimate |
 | 54 | Hanson | 41 | GHAD2001 · GROUP 4 · BOB · NETANYA · MEGAN · IAN · SYLVIA · YEWON · HANSON |
-| 55 | - |  | Crighton, E. J., Barwin, L., Small, I. & Upshur, R. (2011). What have we learned? Children's health and the en |
-| 56 | - |  | HK EPD (2025). Monitoring of Solid Waste in Hong Kong: Waste Statistics for 2024. HK Labour Department (2026). |
-| 57 | - |  | Suneja, T., Flanagan, K. H. & Glaser, D. A. (2007). Blue-jean button nickel. Dermatitis 18(4), 208–211. The Or |
-| 58 | - |  | 500+ Tier 1 facilities named; 2021 coverage 99.5% Tier 1, 94% Tier 2 (different denominators). |
-| 59 | - |  | The Or Foundation · Brooks (2015) Clothing Poverty · GNA / BFT reports on ARC launch, Sept–Oct 2026 |
-| 60 | - |  | HK listing: no origin. US listing (10 Nov 2026): Made in China. No EU/France record for 00501-3599. |
-| 61 | - |  | Human Rights Watch reports coercion of cotton and wheat farmers under state targets. |
-| 62 | - |  | care 12.5 · fabric 9.0 · transport/retail 3.8 · fibre 2.9 · cut/sew/finish 2.6 · sundries 1.7 · end of life 0. |
+| 55 | - |  | Ahmed, S. et al. (2020). Do employer-sponsored health insurance schemes affect the utilisation of medically tr |
+| 56 | - |  | Human Rights Watch (2026). 'Farmers have no freedom': cotton and wheat farmers in Uzbekistan. https://www.hrw. |
+| 57 | - |  | Levi's Hong Kong (2026). Levi's Men's 501 Original Jeans, PC9 005013599 'Teach Me Destructed'. https://levi.co |
+| 58 | - |  | OECD (2018). Due Diligence Guidance for Responsible Supply Chains in the Garment and Footwear Sector. https:// |
+| 59 | - |  | 500+ Tier 1 facilities named; 2021 coverage 99.5% Tier 1, 94% Tier 2 (different denominators). |
+| 60 | - |  | The Or Foundation · Brooks (2015) Clothing Poverty · GNA / B&FT reports on the ARC launch, Oct 2026 |
+| 61 | - |  | HK listing: no origin. US listing (10 Nov 2026): Made in China. No EU/France record for 00501-3599. |
+| 62 | - |  | Human Rights Watch reports coercion of cotton and wheat farmers under state targets. |
+| 63 | - |  | care 12.5 · fabric 9.0 · transport/retail 3.8 · fibre 2.9 · cut/sew/finish 2.6 · sundries 1.7 · end of life 0. |

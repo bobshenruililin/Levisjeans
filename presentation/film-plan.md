@@ -97,6 +97,30 @@ The edit then trims and speed-ramps each video to its 2 seconds.
 - **Generation:** four variations; I pick the best and align the cuts to its detected beats.
 - **Licensing:** original music, so there's nothing to license and nothing copied (no "Launderette" song).
 
+## 5b. Sound design: every sound tells the eye where to look
+
+**Grid:** 120 BPM at 24 fps = **12 frames per beat**. Every cut, flash and hit sits on that grid.
+
+**Three layers:**
+1. **Music bed:** the ElevenLabs cue above.
+2. **Foley:** each Seedance clip's own synced audio (needle strikes, laser hiss, snapping threads), prompted per shot.
+3. **Designed sounds**, made in code so they land on the exact frame: whooshes on camera moves, sub-hits on hard cuts, camera-flash pops on the culture beat, a reverse swell into the last note.
+
+**Mix:** the music ducks about 6 dB under each Foley hit. Loudness is −16 LUFS with a −1 dB true peak. The last note rings out over 0.5 s of silence, and Bob speaks into that silence.
+
+| # | Frames | Eye goes to | Music | Foley (from the clip) | Designed sound |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 0–48 | Fibres like grass, then the rivet "sunrise" | Low warm drone; heartbeat kick enters at frame 24 | Air moving through fibres, tiny and close | A high glass shimmer exactly when the rivet catches the light (frame 40) |
+| 2 | 48–96 | The water glinting in the channels, then one boll | Kick on every beat | Open-field breeze, a trickle of water as the channel glints | Soft rising air into the white-out (frames 84–96) |
+| 3 | 96–144 | The needle and the fingertips | Tight 16th-note ticks | Machine motor hum; two needle thunks on beats (frames 108, 132) | — |
+| 4 | 144–192 | The beam point, the fading trail, the tear | Riser and bass swell | Laser hiss tracking the beam, crackle, three thread snaps as the tear opens (frames 176, 182, 188) | A sub-hit on the hard cut (frame 144) |
+| 5 | 192–216 | Through the hole, toward the glint | Near-silence (half a bar) | Cloth brushing past the lens | A breath-like whoosh |
+| 6 | 216–264 | Each image, one per beat | Four hits plus a brass stab | A metallic "ting" on the rivet glint (frame 216) | A camera-flash pop on each image (frames 228, 240, 252; the patent gets a paper thump) |
+| 7 | 264–312 | The tangled cloth on the sand | Groove drops; sustained low strings | Waves and wind (designed: the photo is silent) | A long wash under the dissolve |
+| 8 | 312–360 | Our ripped pair, whole | One resonant piano note on frame 336, then ring-out | — | A rising whoosh up to frame 336, then silence |
+
+**Projector:** the laptop audio must go to the room speakers. This is added to the rehearsal checklist.
+
 ## 6. Pipeline, QA, cost and time
 
 1. **Start frames.** 8 stills at 4K. I check each at 100% against the references (twill direction, stitch colour, rivet shape, our pair's rips) and retake any that fail.

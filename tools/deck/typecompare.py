@@ -20,17 +20,17 @@ os.makedirs(OUT, exist_ok=True)
 
 THEMES = {
     "A": dict(name="A · Editorial serif (Vogue Business)",
-              head=HEAD, head_bold=False, head_track=-0.5, head_size=40,
+              head="Newsreader", head_bold=False, head_track=-0.5, head_size=40,
               body=BODY, body_size=20, body_color=INK2,
-              num=HEAD, num_bold=False, kick=BODY),
+              num="Newsreader", num_bold=False, kick=BODY),
     "B": dict(name="B · Apple sans",
               head="Inter", head_bold=True, head_track=-1.6, head_size=42,
               body="Inter", body_size=20, body_color=INK2,
               num="Inter", num_bold=True, kick="Inter"),
     "C": dict(name="C · Anthropic mix",
               head="Inter", head_bold=False, head_track=-0.8, head_size=40,
-              body=HEAD, body_size=23, body_color=INK2,
-              num=HEAD, num_bold=False, kick="Inter"),
+              body="Newsreader", body_size=23, body_color=INK2,
+              num="Newsreader", num_bold=False, kick="Inter"),
 }
 
 

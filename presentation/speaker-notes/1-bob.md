@@ -1,19 +1,19 @@
 # Bob: speaker notes
 
-Target window **0:00–3:00** (180 s). Script: **378 words ≈ 2:48** at 135 wpm.
+Target window **0:00–3:10** (190 s). Script: **367 words ≈ 2:43** at 135 wpm.
 
 Read the spoken part aloud with a stopwatch. Keep the content; change the wording to your own voice. Square brackets are actions, not words to say. The *Evidence* paragraph is for Q&A and is not read out.
 
 ## Slide 1
 
-> BOB · 0:00–0:12 · the film · about 10 words
+> BOB · 0:00–0:16 · the film · no words
 
-[The film starts by itself. Eight seconds. Say nothing while it plays.]
+[The film starts by itself, with sound. Sixteen seconds. Say nothing. Let the silence after the music land.]
 
-[As the knees tear:] This is one pair of jeans. Watch what we paid for.
+[When the ripped pair appears and the piano note rings, click to the title.]
 
 
-*Evidence:* an 8-second film generated with Higgsfield (Seedance 2.5): its first frame is our studio image of a classic 501, its last frame is our image of "Teach Me Destructed". It shows a finish, not a real process or a real time-lapse. Disclosed on the credits slide.
+*Evidence:* a 16-second film made by our group. We fly across a pair of Levi's 501s at insect height along the route of our map: the twill becomes a cotton field, a seam becomes a road to the needle, a laser fades the cloth and opens the rip, a rivet becomes four real moments of the 501's culture, and the frayed hem becomes the real Jamestown beach in Accra. Generated shots: Higgsfield (GPT Image 2.6 frames from our real references; Seedance 2.5 video). Original music: ElevenLabs Music v2.5. Real images, never altered: US Patent 139,121 (1873); Levi's "Launderette" (BBH, 1985); Levi's REIIMAGINE with Beyoncé (2024); ROSÉ × Levi's (2026); Jamestown beach, Accra (Bella Webb / Vogue Business, 2025). Disclosed on the credits slide.
 
 ## Slide 2
 

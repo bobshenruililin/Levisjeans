@@ -1,6 +1,6 @@
 # Megan: speaker notes
 
-Target window **6:50–10:00** (190 s). Script: **414 words ≈ 3:04** at 135 wpm.
+Target window **7:00–10:10** (190 s). Script: **414 words ≈ 3:04** at 135 wpm.
 
 Read the spoken part aloud with a stopwatch. Keep the content; change the wording to your own voice. Square brackets are actions, not words to say. The *Evidence* paragraph is for Q&A and is not read out.
 

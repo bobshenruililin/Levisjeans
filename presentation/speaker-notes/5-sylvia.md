@@ -1,6 +1,6 @@
 # Sylvia: speaker notes
 
-Target window **12:15–14:50** (155 s). Script: **340 words ≈ 2:31** at 135 wpm.
+Target window **12:25–15:00** (155 s). Script: **340 words ≈ 2:31** at 135 wpm.
 
 Read the spoken part aloud with a stopwatch. Keep the content; change the wording to your own voice. Square brackets are actions, not words to say. The *Evidence* paragraph is for Q&A and is not read out.
 

@@ -1,6 +1,6 @@
 # Ian: speaker notes
 
-Target window **10:00–12:15** (135 s). Script: **286 words ≈ 2:07** at 135 wpm.
+Target window **10:10–12:25** (135 s). Script: **286 words ≈ 2:07** at 135 wpm.
 
 Read the spoken part aloud with a stopwatch. Keep the content; change the wording to your own voice. Square brackets are actions, not words to say. The *Evidence* paragraph is for Q&A and is not read out.
 
@@ -65,7 +65,7 @@ That is why a rivet matters to health. A preference for worn-looking denim canno
 2026: Rosé, with Red Tab photocards in Hong Kong.
 
 
-*Evidence:* ROSÉ x Levi's multi-year partnership (Mar 2026) and Behind Every Original (Feb 2026); Hong Kong Red Tab photocard terms (POPBEE, 2026). Image: Levi Strauss & Co. via ELLE Singapore.
+*Evidence:* ROSÉ x Levi's multi-year partnership (Mar 2026) and Behind Every Original (Feb 2026); Red Tab member photocard sets in Asia-Pacific (Marketing-Interactive, 2026). Image: Levi Strauss & Co. via ELLE Singapore.
 
 ## Slide 35
 
@@ -85,5 +85,5 @@ Each campaign invites a different audience into the same pair. Beyoncé turned a
 [Handoff: Sylvia steps forward on the map.]
 
 
-*Evidence:* LS&Co. releases: REIIMAGINE (2024), Behind Every Original (2026); Alia Bhatt ambassador (2025). Red Tab photocards: POPBEE (HK, 2026) with redemption terms. Audiences are marketing interpretations, not measured demographic outcomes. WHO (2023) fact sheet; Gilmore et al. (2023) Lancet series on commercial determinants. FY2025 10-K: revenue highest in the Americas, then Europe, then Asia (revenue is not pairs). Scale: THIS BRAND.
+*Evidence:* LS&Co. releases: REIIMAGINE (2024), Behind Every Original (2026); Alia Bhatt ambassador (2025). Red Tab photocards: Marketing-Interactive (2026): APAC Red Tab members can opt into a ROSÉ photocard set; Hong Kong pop-ups (Times Square HK, Sept 2026). Audiences are marketing interpretations, not measured demographic outcomes. WHO (2023) fact sheet; Gilmore et al. (2023) Lancet series on commercial determinants. FY2025 10-K: revenue highest in the Americas, then Europe, then Asia (revenue is not pairs). Scale: THIS BRAND.
 

@@ -8,19 +8,22 @@ def build(prs):
     # ---------------------------------------------------------------- sources
     from sources import AI_DISCLOSURE
     srcs = sorted(SOURCES, key=lambda r: r[1].lstrip("'\"").lower())
-    per = 24
+    per = 18
     chunks = [srcs[i:i + per] for i in range(0, len(srcs), per)]
     for n, ch in enumerate(chunks, 1):
         s = blank(prs, PAPER)
         kicker(s, MX, 0.4, 8, f"Sources and credits  ·  {n} / {len(chunks)}")
         top = 0.85
         if n == 1:
-            text(s, MX, top, 12.1, 0.8, AI_DISCLOSURE, size=10.5, color=INK, spacing=1.08)
-            top = 1.75
+            text(s, MX, top, 12.1, 1.1, AI_DISCLOSURE, size=10, color=INK, spacing=1.06)
+            top = 2.05
         half = (len(ch) + 1) // 2
         for c, col in enumerate([ch[:half], ch[half:]]):
-            paras = [[(cit, {})] for code, cit, *_ in col]
-            text(s, MX + c * 6.15, top, 5.95, 7.2 - top, paras, size=10, color=INK, spacing=1.04, para_space=3)
+            paras = []
+            for code, cit, url, *_ in col:
+                paras.append([(cit, {})])
+                paras.append([(url, {"size": 7.5, "color": INK2})])
+            text(s, MX + c * 6.15, top, 5.95, 7.2 - top, paras, size=9.5, color=INK, spacing=1.02, para_space=2)
         notes(s, "Sources. Full bibliography with URLs and access dates: research/bibliography.md. Every on-slide number: research/claim-ledger.csv.")
 
     # ---------------------------------------------------------------- backup
@@ -50,9 +53,9 @@ def build(prs):
            [("LIVELIHOODS", "Traders, tailors and washers at Kantamanto earn by repairing and reselling imported clothes."),
             ("AFFORDABILITY", "Used clothing is cheaper than new for many households."),
             ("THE RESIDUE", "≈ 40% leaves as waste (The Or Foundation, advocacy estimate); the city pays to clear it."),
-            ("LOCAL AGENCY", "Traders' association KOBA took part in the ARC launch (Sept 2026).")],
+            ("LOCAL AGENCY", "Traders' association KOBA took part in the ARC launch (2 Oct 2026).")],
            "Brooks (2015): the trade is neither simply charity nor dumping. Our recommendation is fees that follow the export, not a ban on exports.",
-           scale="sector", sources="The Or Foundation · Brooks (2015) Clothing Poverty · GNA / BFT reports on ARC launch, Sept–Oct 2026")
+           scale="sector", sources="The Or Foundation · Brooks (2015) Clothing Poverty · GNA / B&FT reports on the ARC launch, Oct 2026")
     backup("WHERE WAS OUR PAIR MADE?", "We know a country, not a factory, and we say so on every slide.",
            [("THIS PAIR", "HK listing: no origin. US listing (10 Nov 2026): Made in China. No EU/France record for 00501-3599."),
             ("THIS BRAND", "Supplier map, LCA, France records for other codes (e.g. 00501-0162: all stages Türkiye)."),

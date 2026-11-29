@@ -305,7 +305,7 @@ Evidence: IFC (2021) performance-linked supplier finance with LS&Co. (lower inte
         genimg(s, "S-container", x, 0.55, 3.2, 2.7)
         text(s, x, 3.55, 3.25, 1.9, "A city can clean its harbour. The sea lane needs a global rule.", size=26, font=HEAD,
              color=INK, spacing=1.02)
-        text(s, x, 5.5, 3.2, 1.0, "Our pair's own shipment was not traced.", size=20, color=RED, spacing=1.1)
+        text(s, x, 5.25, 3.2, 1.0, "Our pair's own shipment was not traced.", size=20, color=RED, spacing=1.1)
         x2 = mv.PX0 + mv.PW + 0.3
         for i, (k, v) in enumerate([("ROUTE", "factory → ocean container → regional hub → Hong Kong door"),
                                     ("WHO CONTROLS", "Hong Kong sourcing firms, e.g. Crystal International (founded 1970)"),
@@ -317,8 +317,8 @@ Evidence: IFC (2021) performance-linked supplier finance with LS&Co. (lower inte
     def harbour_all(s):
         harbour_extra(s)
         scale_tag(s, "sector")
-        mono(s, MX, 6.9, 12, 0.3, "Crystal International (HKEX) · HK EPD Fuel at Berth Regulation (2015) · IMO 0.50% sulphur cap (2020) · LCA 2015",
-             size=10, color=INK2, track=0.2)
+        mono(s, MX, 6.62, 3.3, 0.7, "Crystal International (HKEX) · HK EPD Fuel at Berth Regulation (2015) · IMO 0.50% sulphur cap (2020) · LCA 2015",
+             size=9, color=INK2, track=0.1)
     map_slide(prs, "m-harbour", lit="intro", upto=4, current="tag", labels=None, extra=harbour_all, note="""MEGAN · 8:55–9:40 · map · about 85 words
 [Touch the swing tag again.]
 The thread comes back to the tag, because shipping is organised from here: Hong Kong firms such as Crystal International coordinate production across Asia. Ship fuel releases sulphur and fine particles that harm lungs in port cities. Hong Kong made ships switch fuel at berth in 2015; the world capped sulphur in 2020. A city can clean its harbour; the sea lane needs a global rule. Ian takes it from the shop window.

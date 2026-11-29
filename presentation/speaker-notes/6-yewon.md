@@ -1,6 +1,6 @@
 # Yewon: speaker notes
 
-Target window **14:50–17:20** (150 s). Script: **321 words ≈ 2:22** at 135 wpm.
+Target window **15:00–17:30** (150 s). Script: **321 words ≈ 2:22** at 135 wpm.
 
 Read the spoken part aloud with a stopwatch. Keep the content; change the wording to your own voice. Square brackets are actions, not words to say. The *Evidence* paragraph is for Q&A and is not read out.
 
@@ -52,10 +52,10 @@ In Accra, Kantamanto market gives thousands a living repairing and reselling the
 
 > YEWON · 16:45–17:20 · slide · about 75 words
 
-At the sorting table a garment has three futures: another wearer, usable fibre, or disposal that somebody has to pay for. Europe now makes producers pay for textile collection: every member state must run a scheme by April 2028. But those fees stay in Europe. In September, four brands launched a voluntary coalition in Accra to test paying across the border. Levi's is not one of them. Hanson brings the thread home.
+At the sorting table a garment has three futures: another wearer, usable fibre, or disposal that somebody has to pay for. Europe now makes producers pay for textile collection: every member state must run a scheme by April 2028. But those fees stay in Europe. In October, four brands launched a voluntary coalition in Accra to test paying across the border. Levi's is not one of them. Hanson brings the thread home.
 
 [Handoff: Hanson steps forward as the opener appears.]
 
 
-*Evidence:* Directive (EU) 2025/1892 amending the Waste Framework Directive: EPR schemes for textiles and footwear within 30 months of entry into force (16 Oct 2025 → 17 Apr 2028); no automatic transfer of fees to destination countries. Apparel Recovery Coalition launched at Kantamanto on 29 Sept 2026: H&M Group, Inditex, BESTSELLER, adidas, with The Or Foundation; Circle Economy facilitates; voluntary contributions 2026–27. Levi's FY2025 US figures: ~21,000 units reclaimed or extended and ~8,000 resold (categories are not a conversion rate). Scale: SECTOR, BRAND.
+*Evidence:* Directive (EU) 2025/1892 amending the Waste Framework Directive: EPR schemes for textiles and footwear within 30 months of entry into force (16 Oct 2025 → 17 Apr 2028); no automatic transfer of fees to destination countries. Apparel Recovery Coalition launched at Kantamanto on 2 Oct 2026 (GNA; B&FT; Circle Economy announced it in late Sept): H&M Group, Inditex, BESTSELLER, adidas, with The Or Foundation; Circle Economy facilitates; voluntary contributions 2026–27. Levi's FY2025 US figures: ~21,000 units reclaimed or extended and ~8,000 resold (categories are not a conversion rate). Scale: SECTOR, BRAND.
 

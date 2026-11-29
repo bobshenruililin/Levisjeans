@@ -24,7 +24,7 @@ SOURCES = [
     ("R15", "Heath, R. & Mobarak, A. M. (2015). Manufacturing growth and the lives of Bangladeshi women. J Dev Econ 115, 1–15.", "https://www.nber.org/papers/w20383", "9 Nov 2026"),
     ("R22", "WTO (n.d.). Agreement on Textiles and Clothing (Multi-Fibre Arrangement).", "https://www.wto.org/english/docs_e/legal_e/16-tex_e.htm", "9 Nov 2026"),
     ("N09", "Spinanger, D. (1998). Textiles beyond the MFA phase-out. Warwick CSGR WP 13/98.", "https://wrap.warwick.ac.uk/id/eprint/2112/1/WRAP_Spinanger_wp1398.pdf", "10 Nov 2026"),
-    ("R57", "Mottaleb, K. A. & Sonobe, T. (2011). Rapid growth of the garment industry in Bangladesh. EDCC 60(1), 67–89.", "", ""),
+    ("R57", "Mottaleb, K. A. & Sonobe, T. (2011). An inquiry into the rapid growth of the garment industry in Bangladesh. Economic Development and Cultural Change 60(1), 67–89.", "https://doi.org/10.1086/661218", "28 Nov 2026"),
     ("R31", "IFC (2021). IFC, Levi Strauss & Co. deepen partnership to boost supplier sustainability.", "https://www.ifc.org/en/pressroom/2021/ifc-levi-strauss-co-deepen-partnership-to-boost-supplier-sustainability", "10 Nov 2026"),
     ("R13", "International Accord (2026). Health and safety in the textile and garment industry.", "https://internationalaccord.org/countries/bangladesh/", "9 Nov 2026"),
     ("R14", "OECD (2018). Due Diligence Guidance for Responsible Supply Chains in the Garment and Footwear Sector.", "https://doi.org/10.1787/9789264290587-en", "9 Nov 2026"),
@@ -39,7 +39,7 @@ SOURCES = [
     ("R07", "WHO (2023). Commercial determinants of health (fact sheet); Gilmore, A. B. et al. (2023) Lancet series.", "https://www.who.int/news-room/fact-sheets/detail/commercial-determinants-of-health", "9 Nov 2026"),
     ("N13", "WHO Europe (2009). Guidelines for indoor air quality: dampness and mould.", "https://www.who.int/publications/i/item/9789289041683", "10 Nov 2026"),
     ("N14", "Hong Kong Observatory (2021). Climatological normals 1991–2020; 2021 Population Census main results.", "https://www.weather.gov.hk/en/cis/normal/1991_2020/normals.htm", "10 Nov 2026"),
-    ("R44", "Suneja, T., Flanagan, K. H. & Glaser, D. A. (2007). Blue-jean button nickel. Dermatitis 18(4), 208–211.", "", "27 Nov 2026"),
+    ("R44", "Suneja, T., Flanagan, K. H. & Glaser, D. A. (2007). Blue-jean button nickel: prevalence and prevention of its release from buttons. Dermatitis 18(4), 208–211.", "https://pubmed.ncbi.nlm.nih.gov/?term=Blue-jean+button+nickel+prevalence+prevention", "27 Nov 2026"),
     ("R33", "Athey, S. N. et al. (2020). The widespread environmental footprint of indigo denim microfibers. ES&T Letters 7(11), 840–847.", "https://pubs.acs.org/doi/full/10.1021/acs.estlett.0c00498", "27 Nov 2026"),
     ("N15", "HK Labour Department (2026). Statutory minimum wage HK$43.1 from 1 May 2026.", "https://www.labour.gov.hk/eng/news/mwo.htm", "28 Nov 2026"),
     ("N16", "ILO Governing Body (2024). GB.352: Bangladesh garment minimum wage (Tk12,500, Dec 2023).", "https://www.ilo.org/sites/default/files/2024-10/GB352-INS-17-%5BNORMES-241023-003%5D-Web-EN.pdf", "10 Nov 2026"),
@@ -47,9 +47,9 @@ SOURCES = [
     ("R18", "European Environment Agency (2026). EU export of used textiles. Circularity Metrics Lab (modified 14 Apr 2026).", "https://www.eea.europa.eu/en/circularity/sectoral-modules/textiles/eu-export-of-used-textiles", "28 Nov 2026"),
     ("N18", "The Or Foundation (n.d.). Dead White Man's Clothes; Kantamanto estimates (advocacy).", "https://theor.org/work/dead-white-mans-clothes", "10 Nov 2026"),
     ("R38", "Atmos (2022). Carrying capacity: the women of Kantamanto.", "https://atmos.earth/kantamanto-market-ghana-clothing-waste-women/", "27 Nov 2026"),
-    ("N19", "Brooks, A. (2015). Clothing Poverty: The Hidden World of Fast Fashion and Second-Hand Clothes. Zed Books.", "", ""),
+    ("N19", "Brooks, A. (2015). Clothing Poverty: The Hidden World of Fast Fashion and Second-Hand Clothes. London: Zed Books. ISBN 9781783600687.", "https://eld.bl.uk/catalog/020396053", "28 Nov 2026"),
     ("R21", "Directive (EU) 2025/1892 amending Directive 2008/98/EC (textiles and food waste).", "https://eur-lex.europa.eu/eli/dir/2025/1892/oj/eng", "28 Nov 2026"),
-    ("N20", "Circle Economy (2026). Apparel Recovery Coalition launched at Kantamanto, 29 Sept 2026.", "https://circle-economy.com/knowledge-hub/article/uyuP", "28 Nov 2026"),
+    ("N20", "Circle Economy (2026). Apparel Recovery Coalition announced; launched at Kantamanto, 2 Oct 2026.", "https://circle-economy.com/knowledge-hub/article/uyuP", "28 Nov 2026"),
     ("R30", "Levi Strauss & Co. (2026). 2025 Sustainability Goals and Metrics.", "https://www.levistrauss.com/wp-content/uploads/2026/07/2025-Sustainability-Goals-and-Metrics.pdf", "10 Nov 2026"),
     ("R36", "ILO (2022). ILO welcomes lifting of Cotton Campaign boycott of Uzbekistan.", "https://www.ilo.org/resource/news/ilo-welcomes-lifting-cotton-campaign-boycott-uzbekistan", "27 Nov 2026"),
     ("R37", "Human Rights Watch (2026). 'Farmers have no freedom': cotton and wheat farmers in Uzbekistan.", "https://www.hrw.org/report/2026/02/16/farmers-have-no-freedom/abuse-and-exploitation-of-cotton-and-wheat-farmers-in", "27 Nov 2026"),
@@ -61,19 +61,20 @@ SOURCES = [
     ("V05", "Just Style (2024, Oct). Levi joins Pakistan Accord for safety, urged to join Bangladesh Accord.", "https://www.just-style.com/news/levi-joins-pakistan-accord-for-safety-urged-to-join-bangladesh-accord/", "28 Nov 2026"),
     ("V06", "EIS Pilot Special Unit (2026). Employment Injury Scheme pilot, Bangladesh: contributing brands.", "https://eis-pilot-bd.org", "28 Nov 2026"),
     ("V07", "World Bank (n.d.). Policy note on garment-industry development, including the Desh–Daewoo partnership (1979).", "https://documents1.worldbank.org/curated/en/994051468048284182/pdf/700510ESW0Whit0olicy0Notes00LESOTHO.pdf", "10 Nov 2026"),
-    ("V08", "POPBEE (2026). Levi's Red Tab members: ROSÉ photocard offer, Hong Kong.", "", "28 Nov 2026"),
-    ("V09", "Accra Metropolitan Assembly (n.d.). Statements on textile waste in Accra's drains.", "", "28 Nov 2026"),
+    ("V08", "Marketing-Interactive (2026). Levi's bets on ROSÉ to keep its denim cool and culturally fluent (Red Tab photocards, Asia-Pacific).", "https://www.marketing-interactive.com/levis-bets-on-rose-to-keep-its-denim-cool-and-culturally-fluent", "28 Nov 2026"),
+    ("V09", "MyJoyOnline (2026). AMA, The Or Foundation and KOBA undertake major desilting of the Kantamanto drain to curb flooding.", "https://www.myjoyonline.com/ama-or-foundation-koba-undertake-major-desilting-of-the-kantamanto-drain-to-curb-flooding/", "28 Nov 2026"),
     ("V10", "WHO (2022). Compendium of WHO and other UN guidance on health and environment: solid waste.", "https://www.who.int/tools/compendium-on-health-and-environment", "28 Nov 2026"),
     ("V11", "European Commission (2026). Digital Product Passport: textiles and apparel (indicative timetable).", "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en", "10 Nov 2026"),
-    ("V12", "ILO (2026). Technical brief: towards a national Employment Injury Scheme in Bangladesh (July 2027).", "", "10 Nov 2026"),
-    ("V13", "Ghana News Agency; Business & Financial Times (2026, Sept–Oct). Reports on the Apparel Recovery Coalition launch.", "", "28 Nov 2026"),
+    ("V12", "ILO (2025). Establishing an Employment Injury Scheme in Bangladesh (guidance note); ILO and BEPZA commit to a permanent scheme by 2027.", "https://www.ilo.org/publications/establishing-employment-injury-scheme-bangladesh", "10 Nov 2026"),
+    ("V13", "Ghana News Agency (2026, Oct). Global fashion firms launch second-hand clothing recovery coalition in Ghana; also B&FT.", "https://gna.org.gh/2026/10/global-fashion-firms-launch-second-hand-clothing-recovery-coalition-in-ghana/", "28 Nov 2026"),
     ("V14", "Webb, B. (2025, 4 Dec). Meet the innovators of Kantamanto Market. Vogue Business. Photographs: Julius Tornyi; Bella Webb.", "https://www.vogue.com/article/meet-the-innovators-of-kantamanto-market", "28 Nov 2026"),
     ("V15", "Levi's Hong Kong (2026). Levi's Vintage Clothing Men's 1954 501 Jeans (501540110): product photographs.", "https://levi.com.hk/en/products/levis-vintage-clothing-mens-1954-501-jeans-501540110", "28 Nov 2026"),
     ("V16", "Levi's Hong Kong (2026). Search results for \"destructed\" (screenshot).", "https://levi.com.hk", "28 Nov 2026"),
 ]
 
 AI_DISCLOSURE = ("Images. Real photographs and screenshots are credited where they appear. The studio images of the jeans, "
-                 "the close-ups, the still lifes and the 8-second opening film were made by our group with AI tools "
-                 "(OpenAI GPT Image; Higgsfield GPT Image, Nano Banana, Seedance), using real Levi's product photographs as "
-                 "references. No real person, place, news item or document was generated. Prompts, references and costs: "
+                 "the close-ups, the still lifes and the 16-second opening film were made by our group with AI tools "
+                 "(OpenAI GPT Image; Higgsfield GPT Image, Nano Banana, Seedance video; ElevenLabs music), using real Levi's "
+                 "product photographs as references. Real images inside the film: US Patent 139,121 (1873); Levi's 'Launderette' "
+                 "(BBH, 1985); Levi's REIIMAGINE (2024); ROSÉ × Levi's (2026); Jamestown beach (Bella Webb / Vogue Business)." " No real person, place, news item or document was generated. Prompts, references and costs: "
                  "assets/anatomy/manifest.jsonl; method: our methodology report.")

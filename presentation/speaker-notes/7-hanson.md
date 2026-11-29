@@ -1,6 +1,6 @@
 # Hanson: speaker notes
 
-Target window **17:20–19:30** (130 s). Script: **280 words ≈ 2:04** at 135 wpm.
+Target window **17:30–19:40** (130 s). Script: **280 words ≈ 2:04** at 135 wpm.
 
 Read the spoken part aloud with a stopwatch. Keep the content; change the wording to your own voice. Square brackets are actions, not words to say. The *Evidence* paragraph is for Q&A and is not read out.
 
@@ -26,7 +26,7 @@ Think of two people whose lives changed because a company could order abroad: a 
 So, three decisions, each with somebody who pays, somebody who checks and a number. First: brands pay to link every style code to its factories, and pay for extraction and wastewater treatment; Europe's product passport can carry the record, and workers should see the readings. Second: Bangladesh makes injury insurance a national right, with binding inspections; measure what households still pay. Third: producer fees reach the cities that receive our clothes; count the pairs that reach a second wearer.
 
 
-*Evidence:* EC indicative timetable for the textile Digital Product Passport delegated act (target 2027); dates of application depend on the rule. ILO technical brief: national Employment Injury Scheme planned July 2027. Directive (EU) 2025/1892 EPR by 17 Apr 2028 with no destination-country transfer. ARC (Sept 2026) shows a voluntary pilot exists. These are recommendations; costs not estimated.
+*Evidence:* EC indicative timetable for the textile Digital Product Passport delegated act (target 2027); dates of application depend on the rule. ILO guidance note (2025) and ILO–BEPZA commitment: national Employment Injury Scheme planned July 2027. Directive (EU) 2025/1892 EPR by 17 Apr 2028 with no destination-country transfer. ARC (Sept 2026) shows a voluntary pilot exists. These are recommendations; costs not estimated.
 
 ## Slide 53
 

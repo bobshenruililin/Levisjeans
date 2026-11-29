@@ -4,14 +4,14 @@ Estimated at 135 words per minute. Handoffs are silent (the next speaker steps f
 
 | Speaker | Slides | Words | Estimate | Window | Budget |
 | --- | --- | --- | --- | --- | --- |
-| Bob | 8 | 378 | 2:48 | 0:00–3:00 | 3:00 |
-| Netanya | 11 | 508 | 3:45 | 3:00–6:50 | 3:50 |
-| Megan | 8 | 414 | 3:04 | 6:50–10:00 | 3:10 |
-| Ian | 9 | 286 | 2:07 | 10:00–12:15 | 2:15 |
-| Sylvia | 7 | 340 | 2:31 | 12:15–14:50 | 2:35 |
-| Yewon | 6 | 321 | 2:22 | 14:50–17:20 | 2:30 |
-| Hanson | 5 | 280 | 2:04 | 17:20–19:30 | 2:10 |
-| **Total** | | | **18:43** | | 20:00 (±2:00) |
+| Bob | 8 | 367 | 2:43 | 0:00–3:10 | 3:10 |
+| Netanya | 11 | 508 | 3:45 | 3:10–7:00 | 3:50 |
+| Megan | 8 | 414 | 3:04 | 7:00–10:10 | 3:10 |
+| Ian | 9 | 286 | 2:07 | 10:10–12:25 | 2:15 |
+| Sylvia | 7 | 340 | 2:31 | 12:25–15:00 | 2:35 |
+| Yewon | 6 | 321 | 2:22 | 15:00–17:30 | 2:30 |
+| Hanson | 5 | 280 | 2:04 | 17:30–19:40 | 2:10 |
+| **Total** | | | **18:38** | | 20:00 (±2:00) |
 
 ## Run-throughs
 
@@ -36,7 +36,7 @@ Estimated at 135 words per minute. Handoffs are silent (the next speaker steps f
 
 | Slide | Who | Beat |
 | --- | --- | --- |
-| 1 | Bob | Click once to play the 8-second film. Silence until the knees tear |
+| 1 | Bob | The 16-second film plays by itself, with sound: check the laptop audio goes to the room speakers before the class. Say nothing until the piano note on the ripped pair, then click |
 | 3 | Bob | "Stand up if you're wearing jeans. Stay standing if you know which country made them." Three seconds, then sit |
 | Before opener | Netanya | Hands up: 100, 1,000 or 3,700 litres? |
 | Usage opener | Ian | "Feel the corner of your front pocket." Two seconds |
@@ -49,8 +49,8 @@ Type the slide number and press Enter (PowerPoint and Google Slides both support
 
 | Likely question | Slide |
 | --- | --- |
-| Why levi's? | **58** |
-| Is second-hand trade good for ghana? | **59** |
-| Where was our pair made? | **60** |
-| Cotton and forced labour | **61** |
-| Life-cycle detail | **62** |
+| Why levi's? | **59** |
+| Is second-hand trade good for ghana? | **60** |
+| Where was our pair made? | **61** |
+| Cotton and forced labour | **62** |
+| Life-cycle detail | **63** |

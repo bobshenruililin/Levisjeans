@@ -14,7 +14,7 @@ The bar is **exceptional, human-directed visual design, not generic AI aesthetic
 
 ## This repository: *Teach Me Destructed* (GHAD2001 Group 4, HKU)
 
-A 20-minute talk (Monday 30 Nov 2026) and a 1,500-word methodology report (due 4 Dec) on one product: Levi's 501 Original "Teach Me Destructed", **PC9 005013599**. The concept is **the anatomy of one pair**: one master photograph of the classic 501 (`assets/anatomy/H1-map.png`) is the table of contents, and our pair, "Teach Me Destructed" (`M0.png`), is the special version. An 8-second film (`assets/film/hook-film.mp4`) turns one into the other in the cold open. Left = Before, right = Usage, bottom = After, the whole pair = Conclusion. A code-drawn red thread joins the parts in talk order.
+A 20-minute talk (Monday 30 Nov 2026) and a 1,500-word methodology report (due 4 Dec) on one product: Levi's 501 Original "Teach Me Destructed", **PC9 005013599**. The concept is **the anatomy of one pair**: one master photograph of the classic 501 (`assets/anatomy/H1-map.png`) is the table of contents, and our pair, "Teach Me Destructed" (`M0.png`), is the special version. The cold open is a 16-second film (`assets/film/hook-film-v2.mp4`, built by `tools/film/edit.py`; plan in `presentation/film-plan.md`): an insect's-eye flight across the pair along the map's route, ending on our ripped pair. Left = Before, right = Usage, bottom = After, the whole pair = Conclusion. A code-drawn red thread joins the parts in talk order.
 
 **Rebuild everything:**
 ```bash
@@ -22,6 +22,7 @@ python3 tools/composite.py        # M0 + detail edits -> assets/anatomy/composit
 python3 tools/deck/build.py --pdf # build/teach-me-destructed.pptx and .pdf
 python3 tools/export_notes.py     # speaker notes per member, storyboard, timing
 python3 tools/props.py            # print props (receipt, seat copies, care label, map card)
+python3 tools/film/edit.py        # hook film v2: cut, grade, sound design, mix -> assets/film/hook-film-v2.mp4
 ```
 
 **Where things are:**

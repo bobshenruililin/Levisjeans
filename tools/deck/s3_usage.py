@@ -101,7 +101,7 @@ Evidence: Levi Strauss & Co. press release, 29 Sept 2024, REIIMAGINE campaign.""
     still(prs, "campaign-rose-2026", "ROSÉ × LEVI'S · LEVI STRAUSS & CO. VIA ELLE SINGAPORE", year="2026", note="""IAN · 11:16–11:20 · still · about 10 words
 2026: Rosé, with Red Tab photocards in Hong Kong.
 
-Evidence: ROSÉ x Levi's multi-year partnership (Mar 2026) and Behind Every Original (Feb 2026); Hong Kong Red Tab photocard terms (POPBEE, 2026). Image: Levi Strauss & Co. via ELLE Singapore.""")
+Evidence: ROSÉ x Levi's multi-year partnership (Mar 2026) and Behind Every Original (Feb 2026); Red Tab member photocard sets in Asia-Pacific (Marketing-Interactive, 2026). Image: Levi Strauss & Co. via ELLE Singapore.""")
     still(prs, "campaign-alia-bhatt", "ALIA BHATT · LEVI STRAUSS & CO. VIA PR NEWSWIRE", year="2025", note="""IAN · 11:20–11:24 · still · about 8 words
 And in India, Alia Bhatt, in loose fits.
 
@@ -110,10 +110,10 @@ Evidence: Levi's brand release (PR Newswire APAC, 2025): Alia Bhatt as global br
     # ---------------------------------------------------------------- who gets invited in
     s = blank(prs, PAPER)
     frame(s, "usage", I, "brand", part="culture",
-          sources="LS&Co. campaign releases 2024–26 · POPBEE (2026) · WHO (2023) Commercial determinants of health · Gilmore et al. (2023) Lancet series")
+          sources="LS&Co. campaign releases 2024–26 · Marketing-Interactive (2026) · WHO (2023) Commercial determinants of health · Gilmore et al. (2023) Lancet series")
     headline(s, "Each campaign invites a different audience into the same pair.", w=11.6, h=1.0)
     quad = [("GENDER", "Beyoncé recasts a men's ad for the women's denim market."),
-            ("FANDOM", "Rosé's photocards reward Red Tab sign-ups in Hong Kong."),
+            ("FANDOM", "Rosé photocards reward Red Tab sign-ups across Asia."),
             ("GEOGRAPHY", "Alia Bhatt brings loose fits to young South Asian buyers."),
             ("AGE", "Gen Z fits and fan networks, sold through phones.")]
     for i, (k, v) in enumerate(quad):
@@ -132,7 +132,7 @@ Each campaign invites a different audience into the same pair. Beyoncé turned a
 
 [Handoff: Sylvia steps forward on the map.]
 
-Evidence: LS&Co. releases: REIIMAGINE (2024), Behind Every Original (2026); Alia Bhatt ambassador (2025). Red Tab photocards: POPBEE (HK, 2026) with redemption terms. Audiences are marketing interpretations, not measured demographic outcomes. WHO (2023) fact sheet; Gilmore et al. (2023) Lancet series on commercial determinants. FY2025 10-K: revenue highest in the Americas, then Europe, then Asia (revenue is not pairs). Scale: THIS BRAND.""")
+Evidence: LS&Co. releases: REIIMAGINE (2024), Behind Every Original (2026); Alia Bhatt ambassador (2025). Red Tab photocards: Marketing-Interactive (2026): APAC Red Tab members can opt into a ROSÉ photocard set; Hong Kong pop-ups (Times Square HK, Sept 2026). Audiences are marketing interpretations, not measured demographic outcomes. WHO (2023) fact sheet; Gilmore et al. (2023) Lancet series on commercial determinants. FY2025 10-K: revenue highest in the Americas, then Europe, then Asia (revenue is not pairs). Scale: THIS BRAND.""")
 
     # ================================================================ SYLVIA
     map_slide(prs, "m-usage-care", lit="care", dim_soft="usage", upto=7, current="care", labels="part",

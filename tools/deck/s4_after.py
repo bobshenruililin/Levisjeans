@@ -107,7 +107,7 @@ Evidence: The Or Foundation estimates (~15 million items/week; ~40% leave as was
     # ---------------------------------------------------------------- sorting table
     s = blank(prs, PAPER)
     frame(s, "after", Y, ["sector", "brand"], part="hems",
-          sources="Directive (EU) 2025/1892, Art. 22a–22d (in force 16 Oct 2025) · Circle Economy / Apparel Recovery Coalition, 29 Sept 2026 · LS&Co. 2025 metrics")
+          sources="Directive (EU) 2025/1892, Art. 22a–22d (in force 16 Oct 2025) · Ghana News Agency / B&FT, Apparel Recovery Coalition launch, 2 Oct 2026 · LS&Co. 2025 metrics")
     headline(s, "From 2028, EU brands pay fees for textile waste. The fees stay in Europe; the waste doesn't.", w=11.6, h=1.3, size=34)
     genimg(s, "S-sorting", MX, 2.0, 12.13, 2.3)
     for i, (k, v) in enumerate([("REUSE", "Needs another wearer and local demand."), ("FIBRE", "Needs a suitable textile and a processor."),
@@ -116,13 +116,13 @@ Evidence: The Or Foundation estimates (~15 million items/week; ~40% leave as was
         mono(s, x, 4.45, 3.6, 0.3, k, size=12, color=(RED if i == 2 else INK), bold=True, track=1.0)
         text(s, x, 4.75, 3.6, 0.6, v, size=16, color=INK2, spacing=1.05)
     for i, (k, v, col) in enumerate([("EU · BY 17 APRIL 2028", "Every member state must run a textile producer-responsibility scheme. Fees stay in Europe.", INK),
-                                      ("ACCRA · 29 SEPT 2026", "Four brands start a voluntary coalition with The Or Foundation. Levi's is not one of them.", INK)]):
+                                      ("ACCRA · 2 OCT 2026", "Four brands start a voluntary coalition with The Or Foundation. Levi's is not one of them.", INK)]):
         x = MX + i * 6.15
         mono(s, x, 5.45, 5.9, 0.3, k, size=11, color=INK2, bold=True, track=0.8)
         text(s, x, 5.75, 5.3 if i else 5.8, 0.9, v, size=15, color=col, spacing=1.06)
     notes(s, """YEWON · 16:45–17:20 · slide · about 75 words
-At the sorting table a garment has three futures: another wearer, usable fibre, or disposal that somebody has to pay for. Europe now makes producers pay for textile collection: every member state must run a scheme by April 2028. But those fees stay in Europe. In September, four brands launched a voluntary coalition in Accra to test paying across the border. Levi's is not one of them. Hanson brings the thread home.
+At the sorting table a garment has three futures: another wearer, usable fibre, or disposal that somebody has to pay for. Europe now makes producers pay for textile collection: every member state must run a scheme by April 2028. But those fees stay in Europe. In October, four brands launched a voluntary coalition in Accra to test paying across the border. Levi's is not one of them. Hanson brings the thread home.
 
 [Handoff: Hanson steps forward as the opener appears.]
 
-Evidence: Directive (EU) 2025/1892 amending the Waste Framework Directive: EPR schemes for textiles and footwear within 30 months of entry into force (16 Oct 2025 → 17 Apr 2028); no automatic transfer of fees to destination countries. Apparel Recovery Coalition launched at Kantamanto on 29 Sept 2026: H&M Group, Inditex, BESTSELLER, adidas, with The Or Foundation; Circle Economy facilitates; voluntary contributions 2026–27. Levi's FY2025 US figures: ~21,000 units reclaimed or extended and ~8,000 resold (categories are not a conversion rate). Scale: SECTOR, BRAND.""")
+Evidence: Directive (EU) 2025/1892 amending the Waste Framework Directive: EPR schemes for textiles and footwear within 30 months of entry into force (16 Oct 2025 → 17 Apr 2028); no automatic transfer of fees to destination countries. Apparel Recovery Coalition launched at Kantamanto on 2 Oct 2026 (GNA; B&FT; Circle Economy announced it in late Sept): H&M Group, Inditex, BESTSELLER, adidas, with The Or Foundation; Circle Economy facilitates; voluntary contributions 2026–27. Levi's FY2025 US figures: ~21,000 units reclaimed or extended and ~8,000 resold (categories are not a conversion rate). Scale: SECTOR, BRAND.""")

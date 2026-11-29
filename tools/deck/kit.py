@@ -33,8 +33,14 @@ RED = (179, 36, 43)          # thread, open questions, identified harms ONLY
 WHITE = (250, 250, 248)
 HAIR = (150, 156, 168)
 
-HEAD = "Newsreader"
+# v3.1 type: Apple-style sans (Bob, 29 Nov). One family. HEAD text is set bold and tightly tracked
+# automatically in text(); its size is scaled because Inter Bold is wider than the old serif.
+HEAD = "HEAD"             # marker: resolved to HEAD_FACE in text()
+HEAD_FACE = "Inter"
 BODY = "Inter"
+HEAD_BOLD = True
+HEAD_SCALE = 0.9          # keeps the line breaks the serif layout was designed for
+HEAD_TRACK_EM = -0.03     # tracking in em (Apple display style)
 MONO = "IBM Plex Mono"
 
 # type scale (pt). Content never below 24; nav/meta are the only exceptions.
@@ -96,12 +102,18 @@ def text(slide, x, y, w, h, runs, size=BODYPT, font=BODY, color=INK, align="l",
             r = p.add_run()
             r.text = t.upper() if (o.get("caps", caps)) else t
             f = r.font
-            f.name = o.get("font", font)
-            f.size = Pt(o.get("size", size))
-            f.bold = o.get("bold", bold)
+            fname = o.get("font", font)
+            fsize = o.get("size", size)
+            is_head = (fname == HEAD)
+            if is_head:
+                fsize = round(fsize * HEAD_SCALE, 1)
+                fname = HEAD_FACE
+            f.name = fname
+            f.size = Pt(fsize)
+            f.bold = o.get("bold", HEAD_BOLD if is_head else bold)
             f.italic = False
             f.color.rgb = rgb(o.get("color", color))
-            tr = o.get("track", track)
+            tr = o.get("track", track if (track or not is_head) else HEAD_TRACK_EM * fsize)
             if tr:
                 r._r.get_or_add_rPr().set("spc", str(int(tr * 100)))
     return tb

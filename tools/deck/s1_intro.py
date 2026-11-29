@@ -7,8 +7,8 @@ import mapviz as mv
 import facts as F
 
 SPK = "Bob"
-FILM = A("assets", "film", "hook-film.mp4")
-POSTER = A("assets", "film", "hook-poster.jpg")
+FILM = A("assets", "film", "hook-film-v2.mp4")
+POSTER = A("assets", "film", "hook-v2-poster.jpg")
 CLASSIC = A("assets", "authentic", "levi-501-classic")
 
 
@@ -28,10 +28,10 @@ AUTOPLAY = """<p:timing xmlns:p="http://schemas.openxmlformats.org/presentationm
 <p:par><p:cTn id="3" fill="hold"><p:stCondLst><p:cond delay="indefinite"/><p:cond evt="onBegin" delay="0"><p:tn val="2"/></p:cond></p:stCondLst><p:childTnLst>
 <p:par><p:cTn id="4" fill="hold"><p:stCondLst><p:cond delay="0"/></p:stCondLst><p:childTnLst>
 <p:par><p:cTn id="5" presetID="1" presetClass="mediacall" presetSubtype="0" fill="hold" nodeType="afterEffect"><p:stCondLst><p:cond delay="0"/></p:stCondLst><p:childTnLst>
-<p:cmd type="call" cmd="playFrom(0.0)"><p:cBhvr><p:cTn id="6" dur="8042" fill="hold"/><p:tgtEl><p:spTgt spid="SPID"/></p:tgtEl></p:cBhvr></p:cmd>
+<p:cmd type="call" cmd="playFrom(0.0)"><p:cBhvr><p:cTn id="6" dur="16083" fill="hold"/><p:tgtEl><p:spTgt spid="SPID"/></p:tgtEl></p:cBhvr></p:cmd>
 </p:childTnLst></p:cTn></p:par></p:childTnLst></p:cTn></p:par></p:childTnLst></p:cTn></p:par>
 </p:childTnLst></p:cTn><p:prevCondLst><p:cond evt="onPrev" delay="0"><p:tgtEl><p:sldTgt/></p:tgtEl></p:cond></p:prevCondLst><p:nextCondLst><p:cond evt="onNext" delay="0"><p:tgtEl><p:sldTgt/></p:tgtEl></p:cond></p:nextCondLst></p:seq>
-<p:video><p:cMediaNode vol="80000"><p:cTn id="7" fill="hold" display="0"><p:stCondLst><p:cond delay="indefinite"/></p:stCondLst></p:cTn><p:tgtEl><p:spTgt spid="SPID"/></p:tgtEl></p:cMediaNode></p:video>
+<p:video><p:cMediaNode vol="100000"><p:cTn id="7" fill="hold" display="0"><p:stCondLst><p:cond delay="indefinite"/></p:stCondLst></p:cTn><p:tgtEl><p:spTgt spid="SPID"/></p:tgtEl></p:cMediaNode></p:video>
 </p:childTnLst></p:cTn></p:par></p:tnLst></p:timing>"""
 
 
@@ -58,12 +58,13 @@ def build(prs):
         _autoplay(s, mv_.shape_id)
     else:
         cover(s, POSTER, 0, 0, SW, SH)
-    notes(s, """BOB · 0:00–0:12 · the film · about 10 words
-[The film starts by itself. Eight seconds. Say nothing while it plays.]
+    notes(s, """BOB · 0:00–0:16 · the film · no words
+[The film starts by itself, with sound. Sixteen seconds. Say nothing. Let the silence after the music land.]
 
-[As the knees tear:] This is one pair of jeans. Watch what we paid for.
+[When the ripped pair appears and the piano note rings, click to the title.]
 
-Evidence: an 8-second film generated with Higgsfield (Seedance 2.5): its first frame is our studio image of a classic 501, its last frame is our image of "Teach Me Destructed". It shows a finish, not a real process or a real time-lapse. Disclosed on the credits slide.""")
+Evidence: a 16-second film made by our group. We fly across a pair of Levi's 501s at insect height along the route of our map: the twill becomes a cotton field, a seam becomes a road to the needle, a laser fades the cloth and opens the rip, a rivet becomes four real moments of the 501's culture, and the frayed hem becomes the real Jamestown beach in Accra. Generated shots: Higgsfield (GPT Image 2.6 frames from our real references; Seedance 2.5 video). Original music: ElevenLabs Music v2.5. Real images, never altered: US Patent 139,121 (1873); Levi's "Launderette" (BBH, 1985); Levi's REIIMAGINE with Beyoncé (2024); ROSÉ × Levi's (2026); Jamestown beach, Accra (Bella Webb / Vogue Business, 2025). Disclosed on the credits slide.""")
+
 
     # 2 · Title + the hook question -------------------------------------------------
     s = blank(prs, PAPER)

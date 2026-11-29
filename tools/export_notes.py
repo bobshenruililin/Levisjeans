@@ -10,8 +10,8 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 WPM = 135
 ORDER = ["Bob", "Netanya", "Megan", "Ian", "Sylvia", "Yewon", "Hanson"]
 # v3 run-of-show (target 19:30 including ~50 s of live pauses: film, stand-up, hands-up beats)
-WINDOWS = {"Bob": (0, 180), "Netanya": (180, 410), "Megan": (410, 600), "Ian": (600, 735), "Sylvia": (735, 890),
-           "Yewon": (890, 1040), "Hanson": (1040, 1170)}
+WINDOWS = {"Bob": (0, 190), "Netanya": (190, 420), "Megan": (420, 610), "Ian": (610, 745), "Sylvia": (745, 900),
+           "Yewon": (900, 1050), "Hanson": (1050, 1180)}
 
 
 def mmss(s):
@@ -99,7 +99,7 @@ def main():
 
 | Slide | Who | Beat |
 | --- | --- | --- |
-| 1 | Bob | Click once to play the 8-second film. Silence until the knees tear |
+| 1 | Bob | The 16-second film plays by itself, with sound: check the laptop audio goes to the room speakers before the class. Say nothing until the piano note on the ripped pair, then click |
 | 3 | Bob | "Stand up if you're wearing jeans. Stay standing if you know which country made them." Three seconds, then sit |
 | Before opener | Netanya | Hands up: 100, 1,000 or 3,700 litres? |
 | Usage opener | Ian | "Feel the corner of your front pocket." Two seconds |

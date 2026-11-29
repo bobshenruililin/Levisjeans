@@ -44,7 +44,7 @@ Evidence: synthesis of the case studies above; locations explain mechanisms and 
     # ---------------------------------------------------------------- three decisions
     s = blank(prs, PAPER)
     frame(s, "concl", H, None, part="all",
-          sources="EC textile Digital Product Passport (target 2027) · ILO technical brief, national EIS (July 2027) · Directive (EU) 2025/1892 · Apparel Recovery Coalition")
+          sources="EC textile Digital Product Passport (target 2027) · ILO guidance note (2025): national EIS by 2027 · Directive (EU) 2025/1892 · Apparel Recovery Coalition")
     headline(s, "Three decisions, each with someone who pays, someone who checks and a number.", w=11.6, h=1.3)
     cols = ["DECISION", "WHO PAYS", "WHO CHECKS", "THE MEASURE"]
     cw = [4.1, 2.35, 2.6, 3.05]
@@ -69,7 +69,7 @@ Evidence: synthesis of the case studies above; locations explain mechanisms and 
     notes(s, """HANSON · 18:25–19:20 · slide · about 115 words
 So, three decisions, each with somebody who pays, somebody who checks and a number. First: brands pay to link every style code to its factories, and pay for extraction and wastewater treatment; Europe's product passport can carry the record, and workers should see the readings. Second: Bangladesh makes injury insurance a national right, with binding inspections; measure what households still pay. Third: producer fees reach the cities that receive our clothes; count the pairs that reach a second wearer.
 
-Evidence: EC indicative timetable for the textile Digital Product Passport delegated act (target 2027); dates of application depend on the rule. ILO technical brief: national Employment Injury Scheme planned July 2027. Directive (EU) 2025/1892 EPR by 17 Apr 2028 with no destination-country transfer. ARC (Sept 2026) shows a voluntary pilot exists. These are recommendations; costs not estimated.""")
+Evidence: EC indicative timetable for the textile Digital Product Passport delegated act (target 2027); dates of application depend on the rule. ILO guidance note (2025) and ILO–BEPZA commitment: national Employment Injury Scheme planned July 2027. Directive (EU) 2025/1892 EPR by 17 Apr 2028 with no destination-country transfer. ARC (Sept 2026) shows a voluntary pilot exists. These are recommendations; costs not estimated.""")
 
     # ---------------------------------------------------------------- turn it over
     s = blank(prs, PAPER)
@@ -78,7 +78,7 @@ Evidence: EC indicative timetable for the textile Digital Product Passport deleg
     text(s, MX, 2.75, 6.1, 2.0, "Each harm in this talk now has a record someone could question, and someone who should answer it.",
          size=BODYPT, color=INK2, spacing=1.12)
     import receipt
-    receipt.draw(s, "back", 7.15, 0.75, 5.6, 6.0)
+    receipt.draw(s, "back", 6.95, 0.85, 5.6, 5.45)
     notes(s, """HANSON · 19:20–19:45 · slide · about 55 words
 The price tag paid for the jeans. Who paid for the rest? The lungs, the river, the wage and the drains, and next to each, who should fix it: the three decisions you just heard. Each harm now has a record someone could question, and someone who should answer it.
 
